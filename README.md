@@ -81,6 +81,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [nextjs-app-router](skills/nextjs-app-router) | Next.js App Router: caching, Server Actions, 'use client' errors |
 | [stripe-payments-integration](skills/stripe-payments-integration) | Stripe: Checkout, subscriptions, webhook verification, go-live |
 | [graphql-api](skills/graphql-api) | GraphQL: schema design, DataLoader, pagination, query limits |
+| [web-accessibility](skills/web-accessibility) | Accessibility: WCAG 2.2 audit, keyboard/screen reader tests, ARIA patterns |
+| [rag-llm-apps](skills/rag-llm-apps) | RAG apps: chunking, hybrid retrieval, evals, prompt-injection safety |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -120,6 +122,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [negotiation](skills/negotiation) | Salary, raise, rate and price negotiation plans and scripts |
 | [public-speaking](skills/public-speaking) | Speeches and talks: structure, scripts, rehearsal, nerves, Q&A |
 | [workflow-automation-n8n-zapier](skills/workflow-automation-n8n-zapier) | Automations in n8n/Zapier/Make: webhooks, APIs, dedupe, error paths |
+| [etsy-shop](skills/etsy-shop) | Etsy shop: pricing with fees, listing SEO, policies, IP pitfalls |
+| [youtube-channel-growth](skills/youtube-channel-growth) | YouTube: packaging, retention scripts, reading analytics |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |

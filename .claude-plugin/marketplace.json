@@ -1113,6 +1113,42 @@
       ],
       "description": "Retirement education: savings targets, account types to verify, projections, 4% rule limits.",
       "category": "finance"
+    },
+    {
+      "name": "web-accessibility",
+      "source": "./skills/web-accessibility",
+      "skills": [
+        "."
+      ],
+      "description": "WCAG 2.2 AA audits and fixes: semantics, contrast, keyboard, forms, ARIA patterns, testing.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "rag-llm-apps",
+      "source": "./skills/rag-llm-apps",
+      "skills": [
+        "."
+      ],
+      "description": "RAG and LLM features: chunking, hybrid search, reranking, citations, evals, prompt injection.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "etsy-shop",
+      "source": "./skills/etsy-shop",
+      "skills": [
+        "."
+      ],
+      "description": "Etsy: niche validation, fee-inclusive pricing, titles and 13 tags, photos, policies, ads.",
+      "category": "marketing"
+    },
+    {
+      "name": "youtube-channel-growth",
+      "source": "./skills/youtube-channel-growth",
+      "skills": [
+        "."
+      ],
+      "description": "YouTube: ideas, honest titles/thumbnails, retention scripts, analytics, monetization rules.",
+      "category": "marketing"
     }
   ]
 }
