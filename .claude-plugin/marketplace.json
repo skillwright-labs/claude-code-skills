@@ -2184,6 +2184,42 @@
       ],
       "description": "Spanish: study plans, pronunciation, ser/estar, por/para, subjunctive, regional variation, role-plays, corrections.",
       "category": "education"
+    },
+    {
+      "name": "french-learning",
+      "source": "./skills/french-learning",
+      "skills": [
+        "."
+      ],
+      "description": "French: pronunciation and liaison, articles and partitives, passé composé agreement, subjunctive, tu/vous, Quebec French, DELF/TCF.",
+      "category": "education"
+    },
+    {
+      "name": "japanese-learning",
+      "source": "./skills/japanese-learning",
+      "skills": [
+        "."
+      ],
+      "description": "Japanese: kana and kanji, particles wa/ga/ni/de, verb groups and te-form, keigo, counters, role-plays, JLPT prep.",
+      "category": "education"
+    },
+    {
+      "name": "german-learning",
+      "source": "./skills/german-learning",
+      "skills": [
+        "."
+      ],
+      "description": "German: cases and adjective endings, verb position, separable verbs, Perfekt, two-way prepositions, du/Sie, Goethe/TestDaF.",
+      "category": "education"
+    },
+    {
+      "name": "korean-learning",
+      "source": "./skills/korean-learning",
+      "skills": [
+        "."
+      ],
+      "description": "Korean: Hangul, sound changes, particles, conjugation, speech levels and honorifics, numbers and counters, TOPIK prep.",
+      "category": "education"
     }
   ]
 }

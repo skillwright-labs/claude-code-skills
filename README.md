@@ -212,6 +212,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [homeschooling](skills/homeschooling) | Homeschooling: laws, curriculum, schedules |
 | [study-abroad](skills/study-abroad) | Study abroad: programs, funding, visas |
 | [spanish-learning](skills/spanish-learning) | Spanish tutor: grammar, practice, corrections |
+| [french-learning](skills/french-learning) | French tutor: grammar, practice, exams |
+| [japanese-learning](skills/japanese-learning) | Japanese tutor: kana, grammar, JLPT |
+| [german-learning](skills/german-learning) | German tutor: cases, word order, exams |
+| [korean-learning](skills/korean-learning) | Korean tutor: Hangul, grammar, TOPIK |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
