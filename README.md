@@ -133,6 +133,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [claude-code-hooks](skills/claude-code-hooks) | Write and debug Claude Code hooks |
 | [llm-evaluation](skills/llm-evaluation) | Eval suites for LLM apps and agents |
 | [ai-agent-design](skills/ai-agent-design) | Design reliable AI agents |
+| [web-scraping](skills/web-scraping) | Polite, reliable scrapers and crawlers |
+| [web-auth-oauth](skills/web-auth-oauth) | Login, OAuth, passkeys and MFA done right |
+| [websockets-realtime](skills/websockets-realtime) | WebSockets, SSE and realtime scaling |
+| [email-deliverability](skills/email-deliverability) | SPF/DKIM/DMARC and inbox placement |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |

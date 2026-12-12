@@ -2400,6 +2400,42 @@
       ],
       "description": "Type 2 diabetes: A1c and glucose targets, plate method, activity, monitoring, medication classes, lows and sick days.",
       "category": "health"
+    },
+    {
+      "name": "web-scraping",
+      "source": "./skills/web-scraping",
+      "skills": [
+        "."
+      ],
+      "description": "Web scraping: API vs scrape, terms and robots.txt, httpx/BeautifulSoup, Scrapy, Playwright, rate limits, retries, cleaning, monitoring.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "web-auth-oauth",
+      "source": "./skills/web-auth-oauth",
+      "skills": [
+        "."
+      ],
+      "description": "Web auth: sessions vs JWT, password hashing, cookies and CSRF, OAuth/OIDC with PKCE, passkeys, MFA, reset flows, authorization.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "websockets-realtime",
+      "source": "./skills/websockets-realtime",
+      "skills": [
+        "."
+      ],
+      "description": "Realtime apps: WebSockets vs SSE, auth on connect, rooms, Redis pub/sub scaling, reconnection, heartbeats, Nginx config.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "email-deliverability",
+      "source": "./skills/email-deliverability",
+      "skills": [
+        "."
+      ],
+      "description": "Email deliverability: SPF, DKIM, DMARC records, Gmail/Yahoo bulk sender rules, list hygiene, warm-up, spam and bounce fixes.",
+      "category": "developer-tools"
     }
   ]
 }
