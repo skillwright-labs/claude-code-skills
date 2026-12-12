@@ -7,7 +7,7 @@ description: Build and host Discord bots with discord.js or discord.py, covering
 
 ## 1. Setup
 
-1. Developer Portal → New Application → **Bot** → Reset Token: copy the token (shown once) (store it in an environment variable or `.env`, never in code or git; reset it immediately if leaked).
+1. Developer Portal → New Application → **Bot** → Reset Token: copy the token, which is shown once. Store it in an environment variable or `.env`, never in code or git, and reset it immediately if leaked.
 2. Enable **privileged intents** only if needed (Message Content, Server Members, Presence); unverified bots are capped at 100 servers; growing past that needs verification, and each privileged intent needs separate approval.
 3. Invite URL: OAuth2 → URL Generator with scopes `bot` and `applications.commands`, and only the permissions the bot needs (avoid Administrator).
 
