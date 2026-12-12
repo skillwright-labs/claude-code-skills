@@ -75,6 +75,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [fastapi-development](skills/fastapi-development) | FastAPI: Pydantic v2, async pitfalls, SQLAlchemy 2.0, dependency overrides |
 | [laravel-development](skills/laravel-development) | Laravel: Eloquent N+1, Form Requests, policies, queues, Pest |
 | [terraform-infrastructure](skills/terraform-infrastructure) | Terraform: remote state, for_each vs count, moved blocks, safe plan/apply |
+| [git-version-control](skills/git-version-control) | Git: undo cheat sheet, reflog rescue, conflicts, force-with-lease |
+| [postgresql-database](skills/postgresql-database) | PostgreSQL: read EXPLAIN, indexes, lock-safe migrations, pooling |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -141,6 +143,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [travel-itinerary-planning](skills/travel-itinerary-planning) | Trip itineraries, pacing, booking order, entry rules, budgets |
 | [wedding-planning](skills/wedding-planning) | Wedding budget, timeline, vendor contracts, RSVP tracker, day-of plan |
 | [meal-prep-planning](skills/meal-prep-planning) | Meal plans, grocery lists, batch-cooking schedule, food-safety rules |
+| [home-gardening](skills/home-gardening) | Garden plans, planting calendar, soil, least-toxic pest fixes |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

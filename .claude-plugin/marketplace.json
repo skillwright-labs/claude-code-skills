@@ -978,6 +978,33 @@
       ],
       "description": "Weekly menus, grocery lists by section, prep-day schedules, food safety, budget meals.",
       "category": "lifestyle"
+    },
+    {
+      "name": "git-version-control",
+      "source": "./skills/git-version-control",
+      "skills": [
+        "."
+      ],
+      "description": "Git: undo safely, reflog rescue, merge vs rebase, conflicts, leaked secrets, team flows.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "postgresql-database",
+      "source": "./skills/postgresql-database",
+      "skills": [
+        "."
+      ],
+      "description": "Postgres: schema, indexes, EXPLAIN ANALYZE, locks, safe big-table migrations, vacuum, RLS.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "home-gardening",
+      "source": "./skills/home-gardening",
+      "skills": [
+        "."
+      ],
+      "description": "Vegetable and container gardens: frost-date calendars, soil, watering, IPM pest control.",
+      "category": "lifestyle"
     }
   ]
 }
