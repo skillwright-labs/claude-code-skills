@@ -17,11 +17,11 @@ Payment history (~35%), amounts owed/utilization (~30%), length of credit histor
 - **Pay on time** every month (autopay at least the minimum): a 30-day late payment can hurt for years.
 - **Keep utilization low**: total and per-card balances reported under ~30% of limits; under 10% is better for scores. Paying before the statement date lowers the reported balance.
 - Keep old accounts open (age and available credit) unless they have annual fees you don't want.
-- Apply for new credit sparingly; hard inquiries have a small, temporary effect; rate shopping for mortgages/auto loans within a short window counts as one inquiry for scoring.
+- Apply for new credit sparingly; hard inquiries have a small, temporary effect; rate shopping for mortgages/auto loans within about 14–45 days (depending on the scoring model) counts as one inquiry for scoring.
 
 ## 3. Credit reports
 
-US: free weekly reports from all three bureaus at AnnualCreditReport.com (the official site). Check for errors (accounts that aren't yours, wrong late payments, wrong balances) and dispute with the bureau and the creditor in writing, keeping copies. Identity theft: freeze credit at all three bureaus (free) and report at IdentityTheft.gov. Negative items generally stay up to 7 years (most bankruptcies up to 10).
+US: free weekly reports from all three bureaus at AnnualCreditReport.com (the official site). Check for errors (accounts that aren't yours, wrong late payments, wrong balances) and dispute with the bureau and the creditor in writing, keeping copies. Identity theft: freeze credit at all three bureaus (free) and report at IdentityTheft.gov. Negative items generally stay up to 7 years (Chapter 7 bankruptcy up to 10 years; Chapter 13 typically 7).
 
 ## 4. Building credit from scratch
 
@@ -46,15 +46,15 @@ Show both options with their payoff timeline and total interest when the user gi
 
 ## 7. Collections and collectors
 
-US: the Fair Debt Collection Practices Act limits collector behavior (no harassment, threats or deception); you can request debt validation in writing (within 30 days of first contact is best); check the statute of limitations in your state before paying very old debts (a payment can restart it in some states); get any settlement agreement in writing before paying; never give bank access to unverified collectors. Major bureaus no longer report paid medical collections, medical collections under $500, or medical debt in its first year (bureau policies; check current rules). If sued, respond by the deadline: ignoring a lawsuit leads to a default judgment.
+US: the Fair Debt Collection Practices Act limits collector behavior (no harassment, threats or deception); dispute the debt in writing within 30 days of receiving the collector's validation notice, and the collector must pause collection until it verifies the debt; check the statute of limitations in your state before paying very old debts (a payment can restart it in some states), and collectors can't sue or threaten to sue on time-barred debt (Regulation F); get any settlement agreement in writing before paying; never give bank access to unverified collectors. Major bureaus no longer report paid medical collections, medical collections under $500, or medical debt in its first year (voluntary bureau policies; the CFPB's January 2025 rule banning medical debt from credit reports was vacated by a federal court in July 2025, and some states have their own laws). If sued, respond by the deadline: ignoring a lawsuit leads to a default judgment.
 
 ## 8. Scams to avoid
 
-Companies that charge upfront fees for debt relief or credit repair (illegal in many cases in the US), promises to remove accurate negative information, advice to stop paying creditors without understanding consequences, and "new credit identity" schemes (illegal). Debt settlement can damage credit and may create taxable forgiven debt.
+Companies that charge upfront fees (in the US, credit repair firms can't charge until services are fully performed under the Credit Repair Organizations Act, and debt relief firms selling by phone can't charge until they've settled at least one debt and you've made a payment under it, under the Telemarketing Sales Rule), promises to remove accurate negative information, advice to stop paying creditors without understanding consequences, and "new credit identity" schemes (illegal). Debt settlement can damage credit and may create taxable forgiven debt.
 
 ## 9. Student loans (US)
 
-Federal and private loans differ: federal loans have income-driven repayment and forgiveness programs whose rules have changed repeatedly; check StudentAid.gov and the loan servicer for current options. Private loans: refinancing may lower rates but loses federal protections.
+Federal and private loans differ: federal loans have income-driven repayment and forgiveness programs whose rules have changed repeatedly (2025 legislation overhauled repayment plans: SAVE is ending and a new Repayment Assistance Plan, RAP, is being introduced); check StudentAid.gov and the loan servicer for current options. Private loans: refinancing may lower rates but loses federal protections.
 
 ## 10. Bankruptcy (last resort)
 

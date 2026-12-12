@@ -28,7 +28,7 @@ Learn landmarks rather than counting every line: Middle C, treble G (line 2), ba
 3. Repertoire (15–25 min): work on **sections**, not run-throughs: hands separately, slowly, with correct fingering; then hands together slowly; gradually increase tempo with a metronome (only when it's clean at the current speed).
 4. Sight-reading (5 min).
 5. Fun (5 min): play something you already know or improvise.
-Practice the hard bars first; fix mistakes immediately (don't practice errors); short daily practice beats long weekly sessions; record yourself to hear what to fix.
+Only 15–20 minutes? Warm-up 2 min, repertoire 12 min, sight-reading or fun 5 min. Practice the hard bars first; fix mistakes immediately (don't practice errors); short daily practice beats long weekly sessions; record yourself to hear what to fix.
 
 ## 6. Stuck on a passage
 

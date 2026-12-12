@@ -36,7 +36,7 @@ Horizon line = eye level. One-point (one vanishing point; looking straight down 
 
 ## 7. Light and shading
 
-Make a value scale (5–9 steps). On a lit sphere: highlight, light, core shadow (darkest on the form, where it turns away), reflected light (subtle), cast shadow (darkest near the contact point). Keep the light source consistent; separate light and shadow families first, then render. Shading techniques: hatching, cross-hatching, blending (sparingly), stippling.
+Make a value scale (5–9 steps). Before rendering anything, do a small 3–4 value thumbnail to plan lights and darks (flat-looking drawings usually lack a clear value plan). On a lit sphere: highlight, light, core shadow (darkest on the form, where it turns away), reflected light (subtle), cast shadow (darkest near the contact point). Keep the light source consistent; separate light and shadow families first, then render. Shading techniques: hatching, cross-hatching, blending (sparingly), stippling.
 
 ## 8. People
 
