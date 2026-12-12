@@ -2508,6 +2508,42 @@
       ],
       "description": "Apartment hunting: budget and upfront costs, rental scams, viewing checklist, landlord questions, applications, fair housing.",
       "category": "home"
+    },
+    {
+      "name": "background-jobs-queues",
+      "source": "./skills/background-jobs-queues",
+      "skills": [
+        "."
+      ],
+      "description": "Background jobs: Celery, Sidekiq, BullMQ, SQS, Temporal, idempotency, retries and dead letters, outbox pattern, scheduling, debugging.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "i18n-localization",
+      "source": "./skills/i18n-localization",
+      "skills": [
+        "."
+      ],
+      "description": "Internationalization: ICU plurals, i18next/next-intl, Intl formatting, RTL with logical CSS, hreflang, translation workflow, pseudo-locales.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "grpc-protobuf",
+      "source": "./skills/grpc-protobuf",
+      "skills": [
+        "."
+      ],
+      "description": "gRPC and Protocol Buffers: proto design, compatibility and Buf, streaming, deadlines, status codes, auth, load balancing, Connect.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "webassembly-basics",
+      "source": "./skills/webassembly-basics",
+      "skills": [
+        "."
+      ],
+      "description": "WebAssembly: Rust wasm-pack, Emscripten, JS boundary and memory, workers, SIMD, size optimization, WASI, edge and plugins.",
+      "category": "developer-tools"
     }
   ]
 }

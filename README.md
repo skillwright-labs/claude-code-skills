@@ -144,6 +144,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [web-auth-oauth](skills/web-auth-oauth) | Login, OAuth, passkeys and MFA done right |
 | [websockets-realtime](skills/websockets-realtime) | WebSockets, SSE and realtime scaling |
 | [email-deliverability](skills/email-deliverability) | SPF/DKIM/DMARC and inbox placement |
+| [background-jobs-queues](skills/background-jobs-queues) | Reliable job queues and cron |
+| [i18n-localization](skills/i18n-localization) | Ship your app in many languages |
+| [grpc-protobuf](skills/grpc-protobuf) | gRPC APIs and proto evolution |
+| [webassembly-basics](skills/webassembly-basics) | Rust/C++ to Wasm, browser and server |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
