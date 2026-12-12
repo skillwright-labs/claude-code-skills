@@ -1869,6 +1869,42 @@
       ],
       "description": "Climbing: gym start, grades, technique drills, finger-safe training, partner checks, going outdoors.",
       "category": "lifestyle"
+    },
+    {
+      "name": "sql-server-tsql",
+      "source": "./skills/sql-server-tsql",
+      "skills": [
+        "."
+      ],
+      "description": "SQL Server/T-SQL: indexes, execution plans, sargable queries, parameter sniffing, deadlocks, TRY/CATCH, backups.",
+      "category": "data"
+    },
+    {
+      "name": "golf-improvement",
+      "source": "./skills/golf-improvement",
+      "skills": [
+        "."
+      ],
+      "description": "Golf: setup fundamentals, slice/hook/fat fixes, short game, putting, course management, practice, handicap.",
+      "category": "sports"
+    },
+    {
+      "name": "yoga-practice",
+      "source": "./skills/yoga-practice",
+      "skills": [
+        "."
+      ],
+      "description": "Yoga: styles, beginner sequence, alignment and props, breath, injury-safe practice, pregnancy and older adults.",
+      "category": "health"
+    },
+    {
+      "name": "swimming-technique",
+      "source": "./skills/swimming-technique",
+      "skills": [
+        "."
+      ],
+      "description": "Swimming: water confidence, breathing, freestyle drills, other strokes, workouts, open water and triathlon.",
+      "category": "sports"
     }
   ]
 }
