@@ -1761,6 +1761,42 @@
       ],
       "description": "BigQuery: bytes-scanned cost control, partitioning/clustering, UNNEST/QUALIFY SQL, loading, security, errors.",
       "category": "data"
+    },
+    {
+      "name": "helm-charts",
+      "source": "./skills/helm-charts",
+      "skills": [
+        "."
+      ],
+      "description": "Helm: chart structure, templating with nindent/include/required, values schema, safe upgrades, testing, errors.",
+      "category": "devops"
+    },
+    {
+      "name": "pulumi-iac",
+      "source": "./skills/pulumi-iac",
+      "skills": [
+        "."
+      ],
+      "description": "Pulumi: stacks, config secrets, Output handling, components, aliases for safe refactors, state, testing.",
+      "category": "devops"
+    },
+    {
+      "name": "neovim-config",
+      "source": "./skills/neovim-config",
+      "skills": [
+        "."
+      ],
+      "description": "Neovim: Vim motions, Lua init.lua, lazy.nvim, 0.11+ LSP, formatting, fuzzy finding, troubleshooting.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "tableau-dashboards",
+      "source": "./skills/tableau-dashboards",
+      "skills": [
+        "."
+      ],
+      "description": "Tableau: relationships, calcs, table calc Compute Using, LODs, order of operations, design, performance.",
+      "category": "data"
     }
   ]
 }

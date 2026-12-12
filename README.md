@@ -116,6 +116,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [elasticsearch-search](skills/elasticsearch-search) | Elasticsearch: mappings, queries, relevance, vectors |
 | [snowflake-data-warehouse](skills/snowflake-data-warehouse) | Snowflake: costs, loading, tuning, RBAC |
 | [bigquery-analytics](skills/bigquery-analytics) | BigQuery: cheap queries, table design, errors |
+| [helm-charts](skills/helm-charts) | Helm: charts, templates, upgrade/rollback errors |
+| [pulumi-iac](skills/pulumi-iac) | Pulumi: IaC in TS/Python with safe refactors |
+| [neovim-config](skills/neovim-config) | Neovim: Lua config, LSP, learning motions |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -162,6 +165,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [agile-scrum-jira](skills/agile-scrum-jira) | Agile/Jira: stories, sprint plans, JQL, retros |
 | [power-bi-dax](skills/power-bi-dax) | Power BI/DAX: models, measures, wrong totals |
 | [excel-vba-macros](skills/excel-vba-macros) | Excel VBA: macros written and debugged safely |
+| [tableau-dashboards](skills/tableau-dashboards) | Tableau: LODs, table calcs, fast dashboards |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
