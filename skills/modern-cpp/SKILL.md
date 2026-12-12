@@ -20,6 +20,7 @@ Standard version (`-std=c++20` etc.), compiler and version (GCC, Clang, MSVC), b
 
 ```cpp
 #include <algorithm>
+#include <cstdio>
 #include <expected>      // C++23; use a library such as tl::expected on older standards
 #include <fstream>
 #include <ranges>
@@ -45,7 +46,7 @@ int main() {
     for (const auto& o : orders | std::views::take(3)) std::printf("%s %.2f\n", o.id.c_str(), o.total);
 }
 ```
-(Add `#include <cstdio>` for `printf`; `std::print` from `<print>` is C++23 where supported.)
+(Or use `std::println` from `<print>`: GCC 14+, Clang 18+ with libc++, MSVC 17.7+.)
 
 ## 4. Error handling
 

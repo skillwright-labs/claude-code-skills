@@ -44,21 +44,21 @@ create index on public.notes (user_id);
 ```
 - `using` filters rows that can be seen/changed; `with check` validates new/updated rows.
 - Wrapping `auth.uid()` in `(select ...)` lets Postgres evaluate it once per query (a documented performance tip); index columns used in policies.
-- Team/multi-tenant access: a membership table and policies using `exists (select 1 from memberships m where m.org_id = notes.org_id and m.user_id = (select auth.uid()))`, or security-definer helper functions in a private schema.
+- Team/multi-tenant access: add an `org_id` column and a membership table, with policies using `exists (select 1 from memberships m where m.org_id = notes.org_id and m.user_id = (select auth.uid()))`, or security-definer helper functions in a private schema (needed when policies on `memberships` query `memberships`, which would recurse).
 - **Empty results instead of errors** usually means RLS filtered everything: check the policy, the role (`anon` vs. `authenticated`), and that the user is actually signed in on that request.
 - Test policies with multiple users; the Security Advisor/linter flags tables without RLS.
 
 ## 4. Auth
 
-Supabase Auth issues JWTs; `auth.users` is managed by Supabase (store profile data in `public.profiles` keyed by the user id, created by a trigger or on sign-up). Server-side frameworks: use the SSR helpers (`@supabase/ssr`) with cookies, and verify the user on the server with `getUser()`/claims verification rather than trusting unverified session data. Configure redirect URLs, email templates, rate limits and a custom SMTP provider for production email.
+Supabase Auth issues JWTs; `auth.users` is managed by Supabase (store profile data in `public.profiles` keyed by the user id, created by a trigger or on sign-up). Server-side frameworks: use the SSR helpers (`@supabase/ssr`) with cookies, and verify the user on the server with `supabase.auth.getClaims()` (verifies the JWT locally with asymmetric keys) or `getUser()` (calls the Auth server); never trust `getSession()` on the server. Configure redirect URLs, email templates, rate limits and a custom SMTP provider for production email.
 
 ## 5. Storage, Realtime, Edge Functions
 
-Storage buckets private by default with policies on `storage.objects` (e.g. path prefix equals the user id); signed URLs for temporary access. Realtime respects RLS for Postgres Changes when configured; use Broadcast/Presence for ephemeral events. Edge Functions (Deno) for webhooks, third-party API calls with secrets, and server-side logic; set secrets with `supabase secrets set`.
+Storage buckets private by default with policies on `storage.objects` (e.g. path prefix equals the user id); signed URLs for temporary access. Realtime respects RLS for Postgres Changes (add the table to the `supabase_realtime` publication first); use Broadcast/Presence for ephemeral events. Edge Functions (Deno) for webhooks, third-party API calls with secrets, and server-side logic; set secrets with `supabase secrets set`.
 
 ## 6. Workflow
 
-Supabase CLI: `supabase init`, `supabase start` (local stack), `supabase migration new add_notes`, `supabase db reset` locally, `supabase db push` to deploy migrations; generate types with `supabase gen types typescript`. Keep schema changes in migrations (not only dashboard edits) and review them in pull requests. Backups and point-in-time recovery depend on the plan.
+Supabase CLI: `supabase init`, `supabase start` (local stack), `supabase migration new add_notes`, `supabase db reset` locally, `supabase link --project-ref <ref>` then `supabase db push` to deploy migrations; generate types with `supabase gen types typescript --local > types/database.ts` (or `--project-id <ref>`). Keep schema changes in migrations (not only dashboard edits) and review them in pull requests. Backups and point-in-time recovery depend on the plan.
 
 ## 7. Common mistakes
 

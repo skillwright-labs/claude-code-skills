@@ -28,7 +28,7 @@ Validations in models and constraints in the database (`null: false`, foreign ke
 
 ## 3. Migrations
 
-`bin/rails g migration AddStatusToOrders status:string:index`, review, `bin/rails db:migrate`; reversible `change` methods; add foreign keys and indexes; for large tables add columns without defaults that rewrite tables (check DB version), backfill in batches (`in_batches`), add indexes concurrently on Postgres (`algorithm: :concurrently` with `disable_ddl_transaction!`); the `strong_migrations` gem catches risky operations. Never edit migrations already run in production.
+`bin/rails g migration AddStatusToOrders status:string:index`, review, `bin/rails db:migrate`; reversible `change` methods; add foreign keys and indexes; on Postgres 11+ a constant default doesn't rewrite the table (volatile defaults do), backfill in batches (`in_batches`), add indexes concurrently on Postgres (`algorithm: :concurrently` with `disable_ddl_transaction!`); the `strong_migrations` gem catches risky operations. Never edit migrations already run in production.
 
 ## 4. Queries and N+1
 
@@ -36,7 +36,7 @@ Validations in models and constraints in the database (`null: false`, foreign ke
 
 ## 5. Controllers and routes
 
-RESTful `resources` routes; thin controllers; **strong parameters** (`params.expect(order: [:customer_id, :notes])` in Rails 8, or `require(...).permit(...)`); scope records to the current user (`current_user.orders.find(params[:id])`) for authorization, or use Pundit/Action Policy; respond with proper status codes (`status: :unprocessable_entity` on failed form submissions so Turbo renders errors).
+RESTful `resources` routes; thin controllers; **strong parameters** (`params.expect(order: [:customer_id, :notes])` in Rails 8, or `require(...).permit(...)`); scope records to the current user (`current_user.orders.find(params[:id])` with Devise; the Rails 8 generator provides `Current.user` instead, so `Current.user.orders.find(...)`) for authorization, or use Pundit/Action Policy; respond with proper status codes (`status: :unprocessable_content`, i.e. 422, on failed form submissions so Turbo renders errors; older Rack: `:unprocessable_entity`).
 
 ## 6. Hotwire
 
@@ -44,7 +44,7 @@ Turbo Drive for fast navigation, Turbo Frames to update parts of a page, Turbo S
 
 ## 7. Auth, jobs, mail, caching
 
-Rails 8 `bin/rails generate authentication` for session-based auth (or Devise in existing apps); `has_secure_password`; rate limiting with `rate_limit` in controllers (7.2+). Active Job with Solid Queue (or Sidekiq) for slow work, idempotent jobs, retries with `retry_on`; Action Mailer with `deliver_later`; fragment and low-level caching (`Rails.cache.fetch`) with cache keys from records.
+Rails 8 `bin/rails generate authentication` for session-based auth (gives `Current.user`, `allow_unauthenticated_access`, password reset; no sign-up, add that yourself) (or Devise in existing apps); `has_secure_password`; rate limiting with `rate_limit` in controllers (7.2+). Active Job with Solid Queue (or Sidekiq) for slow work, idempotent jobs, retries with `retry_on`; Action Mailer with `deliver_later`; fragment and low-level caching (`Rails.cache.fetch`) with cache keys from records.
 
 ## 8. Testing
 

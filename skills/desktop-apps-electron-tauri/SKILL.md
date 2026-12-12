@@ -70,7 +70,7 @@ fn main() {
 import { invoke } from '@tauri-apps/api/core';
 const message = await invoke('greet', { name: 'Ada' });
 ```
-Tauri v2 uses **capabilities and permissions** (JSON/TOML files) to allow specific plugin APIs per window; grant only what's needed (e.g. file system scoped to app data directories). Official plugins cover fs, dialog, shell, updater, notifications, store and more.
+Tauri v2 uses **capabilities and permissions** (JSON/TOML files) to allow specific plugin APIs per window; grant only what's needed (e.g. file system scoped to app data directories). Official plugins cover fs, dialog, shell, updater, notifications, store and more. Example: `npm run tauri add dialog`, then `src-tauri/capabilities/default.json` with `{"identifier": "default", "windows": ["main"], "permissions": ["core:default", "dialog:default"]}`.
 
 ## 4. Native features
 
@@ -79,7 +79,7 @@ Menus (application and context), system tray, notifications, global shortcuts, d
 ## 5. Packaging, signing, updates
 
 - Electron: Electron Forge or electron-builder to create installers (DMG/pkg, NSIS/MSI/MSIX, AppImage/deb/rpm). Tauri: `tauri build` produces platform bundles.
-- **Code signing**: macOS requires a Developer ID certificate, hardened runtime and **notarization** for apps distributed outside the App Store; Windows needs a code signing certificate (cloud signing services or Azure Trusted Signing are options) to avoid SmartScreen warnings. Keep signing keys in CI secrets.
+- **Code signing**: macOS requires a Developer ID certificate, hardened runtime and **notarization** for apps distributed outside the App Store (`xcrun notarytool submit … --wait` then `xcrun stapler staple`; Forge and electron-builder do this via `@electron/notarize`); Windows needs a code signing certificate (cloud signing services or Azure Trusted Signing, recently rebranded Artifact Signing, are options) to avoid SmartScreen warnings. Keep signing keys in CI secrets.
 - **Auto-updates**: Electron's `autoUpdater` with update servers or electron-updater with GitHub releases; Tauri's updater plugin with signed update artifacts (keep the private update key safe; losing it breaks updates).
 - Build each platform on its own OS (or CI runners per OS) for reliable signing.
 
