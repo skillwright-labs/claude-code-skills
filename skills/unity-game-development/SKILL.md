@@ -23,7 +23,8 @@ public class PlayerMover : MonoBehaviour
 
     void Awake() => rb = GetComponent<Rigidbody>();
 
-    // Called by PlayerInput (Send Messages) or wired from an Input Action
+    // Called by PlayerInput set to Send/Broadcast Messages. For "Invoke Unity Events" use:
+    // public void OnMove(InputAction.CallbackContext ctx) => moveInput = ctx.ReadValue<Vector2>();
     public void OnMove(UnityEngine.InputSystem.InputValue value) => moveInput = value.Get<Vector2>();
 
     void FixedUpdate()
@@ -39,7 +40,7 @@ Lifecycle: `Awake` (own references) → `OnEnable` → `Start` (references to ot
 
 - **Prefabs** for reusable objects; prefab variants for variations.
 - **ScriptableObjects** for data (weapon stats, enemy configs, item databases) and for decoupled events.
-- Small components with single responsibilities; avoid one giant `GameManager`. Communicate via events (C# events/UnityEvents) rather than `FindObjectOfType` every frame.
+- Small components with single responsibilities; avoid one giant `GameManager`. Communicate via events (C# events/UnityEvents) rather than searching every frame (`FindObjectOfType` is obsolete in Unity 6; use `FindFirstObjectByType`/`FindAnyObjectByType` sparingly, e.g. once in `Awake`).
 - Cache `GetComponent` results; never call `Find*` in `Update`.
 - Scenes for levels/menus; additive loading for shared systems; `DontDestroyOnLoad` sparingly.
 
@@ -64,7 +65,7 @@ Profile first (Window → Analysis → Profiler, on the target device). Usual wi
 
 ## 8. Builds
 
-Build Profiles/Build Settings: add scenes, platform switch, player settings (company/product name, icons, bundle ID). Mobile: Android SDK/JDK via Unity Hub modules, IL2CPP + ARM64 for Google Play; iOS builds produce an Xcode project (Mac required). WebGL: compression settings must match the web server's headers; test memory limits.
+Build Profiles/Build Settings: add scenes, platform switch, player settings (company/product name, icons, bundle ID). Mobile: Android SDK/JDK via Unity Hub modules, IL2CPP + ARM64 for Google Play (which also requires a current target API level and 16 KB page-size support, so use a recent Unity 6 or 2022.3 patch); iOS builds produce an Xcode project (Mac required). Web (called WebGL before Unity 6): compression settings must match the web server's headers; test memory limits.
 
 ## Output
 

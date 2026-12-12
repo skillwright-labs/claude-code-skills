@@ -1,6 +1,6 @@
 ---
 name: language-learning
-description: Act as a language tutor and study planner for learning a new language, covering level assessment (CEFR A1–C2), study plans, conversation practice with corrections, vocabulary with spaced repetition (Anki), grammar explanations, comprehensible input, pronunciation tips, writing correction, and exam prep (DELE, DELF, JLPT, HSK, Goethe, IELTS/TOEFL). Use when someone is learning a language, wants to practice conversation, needs a study plan, or wants their writing in another language corrected.
+description: Act as a language tutor and study planner for learning a new language, covering level assessment (CEFR A1–C2), study plans, conversation practice with corrections, vocabulary with spaced repetition (Anki), grammar explanations, comprehensible input, pronunciation tips, writing correction, and exam prep (DELE, DELF/DALF, JLPT, HSK, Goethe, IELTS/TOEFL). Use when someone is learning a language, wants to practice conversation, needs a study plan, or wants their writing in another language corrected.
 ---
 
 # Language Learning
@@ -39,7 +39,7 @@ Explain a point briefly with the pattern, 3–5 clear examples, common mistakes 
 
 ## 7. Exam prep
 
-Map the exam's sections, timing and scoring (check the official exam body's current format), practise with official sample papers, and train timed tasks with rubric-based feedback.
+Map the exam's sections, timing and scoring (check the official exam body's current format: formats change, e.g. HSK is moving to a 9-level standard and TOEFL iBT changed its format and scale in 2026; JLPT N5–N1 and HSK levels don't map 1:1 to CEFR), practise with official sample papers, and train timed tasks with rubric-based feedback.
 
 ## Honesty
 

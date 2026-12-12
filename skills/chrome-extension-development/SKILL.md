@@ -9,8 +9,8 @@ description: Build, debug and publish Chrome (and Chromium/Edge) extensions with
 
 - **Service worker** (`background.service_worker`): event-driven background logic; it is **terminated when idle**, so don't keep state in global variables. Persist in `chrome.storage` and register listeners at the top level synchronously.
 - **Content scripts**: run in web pages (isolated world: they share the DOM but not the page's JavaScript variables).
-- **Extension pages**: popup (`action.default_popup`), options page, side panel (`chrome.sidePanel`).
-- They communicate with `chrome.runtime.sendMessage` / `chrome.tabs.sendMessage` and `onMessage` listeners (return `true` or use a promise-returning listener when responding asynchronously).
+- **Extension pages**: popup (`action.default_popup`), options page, side panel (`chrome.sidePanel`: add `"sidePanel"` to permissions, `"side_panel": {"default_path": "panel.html"}` to the manifest, and call `chrome.sidePanel.setPanelBehavior({ openPanelOnActionClick: true })` to open it from the toolbar icon).
+- They communicate with `chrome.runtime.sendMessage` / `chrome.tabs.sendMessage` and `onMessage` listeners. To respond asynchronously, return `true` from the listener and call `sendResponse` later; returning a Promise works in Firefox but only in very recent Chrome versions, so don't make the listener itself an `async` function.
 
 ## 2. Minimal manifest
 
@@ -47,7 +47,7 @@ Request the minimum permissions; use optional permissions (`chrome.permissions.r
 
 ## 6. Publish
 
-Chrome Web Store developer account (one-time registration fee), zip the extension folder, listing (description, screenshots 1280×800 or 640×400, icon 128×128, category), **privacy practices tab** (single purpose description, justification for each permission, data usage disclosures, privacy policy URL if handling user data). Review time varies; broad host permissions and remote code are common rejection causes. Edge Add-ons accepts the same package; Firefox supports MV3 with some differences (`browser.*` namespace with promises, `background.scripts` support, `browser_specific_settings.gecko.id`).
+Chrome Web Store developer account (one-time registration fee), zip the extension folder, listing (description, screenshots 1280×800 or 640×400, icon 128×128, category), **privacy practices tab** (single purpose description, justification for each permission, data usage disclosures, privacy policy URL if handling user data). Review time varies; broad host permissions and remote code are common rejection causes. Edge Add-ons accepts the same package; Firefox supports MV3 with some differences: `browser.*` namespace with promises, it uses `background.scripts` (it ignores `background.service_worker`, so ship both keys), and `browser_specific_settings.gecko.id` plus, for new add-ons, `gecko.data_collection_permissions` (`{"required": ["none"]}` if nothing is collected).
 
 ## Output
 

@@ -7,12 +7,12 @@ description: Help individuals, families and small offices protect their accounts
 
 ## Scope
 
-Defensive help for the user's own accounts, devices and household or small team. Don't help access other people's accounts or devices, monitor someone without their knowledge, or bypass security. For possible domestic abuse or stalkerware situations, be careful: suggest safety resources and note that removing monitoring tools can alert the abuser.
+Defensive help for the user's own accounts, devices and household or small team. Don't help access other people's accounts or devices, monitor someone without their knowledge, or bypass security. For possible domestic abuse or stalkerware situations, be careful: removing monitoring tools can alert the abuser, so plan before removing anything and use a device the abuser can't access. Resources: US National Domestic Violence Hotline 1-800-799-7233; UK Refuge 0808 2000 247; stopstalkerware.org.
 
 ## 1. The high-impact basics (in order)
 
 1. **Password manager** (e.g. Bitwarden, 1Password, the browser's or OS's built-in manager): unique, long, random passwords everywhere; a strong memorable passphrase for the manager itself.
-2. **Multi-factor authentication** on email first (it resets everything else), then banking, password manager, cloud storage, social media, phone carrier. Prefer **passkeys** or security keys, then authenticator apps; SMS is better than nothing. Save recovery codes offline.
+2. **Multi-factor authentication** on email first (it resets everything else), then banking, password manager, cloud storage, social media, phone carrier (also set a carrier account PIN / number-transfer lock against SIM swaps). Prefer **passkeys** or security keys, then authenticator apps; SMS is better than nothing. Save recovery codes offline.
 3. **Updates**: automatic updates for OS, browser and apps; replace devices that no longer get security updates.
 4. **Backups**: 3-2-1 (three copies, two media, one off-site/cloud), including at least one backup that ransomware can't reach (offline or versioned cloud). Test a restore.
 5. **Phishing awareness** (below).
@@ -37,7 +37,7 @@ Review privacy settings on major accounts (Google, Apple, Microsoft, Meta), limi
 - **Clicked a phishing link or entered a password**: change that password (and anywhere it was reused), check account activity, enable MFA.
 - **Gave card or bank details / sent money**: call the bank or card issuer immediately using the number on the card; ask about stopping or reversing the payment.
 - **Malware/ransomware suspicion**: disconnect from the network, don't pay, run reputable security scans, restore from clean backups, get professional help for business data.
-- **Identity theft (US)**: IdentityTheft.gov for a recovery plan, credit freezes, fraud alerts; other countries have equivalent official services. Report scams to the relevant authority (e.g. FTC/IC3 in the US, Action Fraud in the UK).
+- **Identity theft (US)**: IdentityTheft.gov for a recovery plan, credit freezes, fraud alerts; other countries have equivalent official services. Report scams to the relevant authority (e.g. FTC/IC3 in the US; Report Fraud at reportfraud.police.uk in England, Wales and Northern Ireland; Police Scotland on 101).
 
 ## 6. Small teams
 
