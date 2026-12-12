@@ -62,6 +62,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [data-visualization](skills/data-visualization) | Right chart for the question, honest scales, matplotlib/Plotly/D3, dashboards |
 | [chrome-extension-development](skills/chrome-extension-development) | Chrome MV3 extensions: service workers, messaging, permissions, Web Store |
 | [unity-game-development](skills/unity-game-development) | Unity C#: lifecycle, input, physics, ScriptableObjects, common errors, builds |
+| [kubernetes-basics](skills/kubernetes-basics) | Kubernetes: manifests, probes, Services/Ingress, Helm, debugging pods |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -92,6 +93,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [notion-workspace](skills/notion-workspace) | Notion: databases, relations, Formulas 2.0, dashboards, automations, API |
 | [grant-writing](skills/grant-writing) | Grant proposals: funder fit, logic models, SMART objectives, budgets |
 | [product-requirements](skills/product-requirements) | PRDs, user stories, success metrics, RICE/MoSCoW prioritization |
+| [real-estate-agent-assistant](skills/real-estate-agent-assistant) | Listing copy (fair-housing safe), CMA narratives, client follow-ups |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -102,6 +104,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [medical-school-study](skills/medical-school-study) | USMLE/COMLEX study: mechanisms, original vignettes, Anki cards, schedules |
 | [economics-analysis](skills/economics-analysis) | Economics: models, FRED/World Bank data, econometrics (FE, IV, DiD, RD) |
 | [language-learning](skills/language-learning) | Language tutor: level check, plans, conversation with corrections, Anki |
+| [teacher-lesson-planning](skills/teacher-lesson-planning) | Lesson and unit plans, differentiation, rubrics, quizzes with keys |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -113,6 +116,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [podcast-production](skills/podcast-production) | Podcasts: episode prep, budget recording, editing chain, loudness, publishing |
 | [tax-document-organizer](skills/tax-document-organizer) | Tax-season document checklist, expense categories, accountant summary |
 | [personal-cybersecurity](skills/personal-cybersecurity) | Passwords, MFA/passkeys, phishing, home Wi-Fi, backups, what to do if hacked |
+| [event-planning](skills/event-planning) | Events: budget, timeline, vendor questions, invitations, run of show |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

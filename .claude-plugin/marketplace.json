@@ -726,6 +726,42 @@
       ],
       "description": "Protect accounts and devices: passwords, MFA/passkeys, phishing, backups, after a hack.",
       "category": "lifestyle"
+    },
+    {
+      "name": "kubernetes-basics",
+      "source": "./skills/kubernetes-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Deploy and debug on Kubernetes: manifests, probes, Ingress/Gateway, Helm, kubectl triage.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "real-estate-agent-assistant",
+      "source": "./skills/real-estate-agent-assistant",
+      "skills": [
+        "."
+      ],
+      "description": "Fair-housing-safe listing copy, CMA narratives, client emails, transaction checklists.",
+      "category": "productivity"
+    },
+    {
+      "name": "teacher-lesson-planning",
+      "source": "./skills/teacher-lesson-planning",
+      "skills": [
+        "."
+      ],
+      "description": "Standards-aligned lesson plans, differentiation, rubrics, quizzes with answer keys.",
+      "category": "education"
+    },
+    {
+      "name": "event-planning",
+      "source": "./skills/event-planning",
+      "skills": [
+        "."
+      ],
+      "description": "Plan weddings, parties and conferences: budget, timeline, vendors, run of show.",
+      "category": "lifestyle"
     }
   ]
 }
