@@ -83,6 +83,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [graphql-api](skills/graphql-api) | GraphQL: schema design, DataLoader, pagination, query limits |
 | [web-accessibility](skills/web-accessibility) | Accessibility: WCAG 2.2 audit, keyboard/screen reader tests, ARIA patterns |
 | [rag-llm-apps](skills/rag-llm-apps) | RAG apps: chunking, hybrid retrieval, evals, prompt-injection safety |
+| [mongodb-database](skills/mongodb-database) | MongoDB: schema patterns, aggregation, ESR indexes, explain |
+| [tailwind-css](skills/tailwind-css) | Tailwind v4: @theme, variants, dark mode, why a class doesn't apply |
+| [svelte-sveltekit](skills/svelte-sveltekit) | Svelte 5 runes, SvelteKit load/actions, migration from Svelte 4 |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -160,6 +163,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [screenwriting](skills/screenwriting) | Screenplays and TV pilots: beat sheets, format, coverage-style notes |
 | [home-buying-guide](skills/home-buying-guide) | Home buying: affordability, mortgages, offers, inspection, closing |
 | [retirement-planning-basics](skills/retirement-planning-basics) | Retirement basics: targets, accounts by country, projections (education only) |
+| [better-sleep](skills/better-sleep) | Sleep diary, routines, CBT-I techniques, when to see a doctor |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

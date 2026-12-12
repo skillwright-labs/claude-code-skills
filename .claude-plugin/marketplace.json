@@ -1149,6 +1149,42 @@
       ],
       "description": "YouTube: ideas, honest titles/thumbnails, retention scripts, analytics, monetization rules.",
       "category": "marketing"
+    },
+    {
+      "name": "mongodb-database",
+      "source": "./skills/mongodb-database",
+      "skills": [
+        "."
+      ],
+      "description": "MongoDB: embed vs reference, aggregation, ESR indexes, explain plans, transactions, security.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "tailwind-css",
+      "source": "./skills/tailwind-css",
+      "skills": [
+        "."
+      ],
+      "description": "Tailwind v4/v3: @theme tokens, variants, dark mode, tailwind-merge, classes that don't apply.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "svelte-sveltekit",
+      "source": "./skills/svelte-sveltekit",
+      "skills": [
+        "."
+      ],
+      "description": "Svelte 5 runes and SvelteKit: load, form actions, hooks, env, adapters, migration.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "better-sleep",
+      "source": "./skills/better-sleep",
+      "skills": [
+        "."
+      ],
+      "description": "Evidence-based sleep habits, sleep diary, CBT-I techniques, shift work, jet lag, red flags.",
+      "category": "health"
     }
   ]
 }
