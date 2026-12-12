@@ -13,10 +13,13 @@ What the server should let the AI do (read-only lookups vs. actions with side ef
 
 MCP is a standard way to give AI clients **tools** (functions the model can call), **resources** (data the client can read and attach) and **prompts** (reusable templates). It fits when several clients should share the same integration, or when you want the AI to call your system safely through a narrow, documented interface. For a one-off script, a CLI the agent can run may be simpler.
 
-## 3. Python (FastMCP in the official SDK)
+## 3. Python (official SDK)
+
+The examples below use the v1 SDK APIs (pin `"mcp[cli]<2"` and `@modelcontextprotocol/sdk@1`). The v2 SDKs rename and split things (Python: `from mcp.server import MCPServer` instead of `FastMCP`; TypeScript: separate `@modelcontextprotocol/server` and `/client` packages with zod v4 `z.object(...)` schemas): check the current README and migration guide before mixing versions.
+
 
 ```python
-# server.py   (pip install "mcp[cli]"  or  uv add "mcp[cli]")
+# server.py   (pip install "mcp[cli]<2"  or  uv add "mcp[cli]<2")
 from mcp.server.fastmcp import FastMCP
 
 mcp = FastMCP("orders")
@@ -78,8 +81,8 @@ SDK APIs evolve: check the current README for method names (older examples use `
 
 ## 6. Transports
 
-- **stdio**: the client launches the server as a subprocess; for local tools. **Never print to stdout** except protocol messages: log to stderr or a file, or stdout corruption breaks the connection.
-- **Streamable HTTP**: for remote/shared servers (replaced the older HTTP+SSE transport in the 2025 spec revisions); put it behind HTTPS, add authentication (the spec defines OAuth-based authorization for remote servers), and validate the Origin header for local HTTP servers to prevent DNS rebinding.
+- **stdio**: the client launches the server as a subprocess; for local tools. **Never print to stdout** except protocol messages: log to stderr or a file (protocol-level logging is deprecated in the latest spec), or stdout corruption breaks the connection.
+- **Streamable HTTP**: for remote/shared servers (replaced the older HTTP+SSE transport in the 2025 spec revisions, and the 2026-07-28 spec revision made it stateless, with no session ID or initialize handshake); put it behind HTTPS, add authentication (the spec defines OAuth-based authorization for remote servers; Client ID Metadata Documents are now preferred over dynamic client registration), and validate the Origin header for local HTTP servers to prevent DNS rebinding.
 
 ## 7. Connecting to clients
 
@@ -89,13 +92,13 @@ claude mcp add orders -- python /path/to/server.py            # local stdio serv
 claude mcp add --transport http docs https://example.com/mcp  # remote server
 claude mcp list
 ```
-Scopes: local (default, just you in this project), project (checked-in `.mcp.json` shared with the team), user (all your projects). Use `/mcp` inside Claude Code to see status and authenticate. Environment variables for secrets: `claude mcp add orders -e API_KEY=... -- ...` (don't commit secrets in `.mcp.json`; reference environment variables instead).
+Scopes: local (default, just you in this project), project (checked-in `.mcp.json` shared with the team), user (all your projects). Use `/mcp` inside Claude Code to see status and authenticate. Options go before the server name: `claude mcp add --env API_KEY=$API_KEY --scope project orders -- python /path/to/server.py`. Don't commit secrets in `.mcp.json`; it expands `${VAR}` and `${VAR:-default}` from the environment.
 
 Claude Desktop: add the server to its config file (`claude_desktop_config.json`) under `mcpServers` with `command`, `args` and `env`, then restart the app; or install a packaged desktop extension.
 
 ## 8. Testing and debugging
 
-- **MCP Inspector**: `npx @modelcontextprotocol/inspector python server.py` (or `mcp dev server.py` with the Python CLI) to list tools, call them with test inputs, and see raw messages.
+- **MCP Inspector**: `npx @modelcontextprotocol/inspector python server.py` (or `uv run mcp dev server.py` with the Python SDK's `cli` extra) to list tools, call them with test inputs, and see raw messages.
 - Unit-test tool functions directly, without the protocol.
 - Connection failures: wrong absolute path or interpreter (use the full path to the venv's Python or `uv run`), missing dependencies in that environment, stdout logging, server crashing on startup (run the command manually), missing env vars.
 

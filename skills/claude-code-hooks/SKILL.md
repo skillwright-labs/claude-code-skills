@@ -17,7 +17,9 @@ Hooks are for **deterministic** rules ("always run the formatter after edits", "
 - `.claude/settings.json`: project, checked in, shared with the team.
 - `.claude/settings.local.json`: project, personal, not committed.
 - Enterprise managed policy settings can also define hooks.
-Use `/hooks` in Claude Code to view and edit them. Changes made by editing files directly may need review via `/hooks` or a restart before they take effect (a safety measure against hooks being changed mid-session).
+`/hooks` in Claude Code shows the configured hooks (read-only); edits to the settings files are picked up automatically.
+
+**Windows**: hooks run under Git Bash (or PowerShell if Git Bash isn't installed), and `python3` often doesn't exist: call `python` or the full interpreter path.
 
 ## 3. Structure
 
@@ -41,7 +43,7 @@ Use `/hooks` in Claude Code to view and edit them. Changes made by editing files
   }
 }
 ```
-`matcher` applies to tool events and is a tool name or regex (`Edit|Write`, `Bash`, `mcp__github__.*`); omit it or use `*` to match all. `$CLAUDE_PROJECT_DIR` points at the project root.
+`matcher` applies to tool events and is a tool name or regex (`Edit|Write`, `Bash`, `mcp__github__.*`); omit it, or use `*` or `""`, to match all. Some events (e.g. UserPromptSubmit, Stop) ignore matchers. Besides `command`, hooks can be of type `http`, `mcp_tool`, `prompt` or `agent`; command hooks default to a 600-second timeout. `$CLAUDE_PROJECT_DIR` points at the project root.
 
 ## 4. Events
 
@@ -50,9 +52,12 @@ Use `/hooks` in Claude Code to view and edit them. Changes made by editing files
 - **UserPromptSubmit**: when the user submits a prompt; can add context or block.
 - **Notification**: when Claude Code sends a notification (e.g. needs permission, idle).
 - **Stop** / **SubagentStop**: when Claude (or a subagent) finishes responding; can tell it to keep going.
+- **PermissionRequest**: when a permission dialog would be shown; can allow or deny.
+- **PostToolUseFailure**: after a tool call fails.
+- **SubagentStart**: when a subagent starts.
 - **PreCompact**: before context compaction.
 - **SessionStart** / **SessionEnd**: at session start (stdout can be added as context) and end.
-Check the current hooks reference for newer events and fields.
+There are many more events (over 30); check the current hooks reference.
 
 ## 5. Input and output
 
@@ -72,7 +77,7 @@ For finer control, print JSON to stdout with exit 0, e.g. for PreToolUse:
   "permissionDecision": "deny",
   "permissionDecisionReason": "Force-pushing to main is blocked. Push a branch instead."}}
 ```
-(`allow` skips the permission prompt; `ask` asks the user.) Stop hooks can return `{"decision": "block", "reason": "Tests are failing; fix them before finishing."}`; guard against infinite loops by checking the `stop_hook_active` input field.
+(`allow` skips the permission prompt, `ask` asks the user, `defer` leaves the decision to the normal flow.) Stop hooks can return `{"decision": "block", "reason": "Tests are failing; fix them before finishing."}`; guard against infinite loops by checking the `stop_hook_active` input field (Claude Code also caps consecutive Stop-hook continuations).
 
 ## 6. Recipes
 
@@ -83,12 +88,14 @@ import json, re, sys
 data = json.load(sys.stdin)
 cmd = data.get("tool_input", {}).get("command", "")
 rules = [
-    (r"\brm\s+-[a-z]*r[a-z]*f?\s+(/|~|\$HOME)(\s|$)", "Refusing to delete a root or home directory."),
-    (r"\bgit\s+push\b.*(--force|-f)\b.*\b(main|master)\b", "No force-push to main/master."),
-    (r"\b(curl|wget)\b[^|]*\|\s*(sh|bash)\b", "Don't pipe downloads into a shell; download and inspect first."),
+    (r"\brm\s+(-[a-zA-Z]*[rf][a-zA-Z]*\s+|--(recursive|force|no-preserve-root)\s+)+(/|~|\$HOME|\*|\.)/?\*?(\s|;|&|\||$)",
+     "Refusing to recursively delete /, ~, * or the current directory."),
+    (r"\bgit\s+push\b.*(--force\b|-f\b)(?!-with-lease)", "No force-push; use --force-with-lease on your own branch."),
+    (r"\bgit\s+push\b.*\s\+[^\s+]", "No force-push via +refspec."),
+    (r"\b(curl|wget)\b[^|]*\|\s*(sudo\s+)?(ba|z)?sh\b", "Don't pipe downloads into a shell; download and inspect first."),
 ]
 for pattern, reason in rules:
-    if re.search(pattern, cmd):
+    if re.search(pattern, cmd, re.IGNORECASE):
         print(reason, file=sys.stderr)
         sys.exit(2)
 sys.exit(0)
@@ -113,7 +120,7 @@ Hooks run with your user's permissions and execute automatically: review any hoo
 
 - `claude --debug` shows hook execution, matched hooks, exit codes and output.
 - Test the script by piping sample JSON: `echo '{"tool_name":"Bash","tool_input":{"command":"git push -f origin main"}}' | python3 .claude/hooks/guard_bash.py; echo $?`
-- Not firing: wrong matcher (case-sensitive tool names), JSON syntax errors in settings, wrong settings file, hook not yet approved after editing, script not executable (`chmod +x`) or wrong interpreter path (Windows: call `python` explicitly).
+- Not firing: wrong matcher (case-sensitive tool names), JSON syntax errors in settings, wrong settings file, script not executable (`chmod +x`) or wrong interpreter path (Windows: call `python` explicitly).
 - Firing but no effect: exiting 1 instead of 2, printing the reason to stdout instead of stderr, JSON output malformed.
 
 ## Output

@@ -50,6 +50,19 @@ LLM outputs vary: run multiple samples (or temperature 0 where appropriate, whic
 
 Turn evals into a test suite: run a fast subset on every prompt or code change (promptfoo, pytest-based harnesses, Inspect), full suite before releases; set thresholds that fail the build on regressions in critical metrics; track results over time in a dashboard (LangSmith, Braintrust, Weights & Biases, or a spreadsheet). Add every production failure to the dataset.
 
+Minimal promptfoo config (`promptfooconfig.yaml`, run with `npx promptfoo eval`):
+```yaml
+prompts: [file://prompt.txt]
+providers: [anthropic:messages:claude-sonnet-5-5]   # use a current model ID
+tests:
+  - vars: { question: "What is our refund window?" }
+    assert:
+      - type: contains
+        value: "30 days"
+      - type: llm-rubric
+        value: "Answers only from the policy; says so if unknown."
+```
+
 ## 10. Production monitoring
 
 Log inputs/outputs with privacy controls, sample for human or LLM review, track user feedback (thumbs, corrections, escalations), latency, cost per request, error rates and refusal rates; watch for drift after model or data updates.
