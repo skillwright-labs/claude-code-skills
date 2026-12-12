@@ -11,14 +11,14 @@ Postgres version (`SELECT version();`), hosting (self-managed, RDS/Aurora, Cloud
 
 ## 2. Schema design
 
-Appropriate types: `bigint` identity keys (`GENERATED ALWAYS AS IDENTITY`) or UUIDs (v7 for index locality where available), `text` over `varchar(n)` unless a limit is a real rule, `numeric` for money, `timestamptz` for timestamps, `boolean`, `jsonb` for genuinely flexible data (not to avoid modelling). Constraints in the database: `NOT NULL`, `UNIQUE`, `CHECK`, foreign keys (index the referencing columns). Normalize first; denormalize deliberately for measured needs.
+Appropriate types: `bigint` identity keys (`GENERATED ALWAYS AS IDENTITY`) or UUIDs (v7 for index locality: `uuidv7()` built in from PG 18; earlier, generate in the app or use an extension), `text` over `varchar(n)` unless a limit is a real rule, `numeric` for money, `timestamptz` for timestamps, `boolean`, `jsonb` for genuinely flexible data (not to avoid modelling). Constraints in the database: `NOT NULL`, `UNIQUE`, `CHECK`, foreign keys (index the referencing columns). Normalize first; denormalize deliberately for measured needs.
 
 ## 3. Indexes
 
 - B-tree for equality/range/sort; composite index column order: equality columns first, then range/sort.
 - Partial indexes for subsets (`WHERE status = 'pending'`), expression indexes (`lower(email)`), covering indexes (`INCLUDE`), GIN for `jsonb` containment, arrays and full-text search, BRIN for huge append-only time series.
 - Every index slows writes and uses space: drop unused ones (`pg_stat_user_indexes.idx_scan = 0` over a representative period).
-- Create indexes on live tables with `CREATE INDEX CONCURRENTLY` (not inside a transaction block; check for an `INVALID` index if it fails).
+- Create indexes on live tables with `CREATE INDEX CONCURRENTLY` (not inside a transaction block; if it fails, `DROP INDEX CONCURRENTLY` the leftover `INVALID` index and retry).
 
 ## 4. Reading EXPLAIN ANALYZE
 
@@ -30,18 +30,18 @@ Default isolation is Read Committed; use Serializable or explicit locks (`SELECT
 
 ## 6. Safe migrations on big tables
 
-Set `lock_timeout` (e.g. `SET lock_timeout = '5s'`) so DDL fails fast instead of queueing behind long queries and blocking everyone. Adding a nullable column or one with a constant default is fast (Postgres 11+); adding `NOT NULL` or a foreign key: add as `NOT VALID`, then `VALIDATE CONSTRAINT` separately; backfill in batches; changing a column's type often rewrites the table (plan expand → backfill → switch → contract).
+Set `lock_timeout` (e.g. `SET lock_timeout = '5s'`) so DDL fails fast instead of queueing behind long queries and blocking everyone. Adding a nullable column or one with a non-volatile default is fast (Postgres 11+; `now()` is fine, `random()` or `gen_random_uuid()` rewrites the table); foreign keys and CHECK constraints: add as `NOT VALID`, then `VALIDATE CONSTRAINT` separately; `NOT NULL`: PG 18+ `ADD CONSTRAINT c NOT NULL col NOT VALID` then validate, earlier versions `CHECK (col IS NOT NULL) NOT VALID` → `VALIDATE` → `SET NOT NULL` (PG 12+ skips the scan) → drop the check; backfill in batches; changing a column's type often rewrites the table (plan expand → backfill → switch → contract).
 
 ## 7. Operations
 
-- **Connections**: each is a process; use a pooler (PgBouncer in transaction mode, or the provider's pooler) for many app instances or serverless.
+- **Connections**: each is a process; use a pooler (PgBouncer in transaction mode, or the provider's pooler) for many app instances or serverless. Transaction mode has no session state (`SET`, session advisory locks, `LISTEN`, temp tables); prepared statements need PgBouncer 1.21+ with `max_prepared_statements` > 0, otherwise disable them in the driver.
 - **Vacuum**: autovacuum must keep up; tune per-table thresholds for hot tables; monitor dead tuples and transaction ID age (wraparound).
 - **Backups**: test restores regularly; logical dumps (`pg_dump`) for smaller databases and migrations; physical backups + WAL archiving (pgBackRest, managed PITR) for point-in-time recovery.
 - **Monitoring**: `pg_stat_statements` for the slowest/most frequent queries, disk usage, replication lag, cache hit ratio, locks.
 
 ## 8. Security
 
-Least-privilege roles (app role without superuser or DDL rights where possible), `GRANT` per schema, TLS connections, no public network exposure, parameterized queries only, and row-level security (`ENABLE ROW LEVEL SECURITY` + policies) for multi-tenant isolation, remembering table owners and `BYPASSRLS` roles skip policies unless `FORCE ROW LEVEL SECURITY` is set.
+Least-privilege roles (app role without superuser or DDL rights where possible), `GRANT` per schema, TLS connections, no public network exposure, parameterized queries only, and row-level security (`ENABLE ROW LEVEL SECURITY` + policies) for multi-tenant isolation, remembering table owners skip policies unless `FORCE ROW LEVEL SECURITY` is set, and superusers and `BYPASSRLS` roles always skip them.
 
 ## Output
 

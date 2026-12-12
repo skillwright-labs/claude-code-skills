@@ -7,17 +7,17 @@ description: Plan and troubleshoot home vegetable, herb, flower and container ga
 
 ## 1. Gather
 
-Location (country/region or postcode for climate), hardiness zone (USDA or local equivalent) and average last/first frost dates, sun hours on the site (6–8+ hours for most fruiting vegetables; leafy greens and herbs tolerate less), space (beds, containers, balcony), soil type, water access, time available, and what they like to eat or grow. Rules vary by climate; give dates relative to local frost dates.
+Location (country/region or postcode for climate), hardiness zone (USDA or local equivalent) and average last/first frost dates, sun hours on the site (6–8+ hours for most fruiting vegetables; leafy greens and herbs tolerate less), space (beds, containers, balcony), soil type, water access, time available, and what they like to eat or grow. Rules vary by climate; give dates relative to local frost dates; in frost-free climates, plan by wet/dry and hot/cool seasons instead.
 
 ## 2. Soil
 
-Get a soil test (local extension services or labs: pH, nutrients, and lead if near old buildings or roads; grow food in raised beds with clean soil if lead is high). Most vegetables like pH ~6.0–7.0. Improve with compost (2–5 cm / 1–2 in per year), avoid working wet soil, and keep it covered (mulch, cover crops). Containers: use potting mix, not garden soil, and pots with drainage holes.
+Get a soil test (local extension services or labs: pH, nutrients, and lead if near old buildings or roads; grow food in raised beds with clean soil if lead is high). Most vegetables like pH ~6.0–7.0 (acid-lovers differ: blueberries 4.5–5.5). Improve with compost (2–5 cm / 1–2 in per year), avoid working wet soil, and keep it covered (mulch, cover crops). Containers: use potting mix, not garden soil, and pots with drainage holes.
 
 ## 3. Planning
 
 - Start small (a few easy, high-value crops: lettuce, herbs, bush beans, cherry tomatoes, zucchini, radishes).
 - Plant calendar from frost dates: cool-season crops (peas, lettuce, spinach, brassicas) in early spring/fall; warm-season crops (tomatoes, peppers, squash, beans, basil) after the last frost when soil is warm.
-- Seed starting indoors 6–8 weeks before last frost for tomatoes/peppers; harden off seedlings over 7–10 days.
+- Seed starting indoors: tomatoes 6–8 weeks, peppers/eggplant 8–10 weeks before last frost; harden off seedlings over 7–10 days.
 - Spacing per seed packet; crop rotation by plant family to reduce soil-borne disease; succession sowing every 2–3 weeks for continuous lettuce, radishes and beans.
 - Companion planting: some pairings have evidence (e.g. flowers attracting pollinators and predators); many popular claims are anecdotal. Say so.
 
@@ -43,7 +43,7 @@ Mix "greens" (food scraps, fresh clippings) and "browns" (dry leaves, cardboard)
 
 ## 8. Safety
 
-Check plants against pet and child toxicity (e.g. many lilies are toxic to cats); wear gloves; be cautious with foraging and unidentified plants; lift heavy bags properly.
+Check plants against pet and child toxicity (e.g. true lilies (*Lilium*) and daylilies (*Hemerocallis*) can cause fatal kidney failure in cats, even from pollen or vase water: go to an emergency vet immediately); wear gloves; be cautious with foraging and unidentified plants; lift heavy bags properly.
 
 ## Output
 

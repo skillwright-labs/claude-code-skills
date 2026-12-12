@@ -44,7 +44,7 @@ Write Flutter code that compiles on the first try, follows the project's existin
 ## 5. Async, data and errors
 
 - Model JSON with `freezed`/`json_serializable` if the project already uses codegen; run `dart run build_runner build --delete-conflicting-outputs` after editing models.
-- Represent loading/error/data states explicitly (`AsyncValue` in Riverpod, sealed classes/states in Bloc). Never leave a `FutureBuilder` without an error branch.
+- Represent loading/error/data states explicitly (`AsyncValue` in Riverpod, sealed classes/states in Bloc). Never leave a `FutureBuilder` without an error branch. Create the future once, in `initState` or as `late final Future<T> _future = widget.api.fetch();` in the State class, never inside `build()` (it refetches on every rebuild).
 - Don't swallow exceptions; show a user-facing message and log the error.
 
 ## 6. Performance
@@ -57,7 +57,7 @@ Write Flutter code that compiles on the first try, follows the project's existin
 
 - Unit tests for logic, widget tests for UI behavior (`testWidgets`, `pumpWidget`, `find`, `tester.tap`), integration tests for key flows.
 - Before calling a task done: `flutter analyze` clean, `flutter test` passing, and the app builds for the target (`flutter build appbundle` for Google Play, which requires App Bundles for new apps; `flutter build apk` for direct installs; `flutter build ipa` / `web`).
-- Release checklist: app icons/splash, version bump in `pubspec.yaml` (`version: x.y.z+build`), Android signing config (never commit keystores or passwords), `targetSdkVersion` meeting Google Play's current requirement, iOS signing in Xcode, a privacy manifest (`PrivacyInfo.xcprivacy`) for iOS if the app or its SDKs use required-reason APIs, and permission strings (Info.plist / AndroidManifest) for every permission used.
+- Release checklist: app icons/splash, version bump in `pubspec.yaml` (`version: x.y.z+build`), Android signing config (never commit keystores or passwords), `targetSdkVersion` meeting Google Play's current requirement, iOS signing in Xcode, a privacy manifest (`PrivacyInfo.xcprivacy`) for iOS if the app or its SDKs use required-reason APIs, permission strings (Info.plist / AndroidManifest) for every permission used, and the Play Console Data safety form (including data collected by third-party SDKs).
 
 ## 8. Platform integration
 

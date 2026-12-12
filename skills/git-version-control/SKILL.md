@@ -24,12 +24,13 @@ Run `git status` and `git log --oneline --graph -15 --all` first and read them w
 | Undo a commit that's already pushed | `git revert <sha>` (new commit that undoes it) |
 | Throw away local commits (not pushed) | `git reset --hard <sha>` (check `git status` first: uncommitted work is lost) |
 | Recover "lost" commits or a deleted branch | `git reflog`, then `git branch rescue <sha>` |
-| Committed to the wrong branch | `git branch correct-branch` then `git reset --hard HEAD~N` on the wrong one (if not pushed), or cherry-pick |
+| Committed to the wrong branch (not pushed) | `git branch new-branch`; on the wrong branch `git stash` if dirty, `git reset --keep HEAD~N`; then `git switch new-branch`. Target branch already exists: `git switch target && git cherry-pick <first>^..<last>`. Already pushed: `git revert` instead |
+| Squash the last 3 commits (not pushed) | `git reset --soft HEAD~3 && git commit -m "..."` (no interactive editor needed) |
 | Save work temporarily | `git stash push -m "msg"`, `git stash pop` |
 
 ## 4. Merge vs. rebase
 
-Merge preserves history with a merge commit; rebase replays your commits on top of the target for a linear history. Rule: rebase your own unpushed/private branches freely (`git pull --rebase`, `git rebase main`); don't rebase branches others have based work on. After rebasing a pushed personal branch, use `git push --force-with-lease` (never plain `--force`). Follow the team's convention (squash merges, merge commits or rebase merges).
+Merge preserves history with a merge commit; rebase replays your commits on top of the target for a linear history. Rule: rebase your own unpushed/private branches freely (`git pull --rebase`, `git rebase main`); don't rebase branches others have based work on. After rebasing a pushed personal branch, use `git push --force-with-lease --force-if-includes` (Git 2.30+; never plain `--force`; tools that fetch in the background can defeat a bare `--force-with-lease`). Follow the team's convention (squash merges, merge commits or rebase merges).
 
 ## 5. Merge conflicts
 
@@ -37,15 +38,15 @@ Merge preserves history with a merge commit; rebase replays your commits on top 
 2. In each, the `<<<<<<<`, `=======`, `>>>>>>>` markers show both sides; decide the correct combined result (often a mix), remove the markers.
 3. Run tests, `git add file`, then `git commit` (merge) or `git rebase --continue`.
 4. Bail out with `git merge --abort` / `git rebase --abort`.
-Use `git diff`, `git log --merge`, a merge tool, and `git config --global merge.conflictstyle zdiff3` to see the original text too.
+Use `git diff`, `git log --merge`, a merge tool, and `git config --global merge.conflictstyle zdiff3` (Git 2.35+; `diff3` on older versions) to see the original text too.
 
 ## 6. Cleaning history (unpushed or personal branches)
 
-`git rebase -i HEAD~5` to squash, reword, reorder or drop commits; `git commit --fixup <sha>` + `git rebase -i --autosquash`. `git cherry-pick <sha>` to copy a commit to another branch.
+`git rebase -i HEAD~5` to squash, reword, reorder or drop commits; `git commit --fixup <sha>` + `git rebase -i --autosquash main` (non-interactively: `GIT_SEQUENCE_EDITOR=: git rebase -i --autosquash main`). `git cherry-pick <sha>` to copy a commit to another branch.
 
 ## 7. Secrets and large files
 
-A committed secret is compromised once pushed: **revoke/rotate it first**, then remove it from history with `git filter-repo` (or BFG) and coordinate a force-push with collaborators; platforms may also cache it (contact support for removal). Prevent with `.gitignore`, pre-commit secret scanners (gitleaks), and push protection. Large binaries: Git LFS; never commit `node_modules`, builds or `.env` files.
+A committed secret is compromised once pushed: **revoke/rotate it first**, then remove it from history with `git filter-repo` (separate install, e.g. `pip install git-filter-repo`; it removes the `origin` remote as a safety measure) or BFG and coordinate a force-push with collaborators; platforms may also cache it (contact support for removal). Prevent with `.gitignore`, pre-commit secret scanners (gitleaks), and push protection. Large binaries: Git LFS; never commit `node_modules`, builds or `.env` files.
 
 ## 8. Team workflows
 
