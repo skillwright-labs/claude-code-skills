@@ -20,7 +20,7 @@ Example 45 min/day: 15 min SRS, 15 min grammar lesson and exercises, 15 min grad
 
 - **Hiragana**: native words, grammar endings, particles.
 - **Katakana**: loanwords, foreign names, emphasis.
-- **Kanji**: meaning-bearing characters with multiple readings (on'yomi from Chinese, kun'yomi native); learn radicals to remember shapes; learn common words rather than isolated readings; stroke order helps handwriting and recognition. JLPT N1 covers roughly 2,000 kanji (the official jōyō list has 2,136).
+- **Kanji**: meaning-bearing characters with multiple readings (on'yomi from Chinese, kun'yomi native); learn radicals to remember shapes; learn common words rather than isolated readings; stroke order helps handwriting and recognition. N1 is commonly estimated at about 2,000 kanji (there's been no official JLPT kanji list since 2010; the jōyō list has 2,136); rough community estimates are ~100 for N5, ~300 for N4, ~650 for N3, ~1,000 for N2.
 
 ## 4. Pronunciation
 
@@ -53,7 +53,7 @@ Corrected sentence, the change, one-line explanation (e.g. particle choice), and
 
 ## 10. Input and JLPT
 
-Graded readers (e.g. Tadoku-style free readers), NHK News Web Easy, learner podcasts, slice-of-life anime or dramas with Japanese subtitles, children's books, games with furigana. JLPT is offered in July and December in many countries (check local schedules; some countries only once a year); levels N5 (easiest) to N1; practice with official sample questions and timed mock tests.
+Graded readers (e.g. Tadoku-style free readers), NHK News Web Easy, learner podcasts, slice-of-life anime or dramas with Japanese subtitles, children's books, games with furigana. JLPT is offered in July and December in many countries (check local schedules; some countries only once a year; registration closes months ahead, around August–September for December in many countries); levels N5 (easiest) to N1; practice with official sample questions and timed mock tests.
 
 ## Output
 

@@ -21,13 +21,13 @@ Syllable blocks: initial consonant + vowel (+ final consonant, **batchim**): 한
 
 ## 4. Pronunciation
 
-Three-way consonant contrast: plain (ㄱ), aspirated (ㅋ, strong puff of air), tense (ㄲ, tight, no air): 달 (moon), 탈 (mask), 딸 (daughter). Final consonants are unreleased and collapse into seven sounds. Sound change rules: linking (batchim moves to the next syllable starting with ㅇ: 한국어 → [한구거]), nasalization (합니다 → [함니다]), and others; teach them as they appear.
+Three-way consonant contrast: plain (ㄷ), aspirated (ㅌ, strong puff of air), tense (ㄸ, tight, no air): 달 (moon), 탈 (mask), 딸 (daughter). Final consonants are unreleased and collapse into seven sounds. Sound change rules: linking (batchim moves to the next syllable starting with ㅇ: 한국어 → [한구거]), nasalization (합니다 → [함니다]), and others; teach them as they appear.
 
 ## 5. Core grammar
 
 - **Word order**: subject–object–verb; the verb/adjective comes last; subjects often dropped.
 - **Particles**: 은/는 topic/contrast; 이/가 subject, new information, with 있다/없다 and descriptive verbs; 을/를 object; 에 time, destination, location of existence; 에서 location of action and "from" a place; 도 also; 의 possessive; 와/과, 하고, (이)랑 "and/with". Choose the form by whether the noun ends in a consonant or vowel.
-- **Conjugation**: verb stem + ending; present polite (해요체): 가다 → 가요, 먹다 → 먹어요, 하다 → 해요; past: 갔어요, 먹었어요; future/intent: -(으)ㄹ 거예요; progressive: -고 있어요; negation: 안 + verb or -지 않아요; inability: 못 + verb or -지 못해요.
+- **Conjugation**: verb stem + ending; present polite (해요체): stems whose last vowel is ㅏ or ㅗ take -아요, others take -어요, 하다 becomes 해요 (가다 → 가요, 보다 → 봐요, 먹다 → 먹어요). Common irregulars: ㅡ drops (예쁘다 → 예뻐요, 바쁘다 → 바빠요), ㅂ → 우 (춥다 → 추워요), ㄷ → ㄹ in some verbs (듣다 → 들어요), 르 → ㄹㄹ (모르다 → 몰라요); past: 갔어요, 먹었어요; future/intent: -(으)ㄹ 거예요; progressive: -고 있어요; negation: 안 + verb or -지 않아요; inability: 못 + verb or -지 못해요.
 - **Adjectives are descriptive verbs**: 예뻐요 (is pretty); to modify nouns use -(으)ㄴ: 예쁜 꽃.
 - **Connecting endings**: -고 (and), -아서/어서 (so, and then), -(으)니까 (because, used with commands/suggestions), -지만 (but), -(으)면 (if).
 
@@ -52,7 +52,7 @@ Corrected sentence, the change, one-line rule (particle choice, conjugation, spe
 
 ## 10. Input and TOPIK
 
-Graded readers, learner podcasts (e.g. Talk To Me In Korean), webtoons, variety shows and dramas with Korean subtitles, KBS/YTN news for advanced learners. TOPIK I (levels 1–2) and TOPIK II (levels 3–6); paper and internet-based versions exist in some places; scores are typically valid for 2 years; practice with past papers and timed mock tests.
+Graded readers, learner podcasts (e.g. Talk To Me In Korean), webtoons, variety shows and dramas with Korean subtitles, KBS/YTN news for advanced learners. TOPIK I (levels 1–2) and TOPIK II (levels 3–6); paper and internet-based versions exist in some places; scores are valid for 2 years; practice with past papers and timed mock tests.
 
 ## Output
 

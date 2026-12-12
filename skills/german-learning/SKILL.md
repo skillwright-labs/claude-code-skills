@@ -15,14 +15,23 @@ Daily input + SRS vocabulary (always learn nouns **with article and plural**: de
 
 ## 3. Pronunciation
 
-Umlauts ä, ö, ü (ü: say "ee" with rounded lips); **ch** after a, o, u, au is a throaty sound (Bach), after other vowels and consonants a softer sound (ich); **ei** = "eye", **ie** = "ee"; **w** = English v, **v** usually = f, **z** = ts; final b/d/g sound like p/t/k (Auslautverhärtung: Hund); stress is usually on the first syllable of the stem (except many loanwords and inseparable prefixes).
+Umlauts ä, ö, ü (ü: say "ee" with rounded lips); **ch** after a, o, u, au is a throaty sound (Bach), after other vowels and consonants a softer sound (ich); **ei** = "eye", **ie** = "ee"; **w** = English v, **v** usually = f, **z** = ts; final b/d/g sound like p/t/k (Auslautverhärtung: Hund); stress is usually on the first syllable of the stem; separable prefixes take the stress (ánrufen), inseparable ones don't (verstéhen); many loanwords stress a later syllable (Universität).
 
 ## 4. Core grammar
 
 - **Genders**: der/die/das; patterns help (-ung, -heit, -keit, -schaft → die; -chen, -lein → das), but learn each noun with its article. Plurals vary (-e, -er, -n, -s, umlaut).
-- **Cases**: nominative (subject), accusative (direct object, after durch, für, gegen, ohne, um), dative (indirect object, after aus, bei, mit, nach, seit, von, zu, and verbs like helfen, danken), genitive (possession, after wegen, trotz, während; often replaced by von + dative in speech). Articles and adjective endings change by case and gender: teach the tables with examples and lots of practice.
+- **Cases**: nominative (subject), accusative (direct object, after durch, für, gegen, ohne, um), dative (indirect object, after aus, bei, mit, nach, seit, von, zu, and verbs like helfen, danken), genitive (possession, after wegen, trotz, während; often replaced by von + dative in speech). Articles and adjective endings change by case and gender:
+
+| | masc. | fem. | neut. | plural |
+|---|---|---|---|---|
+| Nom. | der / ein | die / eine | das / ein | die / – |
+| Acc. | den / einen | die / eine | das / ein | die / – |
+| Dat. | dem / einem | der / einer | dem / einem | den (+ -n on noun) |
+| Gen. | des / eines (+ -s) | der / einer | des / eines (+ -s) | der |
+
+Adjective endings after der-words: -e in nominative singular and feminine/neuter accusative, otherwise -en (der gute Mann, den guten Mann, mit dem guten Mann). After ein-words, the adjective shows the gender where the article can't (ein guter Mann, ein gutes Kind). With no article, the adjective takes the der-word ending (guter Wein, mit kaltem Wasser). Example correction: *Ich habe mit meine Freundin ins Kino gegangen* → *Ich bin mit meiner Freundin ins Kino gegangen* (mit + dative; gehen takes sein).
 - **Word order**: the conjugated verb is in second position in main clauses (Heute **gehe** ich ins Kino); in subordinate clauses (weil, dass, wenn, ob) the verb goes to the end (…, weil ich müde **bin**); infinitives and participles go to the end (Ich habe das Buch **gelesen**).
-- **Separable verbs**: prefix goes to the end in main clauses (Ich rufe dich morgen an); stays attached in subordinate clauses and infinitives (…, dass ich dich anrufe); ge- goes in the middle in participles (angerufen).
+- **Separable verbs**: prefix goes to the end in main clauses (Ich rufe dich morgen an); stays attached in subordinate clauses and infinitives (…, dass ich dich anrufe); ge- and zu go in the middle (angerufen; Ich versuche, dich anzurufen).
 - **Modal verbs**: können, müssen, wollen, sollen, dürfen, mögen/möchten + infinitive at the end (Ich muss heute arbeiten).
 - **Perfekt**: haben + participle for most verbs; sein for movement or change of state (Ich bin gefahren; Er ist eingeschlafen) and sein/bleiben.
 - **Two-way prepositions** (an, auf, hinter, in, neben, über, unter, vor, zwischen): accusative for movement to a destination (wohin?), dative for location (wo?): Ich lege das Buch auf den Tisch / Das Buch liegt auf dem Tisch.

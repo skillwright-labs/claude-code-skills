@@ -27,7 +27,7 @@ Daily mix of input, vocabulary review (spaced repetition with high-frequency wor
 
 - **Gender and agreement**: le/la, un/une; adjectives agree (un petit chat, une petite maison); most adjectives follow the noun, but common short ones (BANGS: beauty, age, number, goodness, size) precede it.
 - **Articles**: definite (le, la, les), indefinite (un, une, des), partitive for unspecified quantities (du pain, de la soupe, de l'eau); after negation, most become de (Je n'ai pas de pain).
-- **Passé composé with avoir or être**: most verbs use avoir (j'ai mangé); reflexive verbs and a set of movement/state-change verbs use être (je suis allé·e, elle est née), and the past participle agrees with the subject; with avoir, the participle agrees with a preceding direct object (les pommes que j'ai mangées).
+- **Passé composé with avoir or être**: most verbs use avoir (j'ai mangé); reflexive verbs and a set of movement/state-change verbs use être (je suis allé·e, elle est née), and the past participle agrees with the subject (for reflexive verbs, with a preceding direct object: elle s'est lavée, but elle s'est lavé les mains); with avoir, the participle agrees with a preceding direct object (les pommes que j'ai mangées).
 - **Passé composé vs. imparfait**: completed events vs. background, habits and ongoing states (Il pleuvait quand je suis sorti).
 - **Subjunctive**: after expressions of wanting, necessity, emotion, doubt and certain conjunctions, usually with a change of subject (Il faut que tu viennes; Je veux qu'elle sache).
 - **Pronoun order**: me/te/se/nous/vous → le/la/les → lui/leur → y → en (Je le lui donne; Il y en a). Affirmative imperative changes order (Donne-le-moi).
@@ -55,7 +55,7 @@ librairie (bookstore), bibliothèque (library), actuellement (currently), évent
 
 ## 10. Exams
 
-DELF (A1–B2) and DALF (C1–C2) diplomas don't expire; TCF and TEF are tests with results typically valid for 2 years, often used for immigration (e.g. Canada) or university admission: check which test and version the institution requires.
+DELF (A1–B2) and DALF (C1–C2) diplomas don't expire; TCF and TEF are tests with results typically valid for 2 years, often used for immigration (e.g. Canada) or university admission: check which test and version the institution requires. France's requirements (from 2026): A2 for a multi-year residence permit, B1 for the resident card, B2 for naturalization; confirm on service-public.fr.
 
 ## Output
 
