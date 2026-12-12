@@ -618,6 +618,42 @@
       ],
       "description": "Notion databases, relations, Formulas 2.0, views, automations, systems and the API.",
       "category": "productivity"
+    },
+    {
+      "name": "docker-containers",
+      "source": "./skills/docker-containers",
+      "skills": [
+        "."
+      ],
+      "description": "Dockerfiles, Compose stacks, debugging containers, secure small images.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "wordpress-sites",
+      "source": "./skills/wordpress-sites",
+      "skills": [
+        "."
+      ],
+      "description": "Customize, speed up, secure and fix WordPress, with child themes, plugins and WP-CLI.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "grant-writing",
+      "source": "./skills/grant-writing",
+      "skills": [
+        "."
+      ],
+      "description": "Grant proposals: funder fit, need statements, logic models, evaluation, budgets, LOIs.",
+      "category": "productivity"
+    },
+    {
+      "name": "podcast-production",
+      "source": "./skills/podcast-production",
+      "skills": [
+        "."
+      ],
+      "description": "Plan, record, edit and publish podcasts: interviews, audio cleanup, loudness, RSS.",
+      "category": "creative"
     }
   ]
 }
