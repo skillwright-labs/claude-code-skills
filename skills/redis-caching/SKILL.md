@@ -27,6 +27,9 @@ def get_product(product_id: int) -> dict:
     if cached is not None:
         return json.loads(cached)
     product = db_fetch_product(product_id)          # your DB call
+    if product is None:
+        r.set(key, "null", ex=30)                   # cache misses briefly
+        return None
     ttl = 300 + random.randint(0, 60)              # jitter avoids synchronized expiry
     r.set(key, json.dumps(product), ex=ttl)
     return product
@@ -47,7 +50,7 @@ When a popular key expires, many requests hit the database at once. Mitigations:
 - **Sorted sets**: leaderboards and time-ordered indexes (`ZADD`, `ZRANGE ... REV WITHSCORES`).
 - **Sets**: unique membership, tags.
 - **Lists**: simple queues (`LPUSH` / `BRPOP`), but **Streams** (`XADD`, consumer groups, `XACK`) for reliable processing with acknowledgement.
-- **Rate limiting**: fixed window with `INCR` + `EXPIRE` (set the expiry when the counter is created, atomically via a Lua script or `SET key 0 EX 60 NX` then `INCR`), or sliding window with sorted sets.
+- **Rate limiting**: fixed window with `INCR` + `EXPIRE` (set the expiry when the counter is created, atomically: a Lua script, `SET key 0 EX 60 NX` + `INCR` inside one `MULTI`/`EXEC`, or `INCR` then `EXPIRE key 60 NX` (Redis 7+); a bare SET-then-INCR can leave a counter with no TTL if the key expires in between), or sliding window with sorted sets.
 - **Pub/Sub**: fire-and-forget messages (lost if no subscriber is connected); use Streams when delivery matters.
 
 ## 6. Locks
@@ -60,7 +63,7 @@ Set `maxmemory` and an eviction policy (`allkeys-lru`/`allkeys-lfu` for pure cac
 
 ## 8. Operations and security
 
-Avoid `KEYS *` in production (use `SCAN`); watch `SLOWLOG GET`, `INFO` stats (hit rate, evictions, memory, connected clients), latency and connection counts (use pooling). Security: never expose Redis to the internet; require auth (ACL users with least privilege), TLS where supported, rename/disable dangerous commands as appropriate, private networking. Replication + Sentinel or managed failover for high availability; Cluster for sharding (multi-key operations need keys in the same hash slot via `{hashtags}`).
+Avoid `KEYS *` in production (use `SCAN`); watch `SLOWLOG GET`, `INFO` stats (hit rate, evictions, memory, connected clients), latency and connection counts (use pooling). Security: never expose Redis to the internet; require auth (ACL users with least privilege), TLS where supported, block dangerous commands via ACLs (`-@dangerous`; rename-command is legacy), private networking. Replication + Sentinel or managed failover for high availability; Cluster for sharding (multi-key operations need keys in the same hash slot via `{hashtags}`).
 
 ## Output
 

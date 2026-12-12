@@ -13,16 +13,16 @@ Educational guidance; mortgage products, taxes, legal processes and buyer progra
 
 - **Monthly cost of ownership**: principal + interest + property tax + homeowners insurance + mortgage insurance (if applicable) + HOA dues + utilities + maintenance (a common rule of thumb is 1–2% of home value per year) – not just the mortgage payment.
 - **Cash needed**: down payment, closing costs (often roughly 2–5% of the price in the US; varies), moving costs, immediate repairs, and an emergency fund left over afterwards.
-- Lender ratios (debt-to-income) set a maximum, not a comfortable budget; build a budget from take-home pay and other goals.
+- Lender ratios (debt-to-income) set a maximum, not a comfortable budget (conservative benchmarks: housing ~28% and all debts ~36% of gross income; lenders often allow 43–50%); build a budget from take-home pay and other goals.
 - Rent-vs-buy: consider how long they'll stay (transaction costs make short stays expensive), local price-to-rent ratios, and flexibility needs.
 
 ## 2. Credit and pre-approval
 
-Check credit reports (free at AnnualCreditReport.com in the US) and fix errors; avoid new debt or credit applications before closing. Get **pre-approved** (documents verified), not just pre-qualified, ideally with 2–3 lenders (multiple mortgage credit pulls within a short shopping window generally count as one inquiry for scoring). Compare Loan Estimates line by line: rate, APR, points, lender fees, and cash to close.
+Check credit reports (free at AnnualCreditReport.com in the US) and fix errors; avoid new debt or credit applications before closing. Get **pre-approved** (documents verified), not just pre-qualified, ideally with 2–3 lenders (multiple mortgage credit pulls within a short shopping window generally count as one inquiry for scoring; typically 14–45 days depending on the scoring model). Compare Loan Estimates line by line: rate, APR, points, lender fees, and cash to close.
 
 ## 3. Loan types to compare (US examples)
 
-Conventional (mortgage insurance typically below 20% down, removable later), FHA (lower credit/down payment thresholds, mortgage insurance rules differ), VA (eligible service members/veterans), USDA (eligible rural areas), fixed vs. adjustable rates (understand caps and reset dates), and state/local first-time buyer assistance programs (check eligibility and repayment terms).
+Conventional (mortgage insurance typically below 20% down, removable later), FHA (lower credit/down payment thresholds; MIP lasts the life of the loan with under 10% down, or 11 years with 10%+; conventional PMI can be cancelled on request at 80% LTV and ends automatically at 78% of the original value), VA (eligible service members/veterans), USDA (eligible rural areas), fixed vs. adjustable rates (understand caps and reset dates), and state/local first-time buyer assistance programs (check eligibility and repayment terms).
 
 ## 4. Agents and commissions
 
@@ -38,7 +38,7 @@ Hire an independent inspector; attend; add specialist inspections as needed (sew
 
 ## 7. Closing
 
-Lock the rate (know the expiry), respond quickly to underwriting requests, buy homeowners insurance, review the Closing Disclosure (received at least 3 business days before closing in the US) against the Loan Estimate, do a final walkthrough, and bring ID and certified funds/wire.
+Lock the rate (know the expiry), respond quickly to underwriting requests, buy homeowners insurance, review the Closing Disclosure (received at least 3 business days before closing in the US; a new 3-business-day wait applies if the APR rises beyond tolerance or the loan product changes) against the Loan Estimate, do a final walkthrough, and bring ID and certified funds/wire.
 
 **Wire fraud warning**: criminals send fake wiring instructions by email. Always confirm wire instructions by phone using a number you independently verified (not one in the email) before sending money, and be suspicious of last-minute changes.
 

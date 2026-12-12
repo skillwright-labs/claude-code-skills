@@ -39,8 +39,8 @@ Subtext over stated feelings; distinct voices (vocabulary, rhythm, what each avo
 - **Action**: present tense, visual, short paragraphs (≤ 3–4 lines), character names in CAPS at first appearance.
 - **Character cue** above dialogue, **parentheticals** sparingly (not for every line), **extensions** (V.O.), (O.S.), (CONT'D) per software.
 - Transitions (CUT TO:) sparingly; spec scripts avoid camera directions and numbered scenes.
-- Lengths: features commonly ~90–120 pages (comedies/horror toward the lower end); one-hour TV pilots ~50–65 pages; half-hour ~25–35.
-- Software: Final Draft, WriterDuet, Fade In, Highland, or free options such as Trelby/KIT Scenarist; Fountain plain-text format converts to PDF.
+- Lengths: features commonly ~90–120 pages (comedies/horror toward the lower end); one-hour TV pilots ~50–65 pages; half-hour single-camera ~25–35; multi-camera sitcoms are double-spaced and run ~45–55.
+- Software: Final Draft, WriterDuet, Fade In, Highland, or free options such as Trelby (sporadically maintained), Story Architect (successor to KIT Scenarist) or WriterSolo; Fountain plain-text format converts to PDF.
 
 ## 6. Rewriting passes
 

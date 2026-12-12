@@ -25,7 +25,7 @@ Pricing models differ (Zapier counts tasks, Make counts operations/credits, n8n 
 - **Filters and routers/paths/IF/Switch** for branching; **iterators/loops** for line items; **aggregators** to combine.
 - **Data mapping**: map fields explicitly, format dates/numbers/phone numbers consistently, handle empty values.
 - **HTTP request** steps for any API without a native integration: method, URL, headers, auth (API key, OAuth2, bearer token stored in the platform's credential store), JSON body; read the API docs for pagination (cursor/page) and rate limits (respect `Retry-After`, add delays or batch).
-- **Code steps** (JavaScript in Zapier/n8n; Python in Zapier and n8n) for transformations that would take many no-code steps.
+- **Code steps** (JavaScript in Zapier/n8n; Python in Zapier and n8n) for transformations that would take many no-code steps (Zapier code steps can't install packages and have time/memory limits: no pandas there).
 
 ## 4. Reliability
 
@@ -46,7 +46,7 @@ Very high volume, complex logic that's hard to test visually, strict latency, or
 ## Example: new Stripe payment → CRM + Slack
 
 1. Trigger: webhook for `checkout.session.completed` (verify the signature) or the native Stripe trigger.
-2. Dedupe on the session ID.
+2. Dedupe on the Stripe event ID (or session ID); check `payment_status == 'paid'` and also handle `checkout.session.async_payment_succeeded` for delayed methods like bank debits. Amounts (`amount_total`) are in cents.
 3. Find-or-create the contact in the CRM by email; update lifetime value.
 4. If amount ≥ threshold → post to #sales in Slack with customer and amount.
 5. On error → notify #ops with the payload ID; don't drop the event.
