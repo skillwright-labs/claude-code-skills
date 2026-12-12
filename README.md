@@ -47,6 +47,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [machine-learning-projects](skills/machine-learning-projects) | ML projects: leak-free splits, pipelines, right metrics, error analysis |
 | [computer-vision](skills/computer-vision) | Detection, segmentation and OCR: data, YOLO fine-tuning, mAP, deployment |
 | [mobile-ui-design](skills/mobile-ui-design) | iOS/Android screens: navigation, touch targets, states, accessibility |
+| [website-building](skills/website-building) | Small sites end to end: semantic HTML/CSS or Astro, SEO, forms, free hosting |
+| [backend-api-development](skills/backend-api-development) | APIs and backends: contracts, auth, migrations, idempotency, observability |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -66,6 +68,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [job-interview-prep](skills/job-interview-prep) | STAR story bank, mock interviews with feedback, salary talk |
 | [resume-builder](skills/resume-builder) | New or rebuilt resumes: achievement bullets, ATS layout, career changes |
 | [natural-writing-editor](skills/natural-writing-editor) | Make stiff, generic or AI-sounding drafts read naturally, in your voice |
+| [graphic-design](skills/graphic-design) | Logos, posters and social graphics: hierarchy, type, colour, print specs |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -74,6 +77,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [learning-coach](skills/learning-coach) | Learn anything faster: a roadmap, active recall, spaced repetition, deliberate practice |
 | [book-writing](skills/book-writing) | Novels, memoir and nonfiction: outlines, scene structure, revision, query letters |
 | [medical-school-study](skills/medical-school-study) | USMLE/COMLEX study: mechanisms, original vignettes, Anki cards, schedules |
+| [economics-analysis](skills/economics-analysis) | Economics: models, FRED/World Bank data, econometrics (FE, IV, DiD, RD) |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |

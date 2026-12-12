@@ -438,6 +438,42 @@
       ],
       "description": "iOS and Android screen design: navigation, touch targets, states, accessibility, handoff.",
       "category": "design"
+    },
+    {
+      "name": "website-building",
+      "source": "./skills/website-building",
+      "skills": [
+        "."
+      ],
+      "description": "Complete small websites: structure, semantic HTML/CSS or Astro, SEO, forms, free hosting.",
+      "category": "web"
+    },
+    {
+      "name": "backend-api-development",
+      "source": "./skills/backend-api-development",
+      "skills": [
+        "."
+      ],
+      "description": "REST/GraphQL APIs: contracts, status codes, auth, migrations, idempotency, jobs, testing.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "economics-analysis",
+      "source": "./skills/economics-analysis",
+      "skills": [
+        "."
+      ],
+      "description": "Economic reasoning, data from FRED/World Bank, econometrics (FE, IV, DiD, RD), write-ups.",
+      "category": "research"
+    },
+    {
+      "name": "graphic-design",
+      "source": "./skills/graphic-design",
+      "skills": [
+        "."
+      ],
+      "description": "Logos, social graphics, posters: hierarchy, type, colour, print specs, SVG/Canva builds.",
+      "category": "design"
     }
   ]
 }
