@@ -232,6 +232,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [wine-pairing](skills/wine-pairing) | Wine: pairings by dish, buying, serving, tasting |
 | [toasts-and-speeches](skills/toasts-and-speeches) | Toasts and speeches: wedding, retirement, awards |
 | [cat-care](skills/cat-care) | Cat care: litter fixes, behaviour, toxins, vet red flags |
+| [fishing-basics](skills/fishing-basics) | Fishing: gear, knots, where fish are, release |
+| [birdwatching](skills/birdwatching) | Birdwatching: binoculars, ID, feeders, ethics |
+| [bike-maintenance](skills/bike-maintenance) | Bike maintenance: flats, shifting, brakes |
+| [drone-flying](skills/drone-flying) | Drones: rules, pre-flight checks, better footage |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

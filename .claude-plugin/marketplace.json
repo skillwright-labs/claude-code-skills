@@ -1797,6 +1797,42 @@
       ],
       "description": "Tableau: relationships, calcs, table calc Compute Using, LODs, order of operations, design, performance.",
       "category": "data"
+    },
+    {
+      "name": "fishing-basics",
+      "source": "./skills/fishing-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Fishing: licenses and rules, beginner gear, knots, bait vs lures, reading water, species, catch and release.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "birdwatching",
+      "source": "./skills/birdwatching",
+      "skills": [
+        "."
+      ],
+      "description": "Birding: binoculars, ID method, Merlin/eBird, songs, where and when, feeders, ethics, citizen science.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "bike-maintenance",
+      "source": "./skills/bike-maintenance",
+      "skills": [
+        "."
+      ],
+      "description": "Bike repair: ABC check, flats, chain wear, derailleur and brake adjustment, noises, fit, e-bike care.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "drone-flying",
+      "source": "./skills/drone-flying",
+      "skills": [
+        "."
+      ],
+      "description": "Drones: FAA/CAA/EU rules overview, airspace checks, first drone, pre-flight checklist, batteries, footage.",
+      "category": "lifestyle"
     }
   ]
 }
