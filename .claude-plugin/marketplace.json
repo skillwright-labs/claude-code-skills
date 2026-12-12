@@ -2292,6 +2292,42 @@
       ],
       "description": "ADHD-friendly systems: externalized lists, tiny first steps, time blindness tools, body doubling, routines, accommodations.",
       "category": "productivity"
+    },
+    {
+      "name": "estate-planning-basics",
+      "source": "./skills/estate-planning-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Estate planning: wills, executors and guardians, probate, trusts, beneficiary designations, special needs trusts, digital assets.",
+      "category": "finance"
+    },
+    {
+      "name": "insurance-basics",
+      "source": "./skills/insurance-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Insurance: health plan types and enrollment, auto limits, home and renters gaps, term life, disability, umbrella, claims and appeals.",
+      "category": "finance"
+    },
+    {
+      "name": "scam-fraud-protection",
+      "source": "./skills/scam-fraud-protection",
+      "skills": [
+        "."
+      ],
+      "description": "Scams: red flags, impersonation and voice-clone scams, what to do right after, identity theft recovery, protecting relatives.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "after-a-death-checklist",
+      "source": "./skills/after-a-death-checklist",
+      "skills": [
+        "."
+      ],
+      "description": "After a death: first hours and days, death certificates, executor tasks, notifications, benefits, digital accounts, taxes.",
+      "category": "lifestyle"
     }
   ]
 }

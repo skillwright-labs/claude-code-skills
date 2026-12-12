@@ -287,6 +287,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [houseplant-care](skills/houseplant-care) | Houseplant care and rescue |
 | [backyard-chickens](skills/backyard-chickens) | Backyard chickens: coop, feed, health |
 | [beekeeping-basics](skills/beekeeping-basics) | Beekeeping: inspections, mites, harvest |
+| [estate-planning-basics](skills/estate-planning-basics) | Wills, trusts and beneficiaries explained |
+| [insurance-basics](skills/insurance-basics) | Choose and right-size insurance, appeal claims |
+| [scam-fraud-protection](skills/scam-fraud-protection) | Spot scams and recover from fraud |
+| [after-a-death-checklist](skills/after-a-death-checklist) | What to do after someone dies |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
