@@ -65,6 +65,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
 | [interior-design-planner](skills/interior-design-planner) | Room layouts with real clearances, rug sizing, color, lighting, budgets |
 | [meal-planning](skills/meal-planning) | Weekly meal plans, prep-ahead steps and a grocery list by store section |
+
 New skills are added every week. ⭐ Star the repo to follow along.
 
 ## How these skills are made
