@@ -33,12 +33,12 @@ When I click "Export" and choose a date range
 Then a CSV with one row per invoice in that range downloads within 10 seconds
 And amounts use the account's currency with 2 decimals
 ```
-Stories should be independent, small enough to ship in a sprint, and testable (INVEST). Include unhappy paths: invalid input, permissions, empty data, large data, offline/timeout.
+Stories should be independent, small enough to ship in a sprint, and testable (INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable). Include unhappy paths: invalid input, permissions, empty data, large data, offline/timeout.
 
 ## 4. Prioritization
 
-- **RICE** = Reach × Impact × Confidence ÷ Effort; show the inputs, not just the score, and their sources.
-- **MoSCoW** for a fixed scope/date.
+- **RICE** = Reach × Impact × Confidence ÷ Effort; show the inputs, not just the score, and their sources. Common scales: Reach per period (e.g. users/quarter), Impact 3 / 2 / 1 / 0.5 / 0.25, Confidence 100% / 80% / 50%, Effort in person-months.
+- **MoSCoW** when the deadline or budget is fixed and scope must flex.
 - **Kano** to separate basics, performance features and delighters.
 - **Opportunity sizing**: how many users, how often, value per occurrence.
 Frameworks support judgment; state the trade-offs and what's not being done.

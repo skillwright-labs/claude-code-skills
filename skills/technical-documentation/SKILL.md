@@ -50,7 +50,7 @@ Per endpoint/function: purpose, signature or method + path, parameters (name, ty
 
 ## 7. Docs-as-code and maintenance
 
-Docs live with the code (Markdown/MDX), reviewed in pull requests; static site generators (Docusaurus, MkDocs Material, Sphinx, Starlight). Add link checking and code-sample tests in CI, a "last reviewed" date or owner per page, and update docs in the same PR as behaviour changes. Changelogs: grouped by Added/Changed/Deprecated/Removed/Fixed/Security, newest first (Keep a Changelog format).
+Docs live with the code (Markdown/MDX), reviewed in pull requests; static site generators (Docusaurus, Sphinx, Starlight, MkDocs and its successors; check a tool's maintenance status before adopting it). Add link checking and code-sample tests in CI, a "last reviewed" date or owner per page, and update docs in the same PR as behaviour changes. Changelogs: grouped by Added/Changed/Deprecated/Removed/Fixed/Security, newest first, with an `Unreleased` section at the top and dated version headings following Semantic Versioning (Keep a Changelog format).
 
 ## Output
 

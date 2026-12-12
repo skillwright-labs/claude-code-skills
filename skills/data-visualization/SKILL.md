@@ -34,13 +34,19 @@ What should the viewer learn or decide? Who's the audience (executives scanning,
 
 - Title states the takeaway ("Support tickets fell 30% after the redesign"); subtitle gives the metric, units and period.
 - Label lines and bars directly instead of using a legend when possible; remove chart junk (heavy gridlines, borders, shadows); format numbers (1.2M, 45%).
-- Colour: one highlight colour for the point, grey for context; sequential palettes for ordered values, diverging for above/below a midpoint, categorical with ≤ ~7 distinct hues. Use colour-blind-safe palettes (e.g. viridis, Okabe-Ito) and don't rely on colour alone. Contrast enough for text and marks.
+- Colour: one highlight colour for the point, grey for context; sequential palettes for ordered values, diverging for above/below a midpoint, categorical with ≤ ~7 distinct hues. Use colour-blind-safe palettes (e.g. viridis for sequential, Okabe-Ito for up to 8 categories) and don't rely on colour alone. Contrast enough for text and marks.
 - Annotate key events directly on the chart.
 
 ## 5. Implementation snippets
 
 ```python
 import matplotlib.pyplot as plt
+import pandas as pd
+
+df = pd.read_csv("tickets.csv", parse_dates=["month"])  # x must be real dates, not strings
+redesign_date = pd.Timestamp("2026-03-01")
+value = df.loc[df["month"] == redesign_date, "tickets"].iloc[0]
+
 fig, ax = plt.subplots(figsize=(8, 4.5))
 ax.plot(df["month"], df["tickets"], color="#1f77b4", linewidth=2)
 ax.set_title("Support tickets fell 30% after the March redesign", loc="left", fontweight="bold")
