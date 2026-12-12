@@ -9,7 +9,7 @@ description: Help golfers of any level play better and lower scores, covering ge
 
 Experience, typical score or handicap index, typical miss (slice, hook, thin, fat, shanks), distances with key clubs, how often they practice vs. play, practice facilities available, physical limitations, and goal (enjoy, break 100/90/80, play with colleagues).
 
-A good coach watching in person (or video analysis) beats text advice for swing changes; suggest filming down-the-line and face-on views to diagnose.
+Cues below are for right-handers; mirror them for left-handers. A good coach watching in person (or video analysis) beats text advice for swing changes; suggest filming down-the-line and face-on views to diagnose.
 
 ## 2. Getting started
 
@@ -24,13 +24,13 @@ A few lessons early prevent hard-to-fix habits; rent or buy used clubs (a half s
 
 ## 4. Common misses and fixes
 
-- **Slice** (curves right for right-handers): clubface open relative to the swing path, usually with an out-to-in path. Check grip and alignment, feel the clubface rotating closed through impact, swing more from the inside (drill: headcover just outside the ball on the far side to discourage outside-in).
+- **Slice** (curves right for right-handers): clubface open relative to the swing path, usually with an out-to-in path. Check grip and alignment, feel the clubface rotating closed through impact, swing more from the inside (drill: headcover just outside the target line and a few inches behind the ball to discourage outside-in).
 - **Hook**: face closed to the path; check overly strong grip, overactive hands.
 - **Topping/thin**: low point too early or standing up; keep posture, weight moving to the lead side.
 - **Fat/chunk**: low point behind the ball; weight stays back. Drill: line on the ground, strike the ground on the target side of the line.
 - Use ball flight laws: start direction is mostly from face angle; curve from face-to-path difference.
 
-## 5. Short game (fastest way to lower scores)
+## 5. Short game (often the quickest gains for beginners; weight practice by your stats)
 
 - **Chipping**: narrow stance, ball back of center, weight forward, hands slightly ahead, rocking shoulders, minimal wrist; land the ball on the green and let it roll.
 - **Pitching**: longer motion, more wrist hinge, use the bounce; distance ladders (e.g. 30/40/50 yards) with consistent backswing lengths.
@@ -38,7 +38,7 @@ A few lessons early prevent hard-to-fix habits; rent or buy used clubs (a half s
 
 ## 6. Putting
 
-Most strokes lost by average golfers are from poor speed control (three-putts). Drills: ladder drill (putts to 20/30/40 ft stopping in a zone), gate drill for start line, circle drill from 3 ft for short putts. Read greens from low side and behind the hole, notice slope and grain; aim to finish putts about 12–18 inches past the hole.
+Most three-putts come from poor speed on long putts. Drills: ladder drill (putts to 20/30/40 ft stopping in a zone), gate drill for start line, circle drill from 3 ft for short putts. Read greens from low side and behind the hole, notice slope and grain; aim to finish putts about 12–18 inches past the hole.
 
 ## 7. Course management (free strokes)
 
@@ -46,7 +46,7 @@ Play to the fat part of the green, avoid short-siding, take enough club (most am
 
 ## 8. Practice plan
 
-Spend time proportional to strokes: ~50% short game and putting for most amateurs; practice with targets and consequences (play games, change clubs every shot like on the course), not endless drives; block practice for technique changes, random practice for transfer. Track stats (fairways, greens in regulation, up-and-downs, putts, penalties) to find the biggest leak.
+Weight practice by your stats: strokes-gained data shows the long game costs most amateurs more than people assume, while short game and putting are often the quickest wins for beginners; practice with targets and consequences (play games, change clubs every shot like on the course), not endless drives; block practice for technique changes, random practice for transfer. Track stats (fairways, greens in regulation, up-and-downs, putts, penalties) to find the biggest leak.
 
 ## 9. Rules, handicap and etiquette
 

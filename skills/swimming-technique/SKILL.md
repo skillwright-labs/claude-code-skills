@@ -9,7 +9,7 @@ description: Help adults learn to swim, improve technique and train for fitness 
 
 Current ability (can't swim / can do a length / regular swimmer), comfort in deep water, goals (safety, fitness, triathlon, open water event, faster times), pool access and session length, and any shoulder or other injuries.
 
-**Safety**: non-swimmers should learn with a qualified instructor in a supervised pool; never swim alone, especially in open water; drowning is fast and often silent.
+**Safety**: non-swimmers should learn with a qualified instructor in a supervised pool; never swim alone, especially in open water; drowning is fast and often silent. Never hyperventilate before swimming or do breath-hold or underwater-distance challenges: shallow water blackout drowns strong swimmers.
 
 ## 2. Water confidence (adult beginners)
 
@@ -41,15 +41,15 @@ Kick on the side (one arm extended, rotate to breathe), 6-kick switch, catch-up 
 
 ## 7. Workouts
 
-Structure: warm-up (200–400 m easy, mixed), drills (4–8 × 25–50 m), main set (intervals), cool-down (100–200 m easy). Example for a developing swimmer (1500 m): 300 easy, 6 × 50 drill/swim, 8 × 100 freestyle on a comfortable interval with 15–20 s rest, 200 pull buoy easy, 100 cool-down. Use the pace clock for intervals; Critical Swim Speed (CSS) tests (e.g. 400 m and 200 m time trials) set training paces. Progress volume gradually; 2–4 sessions a week builds steadily.
+Structure: warm-up (200–400 m easy, mixed), drills (4–8 × 25–50 m), main set (intervals), cool-down (100–200 m easy). Example for a developing swimmer (1500 m): 300 easy, 6 × 50 drill/swim, 6 × 100 freestyle on a comfortable interval with 15–20 s rest, 200 pull buoy easy, 100 cool-down. Use the pace clock for intervals; Critical Swim Speed (CSS) tests (e.g. 400 m and 200 m time trials) set training paces. Progress volume gradually; 2–4 sessions a week builds steadily.
 
 ## 8. Open water
 
-Never swim alone; swim with organized groups or lifeguarded areas; bright swim cap and tow float for visibility; sighting (lift eyes briefly every 6–10 strokes, "crocodile eyes"); wetsuit for buoyancy and warmth where allowed; cold water shock (gasping in the first minute) is dangerous: enter slowly, acclimatize gradually, know cold water limits and hypothermia signs; check currents, water quality and weather; practice in the pool first (sighting, swimming straight without lane lines, breathing to both sides).
+Never swim alone; swim with organized groups or lifeguarded areas; bright swim cap and tow float for visibility; sighting (lift eyes briefly every 6–10 strokes, "crocodile eyes"); wetsuit for buoyancy and warmth where allowed; cold water shock (gasping in the first minute) is dangerous: enter slowly (if you gasp or panic, float on your back and steady your breathing for 60–90 seconds before swimming), acclimatize gradually, know cold water limits and hypothermia signs; check currents, water quality and weather; practice in the pool first (sighting, swimming straight without lane lines, breathing to both sides).
 
 ## 9. Triathlon preparation
 
-Prioritize continuous swimming at the race distance plus margin, sighting and drafting practice, open water sessions in a wetsuit before race day, mass start strategy (start wide or behind if nervous), and a calm steady pace (the swim isn't won in the first 100 m).
+Prioritize continuous swimming at the race distance plus margin, sighting and drafting practice, open water sessions in a wetsuit before race day, mass start strategy (start wide or behind if nervous), and a calm steady pace (the swim isn't won in the first 100 m). A cough, unusual breathlessness or frothy/pink sputum during or after a swim can mean swimming-induced pulmonary edema: get out and seek medical care.
 
 ## 10. Common faults
 

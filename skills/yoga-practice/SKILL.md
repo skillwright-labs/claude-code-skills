@@ -9,7 +9,7 @@ description: Help people start and build a safe home or studio yoga practice, co
 
 Experience, goals (flexibility, strength, stress relief, sleep, back comfort, complement to running or lifting), time available, health conditions, injuries, pregnancy, age and mobility, and whether they practice at home, at a studio or with videos.
 
-**Safety**: for pregnancy, recent surgery, uncontrolled high blood pressure, glaucoma or retinal issues (avoid inversions), osteoporosis (avoid loaded spinal flexion and deep twists), or significant pain, recommend checking with a clinician and finding a qualified teacher who can adapt. Pain (sharp, pinching, radiating, numbness) means stop; stretch sensation is fine.
+**Safety**: for pregnancy, recent surgery, uncontrolled high blood pressure, glaucoma or retinal issues (avoid all head-below-heart poses, including downward dog and standing forward folds), osteoporosis (avoid loaded spinal flexion and deep twists), or significant pain, recommend checking with a clinician and finding a qualified teacher who can adapt. Pain (sharp, pinching, radiating, numbness) means stop; stretch sensation is fine.
 
 ## 2. Styles
 
@@ -45,6 +45,8 @@ Props make poses accessible, not easier "cheating."
 7. Bridge ×3 (hold 5 breaths), supine twist each side.
 8. Savasana 3–5 minutes.
 
+Modifications: with osteoporosis, replace the roll-up and seated forward fold with flat-back hip hinges; with glaucoma, replace downward dog and folds with tabletop and standing poses; after the first trimester of pregnancy, replace bridge, the supine twist and flat savasana with side-lying rest and gentle open twists.
+
 Adjust for goals: add more holds and core for strength, longer passive holds for flexibility, slower restorative poses and longer exhales for stress and sleep.
 
 ## 6. Avoiding injuries
@@ -53,7 +55,7 @@ Don't force range (especially in hamstrings and hips, where pushing can strain a
 
 ## 7. Special populations
 
-- **Pregnancy**: prenatal classes; avoid deep twists across the belly, lying on the belly, hot yoga, and overstretching (relaxin increases laxity); after the first trimester modify long periods lying flat on the back if it causes dizziness; follow clinician advice.
+- **Pregnancy**: prenatal classes; avoid deep twists across the belly, lying on the belly, hot yoga, and overstretching (relaxin increases laxity); after the first trimester avoid prolonged lying flat on the back (use a bolster incline or side-lying savasana) and stop if dizzy or short of breath; stop and contact a clinician for vaginal bleeding, fluid leakage, regular painful contractions, chest pain, headache or calf swelling; follow clinician advice.
 - **Older adults / limited mobility**: chair yoga, wall support, balance work for fall prevention.
 - **Back pain**: gentle movement often helps; avoid aggressive flexion or twisting if it provokes symptoms; red flags (numbness, weakness, bowel/bladder changes) need medical attention.
 

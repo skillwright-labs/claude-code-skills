@@ -57,6 +57,7 @@ AS
 BEGIN
     SET NOCOUNT ON;
     SET XACT_ABORT ON;           -- roll back the whole transaction on most errors
+    IF @Amount IS NULL OR @Amount <= 0 THROW 50000, 'Amount must be positive.', 1;
     BEGIN TRY
         BEGIN TRANSACTION;
         UPDATE dbo.Accounts SET Balance = Balance - @Amount WHERE AccountID = @From AND Balance >= @Amount;
@@ -71,7 +72,7 @@ BEGIN
     END CATCH
 END;
 ```
-Parameterize queries from applications (no string concatenation: SQL injection); use `sp_executesql` with parameters for dynamic SQL and `QUOTENAME` for identifiers.
+Two opposite transfers running at once can deadlock because they lock accounts in opposite order: update the lower AccountID first (branch on `@From < @To`). Parameterize queries from applications (no string concatenation: SQL injection); use `sp_executesql` with parameters for dynamic SQL and `QUOTENAME` for identifiers.
 
 ## 9. Backups and recovery
 
@@ -83,7 +84,7 @@ Statistics updates and sensible index maintenance (Ola Hallengren's scripts are 
 
 ## 11. Common errors
 
-1205 deadlock victim, 8152/2628 string or binary data would be truncated (2019+ names the column), 547 FK/check constraint conflict, 2627/2601 duplicate key, 9002 transaction log full (log backups or long-running transaction: check `log_reuse_wait_desc`), 18456 login failed (check state number in the error log), timeouts (application-side; find the blocking or slow plan).
+1205 deadlock victim, 8152/2628 string or binary data would be truncated (SQL Server 2019+ at compatibility level 150+ names the column and value; trace flag 460 enables it on 2016 SP2 CU6+ and 2017 CU12+), 547 FK/check constraint conflict, 2627/2601 duplicate key, 9002 transaction log full (log backups or long-running transaction: check `log_reuse_wait_desc`), 18456 login failed (check state number in the error log), timeouts (application-side; find the blocking or slow plan).
 
 ## Output
 
