@@ -14,18 +14,18 @@ description: Design and build backend services and REST or GraphQL APIs in any l
 
 ## 2. Status codes and errors
 
-`200` OK, `201` Created (+ `Location`), `204` No Content, `400` invalid input, `401` not authenticated, `403` authenticated but not allowed, `404` not found, `409` conflict, `422` validation failed (if the team uses it), `429` rate limited, `500` server bug, `503` dependency down. Use one error format everywhere, e.g. RFC 9457 problem details: `{"type","title","status","detail","errors":[...]}`. Never leak stack traces or SQL in responses.
+`200` OK, `201` Created (+ `Location`), `204` No Content, `400` invalid input, `401` not authenticated, `403` authenticated but not allowed, `404` not found, `409` conflict, `422` validation failed (if the team uses it), `429` rate limited, `500` server bug, `503` dependency down. Use one error format everywhere, e.g. RFC 9457 problem details: standard fields `type`, `title`, `status`, `detail`, `instance`, plus extension members such as `"errors": [...]` for field-level validation. Never leak stack traces or SQL in responses.
 
 ## 3. Input, auth and security
 
 - Validate every input at the boundary (schema validation library); reject unknown fields where sensible; enforce size limits.
-- AuthN: proven libraries/providers (OAuth 2.0/OIDC, session cookies with `HttpOnly; Secure; SameSite`, or short-lived JWTs with rotation). Never roll your own crypto or store plaintext passwords (use argon2id or bcrypt).
-- AuthZ on **every** request at the object level: check the caller may access *this* record (prevents IDOR, the top API vulnerability in the OWASP API Top 10).
+- AuthN: proven libraries/providers (OAuth 2.0/OIDC, session cookies with `HttpOnly; Secure; SameSite=Lax` (or `Strict`), ideally the `__Host-` prefix, plus CSRF protection; or short-lived JWTs with rotation). Never roll your own crypto or store plaintext passwords: argon2id with OWASP-recommended parameters, or bcrypt with cost ≥ 10 (bcrypt only uses the first 72 bytes); scrypt or PBKDF2 are acceptable.
+- AuthZ on **every** request at the object level: check the caller may access *this* record (prevents BOLA/IDOR, API1:2023, the #1 risk in the OWASP API Security Top 10).
 - Parameterized queries/ORM only; secrets from environment/secret manager; CORS allow-list, not `*` with credentials; rate limiting on auth and expensive endpoints.
 
 ## 4. Data
 
-- Schema changes only through migrations, reviewed and reversible where possible. For zero-downtime changes, expand then contract (add column → backfill → switch reads → drop old).
+- Schema changes only through migrations, reviewed and reversible where possible. For zero-downtime changes, expand then contract (add column → dual-write old and new → backfill → switch reads → stop writing the old column → drop it).
 - Indexes for the queries you actually run (check with `EXPLAIN`); avoid N+1 queries.
 - Transactions around multi-step writes; enforce invariants with constraints (NOT NULL, UNIQUE, foreign keys), not just code.
 

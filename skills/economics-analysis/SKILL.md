@@ -14,18 +14,18 @@ description: Help economists, economics students and policy analysts with econom
 ## 1. Theory and calculation
 
 - Show models step by step: set up (agents, constraints, objectives), solve (first-order conditions), interpret (comparative statics, intuition).
-- Common calculations: price elasticity (`%ΔQ / %ΔP`, midpoint/arc formula for discrete changes), consumer/producer surplus and deadweight loss, tax incidence (burden falls more on the less elastic side), present value/discounting, real vs. nominal (deflate with an appropriate price index), growth rates (log differences for small changes; CAGR for multi-year).
+- Common calculations: price elasticity (`%ΔQ / %ΔP`, midpoint/arc formula for discrete changes), consumer/producer surplus and deadweight loss, tax incidence (burden falls more on the less elastic side), present value/discounting, real vs. nominal (deflate with an appropriate price index), growth rates (log differences for small changes; CAGR = (end/start)^(1/years) − 1 for multi-year).
 - Graph explanations: describe which curve shifts, why, and the new equilibrium.
 
 ## 2. Data
 
-- Sources: FRED (US and many international series, API and `fredapi`/`pandas-datareader`), BLS, BEA, Census, World Bank WDI (`wbdata`/`wbgapi`), IMF, OECD, Eurostat, national statistics offices, Penn World Table.
+- Sources: FRED (US and many international series; `fredapi` with a free API key, or keyless CSV at `https://fred.stlouisfed.org/graph/fredgraph.csv?id=SERIES_ID`; avoid `pandas-datareader`, which is unmaintained and breaks on Python 3.12+), BLS, BEA, Census, World Bank WDI (`wbdata`/`wbgapi`), IMF, OECD, Eurostat (SDMX APIs, e.g. via the `sdmx1` package), national statistics offices, Penn World Table.
 - Check: units (levels vs. %, millions vs. billions), seasonal adjustment (SA vs. NSA, don't mix), nominal vs. real, base years, frequency alignment (aggregate monthly to quarterly correctly: average for rates/prices, sum for flows), revisions/vintages (ALFRED) for real-time analysis, and definitional breaks in series.
 
 ## 3. Econometrics
 
 - Start with the question and **identification strategy**: what variation identifies the causal effect, and what could confound it?
-- Methods: OLS with controls (state why confounders are addressed), panel fixed effects (time-invariant unobservables), IV (relevance: report first-stage F; exclusion: argue it), difference-in-differences (show pre-trends; with staggered adoption use modern estimators, e.g. Callaway–Sant'Anna or Sun–Abraham, rather than naive two-way fixed effects), regression discontinuity (bandwidth choice, density test, plots), event studies.
+- Methods: OLS with controls (state why confounders are addressed), panel fixed effects (time-invariant unobservables), IV (relevance: report the effective first-stage F (Montiel Olea–Pflueger); F > 10 alone isn't sufficient for valid t-tests (Lee et al. 2022's tF procedure); exclusion: argue it), difference-in-differences (show pre-trends; with staggered adoption use modern estimators, e.g. Callaway–Sant'Anna or Sun–Abraham, rather than naive two-way fixed effects), regression discontinuity (bandwidth choice, density test, plots), event studies.
 - Standard errors: robust to heteroskedasticity; cluster at the level of treatment assignment; be careful with few clusters (wild cluster bootstrap).
 - Time series: check stationarity (ADF/KPSS), avoid spurious regressions of trending levels, consider cointegration, and use HAC (Newey–West) errors for autocorrelation.
 - Tools: Python (`statsmodels`, `linearmodels`, `pyfixest`), R (`fixest`, `did`, `rdrobust`), Stata (`reghdfe`, `ivreg2`, `csdid`). Match the user's tool.

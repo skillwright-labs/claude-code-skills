@@ -27,7 +27,7 @@ Purpose (inform, sell, announce), audience, where it will be seen (phone feed, b
 ## 4. Colour
 
 - Build palettes from one brand colour: a dominant neutral, a primary, an accent used sparingly (roughly 60/30/10).
-- Contrast: text ≥ 4.5:1 against its background (3:1 for large text); don't rely on colour alone (consider colour-blind viewers).
+- Contrast: text ≥ 4.5:1 against its background (3:1 for large text, i.e. ≥ 24 px regular or ≥ 18.66 px bold, and for icons and essential graphics); don't rely on colour alone (consider colour-blind viewers).
 - Screen uses RGB/hex; professional print uses CMYK (or Pantone/spot colours). Bright RGB colours can look duller in print, so proof first.
 
 ## 5. Formats and specs
@@ -35,8 +35,8 @@ Purpose (inform, sell, announce), audience, where it will be seen (phone feed, b
 | Use | Spec |
 |---|---|
 | Logo master | SVG/vector (AI, EPS, PDF) + PNG with transparency; versions: full colour, one-colour, reversed, icon |
-| Social posts | Check current platform sizes (e.g. 1080×1350 portrait, 1080×1080 square, 1080×1920 stories) |
-| Print | 300 ppi, CMYK, 3 mm (≈0.125 in) bleed, keep text inside a safe margin, export PDF/X if the printer asks |
+| Social posts | Check current platform sizes (e.g. 1080×1350 or 1080×1440 portrait, 1080×1080 square, 1080×1920 stories) |
+| Print | 300 ppi, CMYK, bleed 3 mm (EU) or 0.125 in (US) per the printer's spec, keep text inside a safe margin, export PDF/X if the printer asks |
 | Web graphics | SVG for icons/logos, WebP/PNG/JPEG for images, optimized file sizes |
 
 ## 6. Logos
@@ -48,6 +48,7 @@ Simple enough to recognise at 16 px (favicon) and in one colour; avoid trends th
 - **SVG** for logos, icons and simple graphics (editable, scalable).
 - **HTML/CSS** for social graphics or posters, then screenshot/export at the exact size.
 - **Pillow (Python)** for batch graphics (e.g. 50 quote cards from a CSV).
+- HTML and Pillow produce RGB only. For print, export an RGB PDF at 300 ppi and ask the printer to convert, or use Scribus or Affinity for CMYK and PDF/X.
 - **Canva/Figma/Illustrator/Affinity**: give step-by-step instructions with exact sizes, fonts, hex codes and positions.
 AI image generators can help with illustrations; check the tool's licence terms for commercial use and don't imitate a living artist's distinctive style or real brands.
 
