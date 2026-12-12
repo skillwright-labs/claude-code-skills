@@ -38,6 +38,8 @@ Ask one question at a time and wait for the answer. After each answer give feedb
 - **Case (consulting/product)**: structure the problem, state hypotheses, do math aloud, synthesize a recommendation.
 - **Sales / customer roles**: role-play a discovery call or objection handling.
 
+If asked an illegal or discriminatory question (age, family plans, religion, etc., depending on local law), redirect politely to job-relevant qualifications; the candidate can decide later whether to report it.
+
 ## 6. Questions to ask them
 
 3–5 genuine questions: what success looks like at 90 days, the team's biggest challenge this year, how performance is measured, what the interviewer enjoys about working there, next steps in the process.

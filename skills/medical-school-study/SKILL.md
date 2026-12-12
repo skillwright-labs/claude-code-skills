@@ -14,7 +14,7 @@ description: Help medical students learn and retain material for preclinical cou
 
 ## 1. Figure out the goal
 
-Which exam or course, date, current level (e.g. practice-test score), resources already used, and hours per day. Tailor depth: Step 1 emphasizes mechanisms (physiology, pathophysiology, pharmacology, micro); Step 2 CK/shelves emphasize next best step in diagnosis and management.
+Which exam or course, date, current level (e.g. practice-test score), resources already used, and hours per day. Tailor depth: Step 1 and COMLEX Level 1 are pass/fail (since 2022) while Step 2 CK and Level 2-CE are scored, so aim for a secure pass on Step 1 and a high Step 2 score. Step 1 emphasizes mechanisms (physiology, pathophysiology, pharmacology, micro); Step 2 CK/shelves emphasize next best step in diagnosis and management.
 
 ## 2. Explain by mechanism
 
@@ -30,7 +30,7 @@ Teach from cause to effect so facts are reconstructable: normal physiology → w
 
 - One fact per card; cloze deletions for lists and associations: `{{c1::Ceftriaxone}} is first-line for gonorrhea` (verify current guidance).
 - Make cards from the student's misses, not entire textbooks.
-- Export as tab-separated text with no header row (Anki: File → Import, map fields), or with Anki's `#separator:tab` file header lines.
+- Export as tab-separated text with no header row (Anki: File → Import, map fields), or with file headers `#separator:tab` and `#notetype:Cloze` for cloze cards (otherwise choose the Cloze note type in the import dialog, or cloze cards import as Basic).
 - Recommend existing well-maintained community decks where appropriate rather than recreating them.
 
 ## 5. Plans and schedules

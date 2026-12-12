@@ -34,7 +34,7 @@ model.train(data="data.yaml", epochs=100, imgsz=640, batch=16)
 metrics = model.val()                      # mAP50, mAP50-95, precision, recall
 results = model.predict("test.jpg", conf=0.25)
 ```
-`data.yaml` lists the train/val image folders and class names; labels are one `.txt` per image with `class x_center y_center width height` normalized to 0–1. Check the current Ultralytics docs for the latest model names.
+`data.yaml` lists the train/val image folders and class names; labels are one `.txt` per image with `class x_center y_center width height` normalized to 0–1. Put labels in a `labels/` folder mirroring `images/` (`images/train/a.jpg` → `labels/train/a.txt`); images with no objects get an empty or missing `.txt`. `data.yaml` keys: `path`, `train`, `val`, `names`. Segmentation labels use polygons (`class x1 y1 x2 y2 ...`) instead of boxes. Check the current Ultralytics docs for the latest model names.
 
 ## 5. Evaluate and debug
 
