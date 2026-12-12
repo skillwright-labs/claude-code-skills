@@ -95,6 +95,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [supabase-backend](skills/supabase-backend) | Supabase: RLS policies done right, keys, CLI migrations |
 | [desktop-apps-electron-tauri](skills/desktop-apps-electron-tauri) | Electron/Tauri: secure IPC, packaging, signing and updates |
 | [modern-cpp](skills/modern-cpp) | Modern C++: ownership, UB pitfalls, sanitizers, modern CMake |
+| [firebase-development](skills/firebase-development) | Firebase: Security Rules, Firestore modelling, cost control |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -150,6 +151,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [teacher-lesson-planning](skills/teacher-lesson-planning) | Lesson and unit plans, differentiation, rubrics, quizzes with keys |
 | [r-statistics](skills/r-statistics) | R: pick the right test, regression diagnostics, ggplot2, APA results |
 | [academic-writing](skills/academic-writing) | Essays, theses, lit reviews, citation styles; never fabricated sources |
+| [guitar-learning](skills/guitar-learning) | Guitar: chord changes, strumming, barre chords, practice plans |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -176,6 +178,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [better-sleep](skills/better-sleep) | Sleep diary, routines, CBT-I techniques, when to see a doctor |
 | [blender-3d](skills/blender-3d) | Blender: modelling fixes, materials, render noise, export |
 | [parenting-support](skills/parenting-support) | Tantrums, routines, screens, teens; when to involve a professional |
+| [grief-support](skills/grief-support) | Grief: support, condolence messages, eulogies, after-death tasks |
+| [photography-basics](skills/photography-basics) | Photography: settings by situation, fix blur and noise, composition |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

@@ -1293,6 +1293,42 @@
       ],
       "description": "Modern C++17/20/23: RAII, smart pointers, ranges, expected, UB pitfalls, sanitizers, CMake.",
       "category": "developer-tools"
+    },
+    {
+      "name": "firebase-development",
+      "source": "./skills/firebase-development",
+      "skills": [
+        "."
+      ],
+      "description": "Firebase: Firestore modelling, Security Rules, Functions 2nd gen, App Check, emulator, costs.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "grief-support",
+      "source": "./skills/grief-support",
+      "skills": [
+        "."
+      ],
+      "description": "Compassionate grief support, condolence notes, eulogies, practical tasks, crisis resources.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "photography-basics",
+      "source": "./skills/photography-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Photography: exposure triangle, settings by situation, fixing blurry/noisy shots, composition.",
+      "category": "design"
+    },
+    {
+      "name": "guitar-learning",
+      "source": "./skills/guitar-learning",
+      "skills": [
+        "."
+      ],
+      "description": "Guitar practice plans: chords, strumming, barre chords, pentatonic, fingerpicking, theory.",
+      "category": "education"
     }
   ]
 }
