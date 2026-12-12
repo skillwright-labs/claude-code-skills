@@ -91,6 +91,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [powershell-scripting](skills/powershell-scripting) | PowerShell: -WhatIf scripts, error handling, 5.1 vs 7 gotchas |
 | [android-kotlin-development](skills/android-kotlin-development) | Android Kotlin/Compose: StateFlow, Room, Hilt, Play Store release |
 | [unreal-engine-development](skills/unreal-engine-development) | Unreal 5: Blueprints vs C++, Enhanced Input, collision, replication |
+| [ruby-on-rails](skills/ruby-on-rails) | Rails: N+1 fixes, safe migrations, Hotwire, Rails 8 auth and Kamal |
+| [supabase-backend](skills/supabase-backend) | Supabase: RLS policies done right, keys, CLI migrations |
+| [desktop-apps-electron-tauri](skills/desktop-apps-electron-tauri) | Electron/Tauri: secure IPC, packaging, signing and updates |
+| [modern-cpp](skills/modern-cpp) | Modern C++: ownership, UB pitfalls, sanitizers, modern CMake |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |

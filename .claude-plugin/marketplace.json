@@ -1257,6 +1257,42 @@
       ],
       "description": "Evidence-informed parenting help from toddlers to teens, with clear professional-referral signs.",
       "category": "lifestyle"
+    },
+    {
+      "name": "ruby-on-rails",
+      "source": "./skills/ruby-on-rails",
+      "skills": [
+        "."
+      ],
+      "description": "Rails 7/8: Active Record, migrations, N+1, strong params, Hotwire, Solid Queue, Kamal.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "supabase-backend",
+      "source": "./skills/supabase-backend",
+      "skills": [
+        "."
+      ],
+      "description": "Supabase: RLS policies, auth.uid(), keys, storage policies, Edge Functions, CLI migrations.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "desktop-apps-electron-tauri",
+      "source": "./skills/desktop-apps-electron-tauri",
+      "skills": [
+        "."
+      ],
+      "description": "Electron or Tauri desktop apps: secure IPC, capabilities, signing, notarization, auto-updates.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "modern-cpp",
+      "source": "./skills/modern-cpp",
+      "skills": [
+        "."
+      ],
+      "description": "Modern C++17/20/23: RAII, smart pointers, ranges, expected, UB pitfalls, sanitizers, CMake.",
+      "category": "developer-tools"
     }
   ]
 }
