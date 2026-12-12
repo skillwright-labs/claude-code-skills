@@ -294,6 +294,42 @@
       ],
       "description": "Plan, draft and revise novels, memoir and nonfiction; query letters and self-publishing.",
       "category": "writing"
+    },
+    {
+      "name": "dotnet-development",
+      "source": "./skills/dotnet-development",
+      "skills": [
+        "."
+      ],
+      "description": "C# and .NET: ASP.NET Core, EF Core, DI, async pitfalls, testing, Framework upgrades.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "network-engineering",
+      "source": "./skills/network-engineering",
+      "skills": [
+        "."
+      ],
+      "description": "Subnetting, VLANs, routing, ACLs and structured troubleshooting, with safe change practices.",
+      "category": "networking"
+    },
+    {
+      "name": "linkedin-profile-optimizer",
+      "source": "./skills/linkedin-profile-optimizer",
+      "skills": [
+        "."
+      ],
+      "description": "Honest LinkedIn rewrites: headline, About, experience bullets, skills, featured.",
+      "category": "career"
+    },
+    {
+      "name": "landing-page-design",
+      "source": "./skills/landing-page-design",
+      "skills": [
+        "."
+      ],
+      "description": "Landing pages that convert: structure, copy formulas, design, speed, analytics, testing.",
+      "category": "marketing"
     }
   ]
 }

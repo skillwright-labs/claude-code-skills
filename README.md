@@ -42,6 +42,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [java-spring-development](skills/java-spring-development) | Modern Java + Spring Boot: REST APIs, N+1 and lazy-loading fixes, stack traces, testing |
 | [prompt-engineering](skills/prompt-engineering) | Write and debug prompts and system prompts, tested against a small eval set |
 | [jupyter-notebooks](skills/jupyter-notebooks) | Jupyter notebooks: restart-and-run-all fixes, kernel errors, nbconvert/papermill, git |
+| [dotnet-development](skills/dotnet-development) | C#/.NET: ASP.NET Core, EF Core, DI lifetimes, async pitfalls, Framework upgrades |
+| [network-engineering](skills/network-engineering) | Subnetting, VLANs, OSPF/BGP, ACLs, and bottom-up troubleshooting with safe rollbacks |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -53,6 +55,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [social-media-marketing](skills/social-media-marketing) | Content strategy, a 30-day calendar and ready-to-post copy for each platform |
 | [job-search-strategy](skills/job-search-strategy) | A job search pipeline: targets, tracker, referrals, interviews, offer negotiation |
 | [presentation-design](skills/presentation-design) | Story-first decks: headline outline, one message per slide, charts, speaker notes |
+| [linkedin-profile-optimizer](skills/linkedin-profile-optimizer) | LinkedIn headline, About and experience rewrites, honest and in your voice |
+| [landing-page-design](skills/landing-page-design) | Landing pages that convert: structure, copy, mobile design, speed, analytics |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
