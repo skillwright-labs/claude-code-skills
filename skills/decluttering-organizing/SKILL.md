@@ -43,14 +43,14 @@ Store items where they're used (zones), most-used items at waist-to-eye height, 
 
 - **Kitchen**: clear counters, group by use (baking, coffee), check expiration dates, limit gadget duplicates.
 - **Closet**: reverse hanger trick (turn hangers; after 6 months, consider letting go of unturned ones), keep what fits now, seasonal rotation.
-- **Paper**: shred what you don't need (follow record-keeping guidance for taxes: commonly keep returns and supporting records at least 3 years, longer in some cases); scan important documents; one inbox for incoming mail; unsubscribe from catalogs.
+- **Paper**: shred what you don't need (for US taxes, keep supporting records at least 3 years, 6 if income was underreported by more than 25%, 7 for bad-debt or worthless-securities claims; keep the returns themselves long-term); scan important documents; one inbox for incoming mail; unsubscribe from catalogs.
 - **Garage/basement**: zones (tools, sports, seasonal), wall storage, safely dispose of hazardous waste (paint, chemicals, batteries) through local programs.
 - **Kids' toys**: rotation bins, involve kids in choosing what to donate, limit by container.
 - **Digital**: desktop and downloads folders, photo culling, email unsubscribes, backups.
 
 ## 8. Letting go responsibly
 
-Donate usable items (local charities, shelters, buy-nothing groups), sell higher-value items (marketplace apps, consignment) if the effort is worth it, recycle electronics through e-waste programs (wipe data first), and avoid dumping. Set a deadline for "to sell" items; donate if unsold.
+Donate usable items (local charities, shelters, buy-nothing groups), sell higher-value items (marketplace apps, consignment) if the effort is worth it, recycle electronics through e-waste programs (back up, sign out of accounts and anti-theft locks such as Find My or Google, factory reset, remove SIM and SD cards; physically destroy or securely erase old hard drives), and avoid dumping. Use medicine take-back programs for old medications; don't donate recalled or expired child gear (car seats past their expiration date, recalled cribs). Set a deadline for "to sell" items; donate if unsold.
 
 ## 9. Maintenance
 

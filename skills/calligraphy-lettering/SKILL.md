@@ -15,6 +15,7 @@ Style goals (modern brush script, traditional copperplate or Spencerian with poi
 - **Large brush pens** (Tombow Dual Brush, Ecoline): bigger letters, more flexible; harder to control.
 - **Paper**: smooth paper (marker/layout paper, laser printer paper of 90–120 gsm, Rhodia pads) protects brush pen tips; rough paper frays tips quickly.
 - **Pointed pen**: oblique or straight holder, beginner nib (e.g. Nikko G), sumi or walnut ink, smooth paper that handles wet ink; more skill to start but classic results.
+- Prep a new pointed nib by washing off the factory oil (dish soap, or a quick wipe with saliva or rubbing alcohol). Left-handers: rotate the paper so downstrokes still pull toward you, try an oblique holder made for lefties, and use quick-drying ink to avoid smudging.
 - **Broad-edge**: chisel-tip markers or broad nibs for italic and blackletter.
 - Guide sheets with slant lines (print free ones or make your own) and a light pad or placing sheets under thin paper.
 - Digital: iPad with Apple Pencil and Procreate (monoline and brush pens with pressure curves adjusted for your hand).
@@ -25,7 +26,7 @@ Style goals (modern brush script, traditional copperplate or Spencerian with poi
 
 ## 4. Basic strokes drills
 
-Practice pages of: upstroke, downstroke, overturn, underturn, compound curve, oval, ascending loop, descending loop, reverse oval. Aim for consistent thickness, slant (often 50–55° from horizontal for modern script) and spacing. 10–15 minutes of drills each session builds control.
+Practice pages of: upstroke, downstroke, overturn, underturn, compound curve, oval, ascending loop, descending loop, reverse oval. Aim for consistent thickness, slant (copperplate is about 55° from horizontal; modern script is often more upright, about 60–90°: pick one and stay consistent) and spacing. 10–15 minutes of drills each session builds control.
 
 ## 5. Letter construction
 

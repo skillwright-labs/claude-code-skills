@@ -9,7 +9,7 @@ description: Help car owners understand maintenance, diagnose common problems an
 
 Make, model, year, mileage, engine/powertrain (gas, diesel, hybrid, EV), driving conditions (short trips, towing, extreme climate), the symptom (when it happens: cold start, braking, turning, speed; sounds, smells, warning lights), recent work done, and DIY comfort level.
 
-**Safety first**: a flashing check engine light, red oil pressure or temperature warning, brake warning, burning smell, smoke, or brakes that feel different mean stop driving as soon as it's safe and get help. Never work under a car supported only by a jack (use rated jack stands on solid ground), and never open a hot radiator cap.
+**Safety first**: a flashing check engine light, red oil pressure or temperature warning, brake warning, burning smell, smoke, or brakes that feel different mean stop driving as soon as it's safe and get help. Never work under a car supported only by a jack (use rated jack stands on solid ground), and never open a hot radiator cap or pressurized coolant reservoir cap: wait until the engine is cool.
 
 ## 2. Maintenance schedule
 
@@ -17,11 +17,11 @@ The owner's manual (or the maker's app/website) is the authority: follow its int
 
 ## 3. Oil
 
-Use the oil viscosity and specification in the manual (e.g. 0W-20 meeting API SP or the maker's spec; European cars often require specific approvals). Many modern cars use oil life monitors with intervals of 5,000–10,000 miles or more; follow the monitor or manual rather than an automatic 3,000-mile habit. Check the level monthly (on level ground, engine off and settled) and top up between changes; some engines consume oil normally.
+Use the oil viscosity and specification in the manual (e.g. 0W-20 meeting the current API category, SQ as of 2025, or the maker's spec; European cars often require specific approvals). Many modern cars use oil life monitors with intervals of 5,000–10,000 miles or more; follow the monitor or manual rather than an automatic 3,000-mile habit. Check the level monthly (on level ground, engine off and settled) and top up between changes; some engines consume oil normally.
 
 ## 4. Tires
 
-Pressure: the door-jamb placard value (not the max on the sidewall), checked cold monthly; TPMS lights mean low pressure (and temperature drops lower pressure). Rotate about every 5,000–7,500 miles or per the manual; alignment if pulling or uneven wear. Tread: replace at 2/32" (legal minimum in most US states); 4/32" is a common recommendation for wet and snow safety (penny/quarter test as a rough guide). Age: many makers recommend replacing tires after about 6–10 years regardless of tread (check the DOT date code).
+Pressure: the door-jamb placard value (not the max on the sidewall), checked cold monthly; a steady TPMS light means low pressure (temperature drops lower pressure), while flashing for about a minute then staying on means a TPMS fault. Rotate about every 5,000–7,500 miles or per the manual; alignment if pulling or uneven wear. Tread: replace at 2/32" (legal minimum in most US states); 4/32" is a common recommendation for wet and snow safety (penny/quarter test as a rough guide). Age: many makers recommend replacing tires after about 6–10 years regardless of tread (check the DOT date code: the last 4 digits are week and year, e.g. 2321 = week 23 of 2021).
 
 ## 5. Brakes
 
@@ -29,7 +29,7 @@ Squealing can be wear indicators; grinding means metal-on-metal (stop and repair
 
 ## 6. Battery and jump-starting
 
-Batteries often last 3–5 years (shorter in hot climates). Slow cranking, clicking, or dim lights suggest a weak battery or poor connections (clean corrosion). Jump-start safely: follow the manual's procedure; typically red to dead battery positive, red to good battery positive, black to good battery negative, black to an unpainted metal ground on the dead car away from the battery; start the good car, then the dead car; remove cables in reverse order. Many hybrids and EVs have specific jump points and procedures: check the manual. Portable jump packs are a good emergency item.
+Batteries often last 3–5 years (shorter in hot climates). Slow cranking, clicking, or dim lights suggest a weak battery or poor connections (clean corrosion). Jump-start safely: follow the manual's procedure; typically red to dead battery positive, red to good battery positive, black to good battery negative, black to an unpainted metal ground on the dead car away from the battery; start the good car, then the dead car; remove cables in reverse order. Many hybrids and EVs have specific jump points and procedures: check the manual. Don't jump a battery that is cracked, leaking, swollen or frozen; wear eye protection; keep the cars from touching; many hybrids and EVs must not be used to jump another car (check the manual). Portable jump packs are a good emergency item.
 
 ## 7. Fluids and filters
 
@@ -37,7 +37,7 @@ Coolant (use the specified type; don't mix types casually), transmission fluid (
 
 ## 8. Warning lights and OBD-II
 
-A steady check engine light means get it scanned soon; flashing means a severe misfire: reduce speed, avoid hard acceleration and get it checked promptly (catalytic converter damage risk). An OBD-II scanner ($20–$50, or free scans at many auto parts stores in the US) reads codes like P0420 or P0301; the code points to a system, not always the failed part (e.g. P0171 lean condition could be a vacuum leak, MAF sensor or fuel delivery). Loose gas caps can trigger evaporative codes.
+A steady check engine light means get it scanned soon; flashing means a severe misfire: reduce load at once and get to safety; if it keeps flashing or the engine runs rough, stop and arrange a tow (it can overheat and damage the catalytic converter). An OBD-II scanner ($20–$50, or free scans at many auto parts stores in the US) reads codes like P0420 (catalyst efficiency below threshold, bank 1), P0301 (cylinder 1 misfire) or P0300 (random/multiple misfire); the code points to a system, not always the failed part (e.g. P0171, system too lean on bank 1, could be a vacuum leak, MAF sensor or fuel delivery). Loose gas caps can trigger evaporative codes.
 
 ## 9. Describing symptoms
 

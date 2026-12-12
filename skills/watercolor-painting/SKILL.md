@@ -12,7 +12,7 @@ Experience, supplies already owned, subjects they love (landscapes, florals, urb
 ## 2. Supplies
 
 - **Paper matters most**: 100% cotton, 300 gsm (140 lb), cold-press for beginners (cellulose student paper behaves very differently and causes many frustrations). Pads or blocks glued on all sides reduce buckling; otherwise tape to a board.
-- **Paints**: tubes or pans; a few artist-grade colors beat a large cheap set. A starter limited palette (split-primary): warm and cool yellow (e.g. hansa yellow, quinacridone gold or a warm yellow), warm and cool red (e.g. pyrrol scarlet, quinacridone rose), warm and cool blue (ultramarine, phthalo blue), plus a burnt sienna.
+- **Paints**: tubes or pans; a few artist-grade colors beat a large cheap set. A starter limited palette (split-primary): cool yellow (hansa yellow light, PY3 or PY97) and warm yellow (new gamboge or quinacridone gold), warm and cool red (e.g. pyrrol scarlet, quinacridone rose), warm and cool blue (ultramarine, phthalo blue), plus a burnt sienna.
 - **Brushes**: a round size 8–12 with a good point, a smaller round (size 4–6), a flat 3/4–1 inch for washes; synthetic or synthetic blends are fine.
 - Palette with wells and a mixing area, two water jars (clean and dirty), paper towels, masking tape, pencil (HB), kneaded eraser, optional masking fluid and a spray bottle.
 
@@ -33,11 +33,11 @@ Results depend on the ratio of water in the brush, on the paper and in the mix. 
 
 ## 5. Color mixing and avoiding mud
 
-Mud comes from mixing too many pigments (especially complementary colors in equal amounts), overworking wet areas, or layering over not-yet-dry paint. Mix two pigments at a time where possible, keep water clean, make color charts with your palette, and use complementary colors deliberately for neutrals and shadows. Learn which pigments are staining, granulating or transparent.
+Mud comes from mixing too many pigments (especially complementary colors in equal amounts), overworking wet areas, or layering over not-yet-dry paint. Mix two pigments at a time where possible, keep water clean, make color charts with your palette, and use complementary colors deliberately for neutrals and shadows. Learn which pigments are staining, granulating or transparent, and read pigment codes on the tube (e.g. PB29 ultramarine): paint names vary by brand, and single-pigment paints mix cleaner.
 
 ## 6. Values and whites
 
-Watercolor works light to dark: plan where whites go (the paper is your white). Do a quick value sketch (3–4 values) before painting. Save whites by painting around them or using masking fluid (old brush or silicone tool; remove only when fully dry; test on your paper first).
+Watercolor works light to dark: plan where whites go (the paper is your white). Do a quick value sketch (3–4 values) before painting. Save whites by painting around them or using masking fluid (old brush or silicone tool; remove only when fully dry, but don't leave it on for days or heat it with a hair dryer (it can bond and tear the paper); test on your paper first).
 
 ## 7. Guided exercise: a simple landscape
 
