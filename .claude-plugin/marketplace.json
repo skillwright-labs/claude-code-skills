@@ -2049,6 +2049,42 @@
       ],
       "description": "Calligraphy: brush and pointed pens, thin-up thick-down, drills, letter construction, layouts, faux calligraphy.",
       "category": "creative"
+    },
+    {
+      "name": "hiring-interviews",
+      "source": "./skills/hiring-interviews",
+      "skills": [
+        "."
+      ],
+      "description": "Hiring: scorecards, job descriptions with pay ranges, structured interviews and rubrics, work samples, bias, offers.",
+      "category": "hr"
+    },
+    {
+      "name": "performance-reviews-feedback",
+      "source": "./skills/performance-reviews-feedback",
+      "skills": [
+        "."
+      ],
+      "description": "Feedback and reviews: SBI scripts, fair evidence-based reviews, self-reviews, promotion cases, underperformance.",
+      "category": "hr"
+    },
+    {
+      "name": "remote-team-management",
+      "source": "./skills/remote-team-management",
+      "skills": [
+        "."
+      ],
+      "description": "Remote teams: async-first writing, channel norms, time zones, trust rituals, outcomes over activity, hybrid fairness.",
+      "category": "hr"
+    },
+    {
+      "name": "workplace-conflict",
+      "source": "./skills/workplace-conflict",
+      "skills": [
+        "."
+      ],
+      "description": "Workplace conflict: root causes, conversation prep and scripts, de-escalation, mediation, when to go to HR.",
+      "category": "hr"
     }
   ]
 }

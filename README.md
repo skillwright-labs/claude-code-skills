@@ -175,6 +175,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [cold-email-outreach](skills/cold-email-outreach) | Cold email: replies without being spammy |
 | [nonprofit-management](skills/nonprofit-management) | Nonprofits: governance, compliance, fundraising |
 | [time-management](skills/time-management) | Time management: priorities and procrastination |
+| [hiring-interviews](skills/hiring-interviews) | Hiring: scorecards, structured interviews, offers |
+| [performance-reviews-feedback](skills/performance-reviews-feedback) | Performance reviews and feedback scripts |
+| [remote-team-management](skills/remote-team-management) | Remote/hybrid team norms and rituals |
+| [workplace-conflict](skills/workplace-conflict) | Workplace conflict: hard conversations, HR or not |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
