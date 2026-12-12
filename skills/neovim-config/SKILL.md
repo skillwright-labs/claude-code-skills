@@ -40,7 +40,7 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
-  { "nvim-treesitter/nvim-treesitter", build = ":TSUpdate" },
+  { "nvim-treesitter/nvim-treesitter", branch = "main", lazy = false, build = ":TSUpdate" },
   { "neovim/nvim-lspconfig" },            -- provides default server configs
   { "mason-org/mason.nvim", opts = {} },  -- installs language servers
   { "stevearc/conform.nvim", opts = {
@@ -52,6 +52,13 @@ require("lazy").setup({
 
 -- LSP (Neovim 0.11+): nvim-lspconfig supplies configs; enable the servers you installed
 vim.lsp.enable({ "lua_ls", "pyright", "ts_ls" })
+vim.diagnostic.config({ virtual_text = true })   -- inline diagnostics are off by default since 0.11
+
+-- Treesitter (main branch): install parsers, start highlighting per buffer
+require("nvim-treesitter").install({ "lua", "python", "javascript", "typescript" })
+vim.api.nvim_create_autocmd("FileType", {
+  callback = function(args) pcall(vim.treesitter.start, args.buf) end,
+})
 vim.api.nvim_create_autocmd("LspAttach", {
   callback = function(args)
     local o = { buffer = args.buf }
@@ -61,7 +68,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
   end,
 })
 ```
-Neovim 0.11+ also ships default LSP keymaps (`grn` rename, `gra` code action, `grr` references, `K` hover, `[d`/`]d` diagnostics); check `:help lsp-defaults` before adding duplicates. Treesitter's plugin API has changed across versions (the `main` branch rewrite): follow the plugin README for the branch you install. Repository names move occasionally (mason moved to `mason-org`): check READMEs.
+Neovim 0.11+ also ships default LSP keymaps (`grn` rename, `gra` code action, `grr` references, `K` hover, `[d`/`]d` diagnostics); check `:help lsp-defaults` before adding duplicates. nvim-treesitter's `main` branch (now the default) needs the `tree-sitter` CLI and a C compiler (the usual blocker on Windows). Mason package names differ from server names: `:MasonInstall lua-language-server pyright typescript-language-server`. fzf-lua needs the `fzf` binary installed. Repository names move occasionally (mason moved to `mason-org`): check READMEs.
 
 ## 4. Starting points
 
@@ -75,7 +82,7 @@ Completion: blink.cmp or nvim-cmp (or built-in `vim.lsp.completion` in 0.11+). F
 
 - `:checkhealth` (and `:checkhealth vim.lsp`) for missing dependencies (ripgrep, compiler for Treesitter parsers, Node for some servers, Nerd Font for icons).
 - `:messages` for errors; `:verbose map <key>` to see where a mapping is defined; `:verbose set option?` for options.
-- LSP not attaching: server not installed or not on PATH, filetype not matched, no root marker (`.git`, `package.json`) found; `:checkhealth vim.lsp` and `:LspInfo` (lspconfig) show status.
+- LSP not attaching: server not installed or not on PATH, filetype not matched, no root marker (`.git`, `package.json`) found; `:checkhealth vim.lsp` shows status (`:LspInfo` is now just an alias for it).
 - Slow startup: `nvim --startuptime startup.log`, `:Lazy profile`; lazy-load plugins by event/command/filetype.
 - Isolate config problems with `nvim --clean`, or a minimal repro config with `NVIM_APPNAME=nvim-test nvim`.
 - Deprecation warnings after updates: read `:help deprecated` and plugin changelogs; pin plugin versions with lazy-lock.json.

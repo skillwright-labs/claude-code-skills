@@ -85,7 +85,7 @@ helm upgrade --install myapp ./mychart -n prod --create-namespace -f values-prod
 helm history myapp -n prod
 helm rollback myapp <REVISION> -n prod
 ```
-Use `--wait` so failures are detected; in Helm 3 `--atomic` rolls back automatically on failure (check the Helm 4 equivalent flag name in its docs). Hooks (`helm.sh/hook: pre-upgrade`) for migrations, with hook delete policies.
+Use `--wait` so failures are detected; in Helm 3 `--atomic` rolls back automatically on failure. Helm 4 (v4.0.0, November 2025) renamed `--atomic` to `--rollback-on-failure` and `--force` to `--force-replace`, uses server-side apply by default for new installs, and `--wait` uses kstatus-based readiness. Hooks (`helm.sh/hook: pre-upgrade`) for migrations, with hook delete policies.
 
 ## 7. Testing and distribution
 
@@ -99,8 +99,8 @@ Argo CD and Flux render Helm charts themselves: values live in git, drift is rec
 
 - `YAML parse error … mapping values are not allowed`: indentation/nindent mistakes; render and inspect the line.
 - `cannot patch … field is immutable`: selector or immutable field changed; recreate the resource deliberately.
-- `another operation (install/upgrade/rollback) is in progress`: a previous release is stuck pending; check `helm history`, then roll back to the last deployed revision.
-- `rendered manifests contain a resource that already exists`: resource created outside Helm; adopt it with Helm ownership labels/annotations or delete and recreate.
+- `another operation (install/upgrade/rollback) is in progress`: a previous release is stuck pending; check `helm history`, then roll back to the last deployed revision (if it's a first install stuck in `pending-install` with no deployed revision, `helm uninstall` and reinstall).
+- `rendered manifests contain a resource that already exists`: resource created outside Helm; adopt it by adding label `app.kubernetes.io/managed-by=Helm` and annotations `meta.helm.sh/release-name` and `meta.helm.sh/release-namespace` or delete and recreate.
 - `nil pointer evaluating interface {}`: missing nested value; use `default`, `dig` or `with`.
 - Upgrade succeeds but pods don't change: config not in pod spec (add checksum annotation) or image tag unchanged with `IfNotPresent`.
 

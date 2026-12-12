@@ -23,22 +23,25 @@ import * as aws from "@pulumi/aws";
 const cfg = new pulumi.Config();
 const env = pulumi.getStack();
 
-const bucket = new aws.s3.BucketV2(`assets-${env}`, {
+const bucket = new aws.s3.Bucket(`assets-${env}`, {
   tags: { env, managedBy: "pulumi" },
 });
 
 // Wrong: `${bucket.bucket}` inside a normal template string prints an Output placeholder message
 // Right:
 export const bucketUrl = pulumi.interpolate`s3://${bucket.bucket}`;
-const policyJson = pulumi.all([bucket.arn]).apply(([arn]) =>
+const distributionArn = cfg.require("distributionArn");  // or distribution.arn from a CloudFront resource
+const policyJson = pulumi.all([bucket.arn, distributionArn]).apply(([arn, distArn]) =>
   JSON.stringify({
     Version: "2012-10-17",
     Statement: [{ Effect: "Allow", Principal: { Service: "cloudfront.amazonaws.com" },
-                  Action: "s3:GetObject", Resource: `${arn}/*` }],
+                  Action: "s3:GetObject", Resource: `${arn}/*`,
+                  Condition: { StringEquals: { "AWS:SourceArn": distArn } } }],  // only this distribution
   })
 );
+new aws.s3.BucketPolicy(`assets-${env}-policy`, { bucket: bucket.id, policy: policyJson });
 ```
-Create resources at the top level or in components, not inside `apply` callbacks (they won't show in previews reliably). Export stack outputs with `export` (TS) or `pulumi.export` (Python). Check current resource names for your provider version (the AWS provider has renamed some S3 resources across major versions).
+Create resources at the top level or in components, not inside `apply` callbacks (they won't show in previews reliably). Export stack outputs with `export` (TS) or `pulumi.export` (Python). AWS provider v7 renamed `BucketV2` and the other `*V2` S3 resources back to `Bucket` etc.; check names for your provider version.
 
 ## 4. Config and secrets
 
@@ -62,7 +65,7 @@ Unit tests with mocks (`pulumi.runtime.setMocks`), property tests via policy pac
 
 ## 9. Pulumi vs. Terraform
 
-Pulumi: general-purpose languages (loops, functions, packages, IDE types, testing), same provider ecosystem (many providers bridged from Terraform), Automation API. Terraform/OpenTofu: HCL, larger community, more existing modules and hiring familiarity. Migration: `pulumi convert --from terraform` for code, and import state for existing resources; tf2pulumi-style conversions need review.
+Pulumi: general-purpose languages (loops, functions, packages, IDE types, testing), same provider ecosystem (many providers bridged from Terraform), Automation API. Terraform/OpenTofu: HCL, larger community, more existing modules and hiring familiarity. Migration: `pulumi convert --from terraform --language typescript` for code, and `pulumi import --from terraform <tfstate>` for existing resources; tf2pulumi-style conversions need review.
 
 ## 10. Common errors
 
@@ -71,7 +74,7 @@ Pulumi: general-purpose languages (loops, functions, packages, IDE types, testin
 - `resource … already exists`: created outside Pulumi; import it.
 - `the stack is currently locked` / `conflict`: another update running or a stale lock; investigate before `pulumi cancel`.
 - Provider credential errors: check environment variables/OIDC and the provider instance in use.
-- `pending operations` after a crash: review and clear via export/import as documented.
+- `pending operations` after a crash: `pulumi refresh --clear-pending-creates` (check the cloud for orphaned resources first); `pulumi state delete/unprotect/move` for targeted fixes; export/import only as a last resort.
 
 ## Output
 

@@ -40,7 +40,7 @@ Running Sales = RUNNING_SUM(SUM([Sales]))
 % of Total = SUM([Sales]) / TOTAL(SUM([Sales]))
 Sales Rank = RANK(SUM([Sales]))
 ```
-Don't mix aggregate and non-aggregate in one expression ("Cannot mix aggregate and non-aggregate arguments"): wrap with ATTR, aggregate both, or use an LOD.
+Don't mix aggregate and non-aggregate in one expression ("Cannot mix aggregate and non-aggregate arguments with this function", or the IF variant "…comparisons or results in 'IF' expressions"): wrap with ATTR, aggregate both, or use an LOD.
 
 ## 5. Table calculations
 
@@ -48,7 +48,7 @@ Computed on the aggregated results in the view; **Compute Using** (Table across/
 
 ## 6. Order of operations (why filters surprise people)
 
-Extract filters → data source filters → context filters → FIXED LODs → dimension filters → INCLUDE/EXCLUDE LODs → measure filters → table calculations → table calc filters (e.g. a filter on a LOOKUP/INDEX calc, which hides marks without changing calculations). So a regular dimension filter does not affect a FIXED LOD unless you add the filter to context.
+Extract filters → data source filters → context filters → sets, conditional and Top N filters, FIXED LODs → dimension filters → data blending → INCLUDE/EXCLUDE LODs → measure filters → totals → table calculations, forecasts and reference lines → table calc filters (e.g. a filter on a LOOKUP/INDEX calc, which hides marks without changing calculations). So a regular dimension filter does not affect a FIXED LOD unless you add the filter to context. The classic surprise: a Top 10 filter plus a Region filter shows fewer than 10 items, because Top N is computed before the Region filter: add Region to context.
 
 ## 7. Interactivity
 
@@ -60,7 +60,7 @@ Start with the question; key numbers (BANs) top-left, trend and breakdown below;
 
 ## 9. Performance
 
-Performance Recorder (Help → Settings and Performance) to find slow queries and rendering; extracts with only needed data; fewer marks (avoid huge text tables); limit quick filters with many values (especially "only relevant values" and multi-select lists); prefer action filters; boolean/integer calcs over string calcs; avoid too many LODs on large live sources; use context filters to reduce data for subsequent steps when appropriate.
+Performance Recorder (Help → Settings and Performance in Desktop; on Server/Cloud append `?:record_performance=yes` to the view URL once a site admin enables it) to find slow queries and rendering; extracts with only needed data; fewer marks (avoid huge text tables); limit quick filters with many values (especially "only relevant values" and multi-select lists); prefer action filters; boolean/integer calcs over string calcs; avoid too many LODs on large live sources; use context filters to reduce data for subsequent steps when appropriate.
 
 ## 10. Publishing and security
 
