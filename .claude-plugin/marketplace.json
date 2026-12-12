@@ -2580,6 +2580,42 @@
       ],
       "description": "Polars and DuckDB: fast DataFrames and SQL on CSV/Parquet, lazy queries, pandas translation, larger-than-memory data, S3 files.",
       "category": "data"
+    },
+    {
+      "name": "prisma-drizzle-orm",
+      "source": "./skills/prisma-drizzle-orm",
+      "skills": [
+        "."
+      ],
+      "description": "Prisma and Drizzle ORM for TypeScript: schemas, relations, migrations, typed queries, transactions, N+1, serverless pooling, errors.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "streamlit-gradio-apps",
+      "source": "./skills/streamlit-gradio-apps",
+      "skills": [
+        "."
+      ],
+      "description": "Streamlit and Gradio apps: dashboards, model demos, LLM chat UIs, caching and session state, secrets, auth, deployment.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "vector-databases",
+      "source": "./skills/vector-databases",
+      "skills": [
+        "."
+      ],
+      "description": "Vector databases: pgvector, Qdrant, Pinecone and more, HNSW tuning, filtering, hybrid search and reranking, re-embedding, recall.",
+      "category": "data"
+    },
+    {
+      "name": "sqlalchemy-orm",
+      "source": "./skills/sqlalchemy-orm",
+      "skills": [
+        "."
+      ],
+      "description": "SQLAlchemy 2.0: typed models, sessions, select() queries, loading strategies, upserts, FastAPI and async, Alembic, testing.",
+      "category": "developer-tools"
     }
   ]
 }
