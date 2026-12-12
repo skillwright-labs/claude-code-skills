@@ -28,7 +28,7 @@ What's wrong or wanted (too dark, wrong colors, crooked, background), destinatio
 ## 3. Sizes and formats
 
 - Web: long edge ~1600–2560 px, sRGB, JPEG quality ~80–85 or WebP/AVIF for smaller files.
-- Instagram: 1080 px wide; 4:5 (1080×1350) portrait, 1:1 square, 1.91:1 landscape; check current specs since platforms change.
+- Instagram: 1080 px wide; 4:5 (1080×1350) or 3:4 (1080×1440) portrait, 1:1 square, 1.91:1 (1080×566) landscape; check current specs since platforms change.
 - Print: 300 ppi at the print size (8×10 in → 2400×3000 px); export in the lab's requested color profile.
 - PNG for graphics/transparency; JPEG/WebP for photos; keep a lossless master (TIFF/PSD) for heavy edits.
 - Strip location (GPS) metadata before posting publicly if privacy matters.
@@ -40,23 +40,25 @@ from pathlib import Path
 from PIL import Image, ImageOps, ImageEnhance
 
 src, out = Path("photos"), Path("edited"); out.mkdir(exist_ok=True)
-for p in src.glob("*.jp*g"):
-    im = ImageOps.exif_transpose(Image.open(p))          # respect camera rotation
+for p in [f for f in src.iterdir() if f.suffix.lower() in {".jpg", ".jpeg"}]:  # also matches .JPG
+    src_im = Image.open(p)
+    icc = src_im.info.get("icc_profile")                # keep color profile (iPhone photos are Display P3)
+    im = ImageOps.exif_transpose(src_im)                 # respect camera rotation
     im = ImageEnhance.Brightness(im).enhance(1.08)
     im = ImageEnhance.Contrast(im).enhance(1.05)
     im.thumbnail((2048, 2048))                           # long edge max 2048, keeps ratio
-    im.convert("RGB").save(out / p.name, quality=85, optimize=True)  # metadata not copied
+    im.convert("RGB").save(out / p.name, quality=85, optimize=True, icc_profile=icc)  # drops EXIF/GPS; ICC kept explicitly
 ```
 
 ## 5. ImageMagick one-liners
 
 ```bash
-magick input.jpg -resize 1600x1600\> -quality 85 output.jpg      # shrink only if larger
-magick mogrify -path out -resize 1080x1080^ -gravity center -extent 1080x1080 *.jpg  # square crop, batch
+magick input.jpg -resize "1600x1600>" -quality 85 output.jpg      # shrink only if larger
+mkdir -p out && magick mogrify -path out -resize "1080x1080^" -gravity center -extent 1080x1080 *.jpg  # square crop, batch
 magick input.png -fuzz 10% -transparent white output.png         # simple white-background removal
-magick input.jpg -strip output.jpg                               # remove metadata
+magick input.jpg -auto-orient -strip output.jpg                  # remove metadata (rotate first; -strip also drops the ICC profile, so wide-gamut colors may shift)
 ```
-(ImageMagick 6 uses `convert`/`mogrify` without the `magick` prefix.)
+Keep the quotes around geometry like `"1600x1600>"` and `"1080x1080^"`: unquoted, `>` is a redirect in PowerShell and `^` is an escape character in cmd. (ImageMagick 6 uses `convert`/`mogrify` without the `magick` prefix.)
 
 Background removal for complex subjects: use a segmentation tool (e.g. the `rembg` Python package, or the remove-background feature in the user's app) rather than color keying.
 

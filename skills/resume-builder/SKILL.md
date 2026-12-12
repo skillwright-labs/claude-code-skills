@@ -28,6 +28,8 @@ Turn answers into bullets: **action verb + what you did + result/scale** ("Reduc
 3. **Experience** (reverse chronological) is the default. A hybrid format (skills summary first) can help career changers, but avoid pure functional resumes; recruiters distrust them.
 4. **Education** (put first for students/new grads), **Skills** (grouped: Technical, Tools, Languages, with proficiency where useful), and optional Projects, Certifications, Volunteering, Publications.
 
+For other countries, follow the local convention (e.g. German Lebenslauf: tabular, photo optional; Japan: rirekisho format; UK/Ireland CVs are often 2 pages).
+
 Length: 1 page for under ~10 years of experience, 2 pages max for most others; academic CVs and some countries differ.
 
 ## 4. ATS-friendly formatting

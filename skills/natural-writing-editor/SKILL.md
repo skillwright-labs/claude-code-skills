@@ -11,7 +11,7 @@ This improves clarity and voice. It is not for evading AI-detection in settings 
 
 ## 1. Get the voice
 
-Ask for: the audience and purpose, the medium (Slack, email, blog, essay, LinkedIn), and 1–3 samples of the user's own writing. Note their typical sentence length, formality, humor, contractions, and pet phrases. Match that, not a generic "good writing" voice.
+Ask for: the audience and purpose, the medium (Slack, email, blog, essay, LinkedIn), and 1–3 samples of the user's own writing. Note their typical sentence length, formality, humor, contractions, and pet phrases. Match that, not a generic "good writing" voice. If there are no samples, infer the voice from the draft and the medium, and state your assumptions.
 
 ## 2. Cut what makes prose sound generated or stiff
 

@@ -21,7 +21,7 @@ Who is the user, the 1–3 core tasks they open the app for, and how often. Sket
 - Touch targets: at least **44×44 pt** (Apple HIG) / **48×48 dp** (Material), with spacing between them.
 - Thumb zone: primary actions within easy reach at the bottom on large phones.
 - Spacing on a 4/8-point grid; generous margins (≈16 pt/dp side margins is common).
-- Respect safe areas (notch, Dynamic Island, home indicator, gesture bar) and support different screen sizes, landscape where it makes sense, and tablets/foldables if targeted.
+- Draw edge-to-edge and pad content with system insets (iOS: safe areas for the notch, Dynamic Island and home indicator; Android: WindowInsets, edge-to-edge enforced from Android 15 / API 35; React Native: react-native-safe-area-context). Support different screen sizes, landscape where it makes sense, and tablets/foldables if targeted.
 - One primary action per screen, visually dominant.
 
 ## 4. Typography, color and dark mode
@@ -44,7 +44,7 @@ Screen reader labels (VoiceOver/TalkBack) for icons and images, logical focus or
 
 ## 8. Platform conventions
 
-- **iOS**: navigation bar with large titles, SF Symbols, swipe-back gesture, sheets, system controls.
+- **iOS**: navigation bar with large titles, SF Symbols, swipe-back gesture, sheets, system controls. On iOS 26+, use the system bars and controls so they adopt Liquid Glass; don't put custom opaque backgrounds under them.
 - **Android**: Material 3 components (top app bar, FAB where appropriate, navigation bar), system back behavior, Material icons, dynamic color where it fits.
 Shared brand, platform-native patterns: don't force iOS patterns onto Android or vice versa.
 
