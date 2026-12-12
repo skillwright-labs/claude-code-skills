@@ -46,6 +46,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [network-engineering](skills/network-engineering) | Subnetting, VLANs, OSPF/BGP, ACLs, and bottom-up troubleshooting with safe rollbacks |
 | [machine-learning-projects](skills/machine-learning-projects) | ML projects: leak-free splits, pipelines, right metrics, error analysis |
 | [computer-vision](skills/computer-vision) | Detection, segmentation and OCR: data, YOLO fine-tuning, mAP, deployment |
+| [mobile-ui-design](skills/mobile-ui-design) | iOS/Android screens: navigation, touch targets, states, accessibility |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -63,6 +64,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [video-production](skills/video-production) | Video titles, hooks, scripts, editing and FFmpeg recipes |
 | [report-writing](skills/report-writing) | Turn documents and notes into sourced reports and executive summaries |
 | [job-interview-prep](skills/job-interview-prep) | STAR story bank, mock interviews with feedback, salary talk |
+| [resume-builder](skills/resume-builder) | New or rebuilt resumes: achievement bullets, ATS layout, career changes |
+| [natural-writing-editor](skills/natural-writing-editor) | Make stiff, generic or AI-sounding drafts read naturally, in your voice |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -77,6 +80,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [interior-design-planner](skills/interior-design-planner) | Room layouts with real clearances, rug sizing, color, lighting, budgets |
 | [meal-planning](skills/meal-planning) | Weekly meal plans, prep-ahead steps and a grocery list by store section |
 | [cad-3d-modeling](skills/cad-3d-modeling) | Parametric OpenSCAD/CadQuery parts with real 3D-print tolerances |
+| [photo-editing](skills/photo-editing) | Fix, resize and batch-edit photos (Pillow, ImageMagick, app walkthroughs) |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

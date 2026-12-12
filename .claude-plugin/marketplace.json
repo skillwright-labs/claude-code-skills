@@ -402,6 +402,42 @@
       ],
       "description": "Detection, segmentation, OCR and classification: data, fine-tuning, evaluation, deployment.",
       "category": "data"
+    },
+    {
+      "name": "resume-builder",
+      "source": "./skills/resume-builder",
+      "skills": [
+        "."
+      ],
+      "description": "Build or rebuild a resume: achievement bullets, ATS layout, students, career changes, gaps.",
+      "category": "career"
+    },
+    {
+      "name": "photo-editing",
+      "source": "./skills/photo-editing",
+      "skills": [
+        "."
+      ],
+      "description": "Fix, resize, convert and batch-edit photos with Pillow, ImageMagick or your editing app.",
+      "category": "design"
+    },
+    {
+      "name": "natural-writing-editor",
+      "source": "./skills/natural-writing-editor",
+      "skills": [
+        "."
+      ],
+      "description": "Make stiff or generic writing sound natural and in your own voice.",
+      "category": "writing"
+    },
+    {
+      "name": "mobile-ui-design",
+      "source": "./skills/mobile-ui-design",
+      "skills": [
+        "."
+      ],
+      "description": "iOS and Android screen design: navigation, touch targets, states, accessibility, handoff.",
+      "category": "design"
     }
   ]
 }
