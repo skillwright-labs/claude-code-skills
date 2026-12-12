@@ -12,7 +12,7 @@ WordPress, PHP and theme versions (Tools → Site Health → Info), block theme 
 ## 2. Customizing the right way
 
 - **Block themes**: Appearance → Editor (Site Editor) for templates, template parts, styles; `theme.json` for colours, typography and spacing settings.
-- **Classic themes**: Customizer, widgets, and a **child theme** for code changes (never edit the parent theme; updates overwrite it). A child theme needs `style.css` with a `Template:` header and a `functions.php` that enqueues styles as required.
+- **Classic themes**: Customizer, widgets, and a **child theme** (block themes can have child themes too: `style.css` plus an optional `theme.json`) for code changes (never edit the parent theme; updates overwrite it). A child theme needs `style.css` with a `Template:` header and a `functions.php` that enqueues styles as required.
 - Small code snippets go in a child theme's `functions.php` or a site-specific plugin (or a snippets plugin), not in core files.
 - Custom functionality that should survive theme changes belongs in a **plugin**:
 ```php
@@ -30,7 +30,7 @@ add_filter( 'excerpt_length', fn() => 30 );
 
 ## 3. Speed
 
-Measure (PageSpeed Insights, field data in Search Console). Usual wins: good hosting with PHP 8.x, page caching (host cache or a caching plugin), image optimization (WebP/AVIF, correct sizes, lazy-load below the fold, not the hero image), fewer/heavier plugins audited, avoid loading sliders and builder assets everywhere, a CDN, object cache (Redis) on dynamic sites, clean up autoloaded options.
+Measure (PageSpeed Insights, field data in Search Console). Usual wins: good hosting with PHP 8.x, page caching (host cache or a caching plugin), image optimization (WebP/AVIF, correct sizes, lazy-load below the fold, not the hero image), audit plugins and remove heavy or unused ones, avoid loading sliders and builder assets everywhere, a CDN, object cache (Redis) on dynamic sites, clean up autoloaded options.
 
 ## 4. Security
 
@@ -38,10 +38,10 @@ Keep core, plugins and themes updated (remove unused ones), strong unique passwo
 
 ## 5. Troubleshooting
 
-- **"There has been a critical error" / white screen**: enable logging (`WP_DEBUG` true, `WP_DEBUG_LOG` true, `WP_DEBUG_DISPLAY` false in `wp-config.php`) and read `wp-content/debug.log`; use the recovery-mode email link; deactivate plugins by renaming `wp-content/plugins/<plugin>` via SFTP; switch to a default theme.
+- **"There has been a critical error" / white screen**: enable logging (`WP_DEBUG` true, `WP_DEBUG_LOG` true, `WP_DEBUG_DISPLAY` false in `wp-config.php`) and read `wp-content/debug.log` (it can be web-readable: set `WP_DEBUG_LOG` to a path outside the web root, or delete the log and turn the constants off when done); use the recovery-mode email link; deactivate plugins by renaming `wp-content/plugins/<plugin>` via SFTP or `wp --skip-plugins --skip-themes plugin deactivate <slug>` (plain WP-CLI also crashes on a broken site); switch to a default theme.
 - **Plugin conflict**: deactivate all, reactivate one by one (Health Check & Troubleshooting plugin does this for your session only).
 - **404s on posts after migration**: Settings → Permalinks → Save (regenerates rewrite rules); check `.htaccess` on Apache.
-- **Migration**: a migration plugin or WP-CLI: `wp db export`, copy files, `wp db import`, then `wp search-replace 'https://old.com' 'https://new.com' --skip-columns=guid` (handles serialized data; plain SQL find/replace breaks it).
+- **Migration**: a migration plugin or WP-CLI: `wp db export`, copy files, `wp db import`, then `wp search-replace 'https://old.com' 'https://new.com' --skip-columns=guid --dry-run`, then again without `--dry-run` (handles serialized data; plain SQL find/replace breaks it).
 - **Memory errors**: raise `WP_MEMORY_LIMIT` and ask the host about PHP limits.
 
 ## 6. WP-CLI

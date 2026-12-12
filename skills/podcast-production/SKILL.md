@@ -20,13 +20,13 @@ Target listener (specific), the promise (what they get each episode), format (so
 - Room matters more than mic: small, soft-furnished room; avoid hard empty spaces. Close-mic (~5–15 cm), consistent distance, pop filter.
 - A dynamic USB/XLR mic rejects room noise better than most condenser mics in untreated rooms.
 - Record at 48 kHz, 24-bit; peaks around −12 to −6 dBFS, never clipping.
-- Remote: separate local tracks per person (double-ender) via tools like Riverside, Zencastr, SquadCast or each person recording locally; always wear headphones to prevent echo; record a backup.
+- Remote: separate local tracks per person (double-ender) via tools like Riverside, Zencastr, Descript or each person recording locally; always wear headphones to prevent echo; record a backup.
 
 ## 4. Editing and audio cleanup
 
 Tools: Audacity (free), Reaper (inexpensive), Descript (text-based), Adobe Audition, GarageBand/Logic.
 Typical chain: noise reduction (light) → EQ (high-pass ~70–100 Hz, reduce muddiness) → compression (even levels) → de-ess if needed → loudness normalization. Edit out false starts, long pauses and tangents, but keep natural rhythm.
-**Loudness target**: about −16 LUFS integrated for stereo (−19 for mono; −14 to −16 common for spoken word on major apps), true peak ≤ −1 dBTP. Export MP3 (e.g. 128 kbps mono / 192 kbps stereo) or as the host recommends.
+**Loudness target**: about −16 LUFS integrated for stereo (−19 for mono; −14 to −16 common for spoken word on major apps), true peak ≤ −1 dBTP. Free option: `ffmpeg -i in.wav -af loudnorm=I=-16:TP=-1.5:LRA=11 -ar 44100 -b:a 128k out.mp3`, or Audacity → Effect → Loudness Normalization. Export MP3 (64–96 kbps mono / 128 kbps stereo, 44.1 kHz) or as the host recommends.
 
 ## 5. Publishing
 

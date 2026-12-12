@@ -11,7 +11,7 @@ Use only real data about the organization and community, with sources. Never inv
 
 ## 1. Qualify the funder first
 
-Read the guidelines/RFP fully: eligibility (organization type, location, 501(c)(3) or equivalent status), priorities, award size and duration, allowable and unallowable costs, match requirements, deadlines, page limits, formatting, required attachments, and **scoring criteria**. Check past grantees (foundation 990s via ProPublica Nonprofit Explorer or Candid; government awards on official databases) to see what they actually fund. If fit is weak, say so; a better-fit funder beats a polished mismatch. Contact the program officer with specific questions when allowed.
+Read the guidelines/RFP fully: eligibility (organization type, location, 501(c)(3) or equivalent status), priorities, award size and duration, allowable and unallowable costs, match requirements, deadlines, page limits, formatting, required attachments, and **scoring criteria**. Check past grantees (foundation 990s via ProPublica Nonprofit Explorer or Candid; USAspending.gov for federal awards and Grants.gov for open listings; Candid's Foundation Directory is a paid subscription, often free at public libraries) to see what they actually fund. If fit is weak, say so; a better-fit funder beats a polished mismatch. Contact the program officer with specific questions when allowed.
 
 ## 2. Build the case before writing
 
@@ -32,7 +32,7 @@ Follow the funder's section names and order exactly; reviewers score against the
 
 ## 4. Budget
 
-Line items (personnel with % effort, fringe, travel, equipment, supplies, contractual, other, indirect costs at the allowed or negotiated rate), matching/in-kind contributions if required, and a narrative justifying each line by linking it to activities. Totals must match everywhere (forms, narrative, budget table). Check unallowable costs and caps.
+Line items (personnel with % effort, fringe, travel, equipment, supplies, contractual, other, indirect costs at the allowed or negotiated rate; US federal awards without a negotiated rate may use the 15% de minimis rate under 2 CFR 200.414(f), as revised in October 2024), matching/in-kind contributions if required, and a narrative justifying each line by linking it to activities. Totals must match everywhere (forms, narrative, budget table). Check unallowable costs and caps.
 
 ## 5. Letter of inquiry (LOI)
 
@@ -40,7 +40,7 @@ Line items (personnel with % effort, fringe, travel, equipment, supplies, contra
 
 ## 6. Review before submitting
 
-Score the draft against the funder's criteria as a reviewer would; check every required element and attachment, page/word limits, formatting, consistent numbers, plain language (reviewers read many proposals), and submit days early (portals like Grants.gov require registrations such as SAM.gov/UEI that can take weeks).
+Score the draft against the funder's criteria as a reviewer would; check every required element and attachment, page/word limits, formatting, consistent numbers, plain language (reviewers read many proposals), and submit days early (portals like Grants.gov require a Login.gov account and SAM.gov registration with a UEI, which can take weeks and must be renewed every 365 days).
 
 ## Output
 
