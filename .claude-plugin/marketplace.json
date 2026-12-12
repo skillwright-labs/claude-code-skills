@@ -1077,6 +1077,42 @@
       ],
       "description": "Buying a home: true monthly cost, pre-approval, loans, offers, inspections, closing, wire fraud.",
       "category": "finance"
+    },
+    {
+      "name": "nextjs-app-router",
+      "source": "./skills/nextjs-app-router",
+      "skills": [
+        "."
+      ],
+      "description": "Next.js App Router: server/client components, caching, Server Actions, hydration errors.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "stripe-payments-integration",
+      "source": "./skills/stripe-payments-integration",
+      "skills": [
+        "."
+      ],
+      "description": "Stripe: Checkout, subscriptions, verified idempotent webhooks, test mode, go-live checklist.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "graphql-api",
+      "source": "./skills/graphql-api",
+      "skills": [
+        "."
+      ],
+      "description": "GraphQL: schema design, DataLoader N+1 fixes, cursor pagination, errors, limits, codegen.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "retirement-planning-basics",
+      "source": "./skills/retirement-planning-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Retirement education: savings targets, account types to verify, projections, 4% rule limits.",
+      "category": "finance"
     }
   ]
 }

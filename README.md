@@ -78,6 +78,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [git-version-control](skills/git-version-control) | Git: undo cheat sheet, reflog rescue, conflicts, force-with-lease |
 | [postgresql-database](skills/postgresql-database) | PostgreSQL: read EXPLAIN, indexes, lock-safe migrations, pooling |
 | [redis-caching](skills/redis-caching) | Redis: cache-aside, stampede protection, rate limiting, eviction |
+| [nextjs-app-router](skills/nextjs-app-router) | Next.js App Router: caching, Server Actions, 'use client' errors |
+| [stripe-payments-integration](skills/stripe-payments-integration) | Stripe: Checkout, subscriptions, webhook verification, go-live |
+| [graphql-api](skills/graphql-api) | GraphQL: schema design, DataLoader, pagination, query limits |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -152,6 +155,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [dog-training](skills/dog-training) | Puppy basics, recall, leash pulling, barking; humane methods |
 | [screenwriting](skills/screenwriting) | Screenplays and TV pilots: beat sheets, format, coverage-style notes |
 | [home-buying-guide](skills/home-buying-guide) | Home buying: affordability, mortgages, offers, inspection, closing |
+| [retirement-planning-basics](skills/retirement-planning-basics) | Retirement basics: targets, accounts by country, projections (education only) |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
