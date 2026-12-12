@@ -204,6 +204,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [drawing-basics](skills/drawing-basics) | Drawing: perspective, shading, practice plan |
 | [watercolor-painting](skills/watercolor-painting) | Watercolor: techniques and fixing muddy paintings |
 | [calligraphy-lettering](skills/calligraphy-lettering) | Calligraphy and hand lettering: drills to layouts |
+| [homeschooling](skills/homeschooling) | Homeschooling: laws, curriculum, schedules |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -264,6 +265,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [newborn-baby-care](skills/newborn-baby-care) | Newborn care: sleep, feeding, red flags |
 | [car-maintenance](skills/car-maintenance) | Car maintenance: warning lights, noises, fair quotes |
 | [decluttering-organizing](skills/decluttering-organizing) | Decluttering: where to start and how to keep it tidy |
+| [caregiving-aging-parents](skills/caregiving-aging-parents) | Caring for aging parents: options, costs, burnout |
+| [relationship-communication](skills/relationship-communication) | Couples communication and conflict |
+| [co-parenting-after-divorce](skills/co-parenting-after-divorce) | Co-parenting plans, schedules, messages |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

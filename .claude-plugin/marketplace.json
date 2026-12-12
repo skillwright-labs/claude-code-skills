@@ -2085,6 +2085,42 @@
       ],
       "description": "Workplace conflict: root causes, conversation prep and scripts, de-escalation, mediation, when to go to HR.",
       "category": "hr"
+    },
+    {
+      "name": "caregiving-aging-parents",
+      "source": "./skills/caregiving-aging-parents",
+      "skills": [
+        "."
+      ],
+      "description": "Caregiving: needs assessment, home safety, meds, legal documents, care options and costs, dementia tips, burnout.",
+      "category": "health"
+    },
+    {
+      "name": "homeschooling",
+      "source": "./skills/homeschooling",
+      "skills": [
+        "."
+      ],
+      "description": "Homeschooling: legal requirements, approaches, curriculum, schedules, records, socialization, high school transcripts.",
+      "category": "education"
+    },
+    {
+      "name": "relationship-communication",
+      "source": "./skills/relationship-communication",
+      "skills": [
+        "."
+      ],
+      "description": "Couples: Four Horsemen antidotes, gentle start-ups, listening, repair and breaks, recurring fights, when to get help.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "co-parenting-after-divorce",
+      "source": "./skills/co-parenting-after-divorce",
+      "skills": [
+        "."
+      ],
+      "description": "Co-parenting: telling kids, parenting plans and schedules, BIFF messages, parallel parenting, safety concerns.",
+      "category": "lifestyle"
     }
   ]
 }
