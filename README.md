@@ -112,6 +112,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [freelance-business](skills/freelance-business) | Freelancing: pricing, proposals/SOWs, scope creep, late invoices |
 | [ux-research](skills/ux-research) | UX research: interview guides, usability tests, surveys, synthesis |
 | [sales-prospecting](skills/sales-prospecting) | Cold email and sequences (law-compliant), discovery calls, objections |
+| [small-business-bookkeeping](skills/small-business-bookkeeping) | Bookkeeping: categorize, reconcile, month-end close, read your P&L |
+| [negotiation](skills/negotiation) | Salary, raise, rate and price negotiation plans and scripts |
+| [public-speaking](skills/public-speaking) | Speeches and talks: structure, scripts, rehearsal, nerves, Q&A |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -144,6 +147,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [wedding-planning](skills/wedding-planning) | Wedding budget, timeline, vendor contracts, RSVP tracker, day-of plan |
 | [meal-prep-planning](skills/meal-prep-planning) | Meal plans, grocery lists, batch-cooking schedule, food-safety rules |
 | [home-gardening](skills/home-gardening) | Garden plans, planting calendar, soil, least-toxic pest fixes |
+| [dog-training](skills/dog-training) | Puppy basics, recall, leash pulling, barking; humane methods |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

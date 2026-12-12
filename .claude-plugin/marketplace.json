@@ -1005,6 +1005,42 @@
       ],
       "description": "Vegetable and container gardens: frost-date calendars, soil, watering, IPM pest control.",
       "category": "lifestyle"
+    },
+    {
+      "name": "small-business-bookkeeping",
+      "source": "./skills/small-business-bookkeeping",
+      "skills": [
+        "."
+      ],
+      "description": "Clean books: chart of accounts, categorizing, reconciliation, invoicing, reading statements.",
+      "category": "finance"
+    },
+    {
+      "name": "negotiation",
+      "source": "./skills/negotiation",
+      "skills": [
+        "."
+      ],
+      "description": "Honest negotiation: BATNA, anchoring, concessions, scripts for offers, raises, rates, cars.",
+      "category": "productivity"
+    },
+    {
+      "name": "public-speaking",
+      "source": "./skills/public-speaking",
+      "skills": [
+        "."
+      ],
+      "description": "Talks and speeches: one core message, structure, rehearsal, delivery, nerves, Q&A.",
+      "category": "productivity"
+    },
+    {
+      "name": "dog-training",
+      "source": "./skills/dog-training",
+      "skills": [
+        "."
+      ],
+      "description": "Reward-based dog training: puppies, core cues, common problems, when to call a pro.",
+      "category": "lifestyle"
     }
   ]
 }
