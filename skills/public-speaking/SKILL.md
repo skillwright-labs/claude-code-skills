@@ -34,13 +34,17 @@ Pause instead of filler words; vary pace and volume; slow down for key points; e
 
 ## 7. Nerves
 
-Nervousness is normal and often invisible to the audience. Preparation is the strongest fix; also slow breathing (longer exhale), reframing arousal as excitement, arriving early, talking to audience members beforehand, and focusing on the audience's needs rather than self-evaluation. Have water. For severe anxiety that limits work or life, suggest speaking with a professional; structured practice groups (e.g. Toastmasters) build confidence.
+Nervousness is normal and often invisible to the audience. Preparation is the strongest fix; also slow breathing (longer exhale), reframing arousal as excitement, arriving early, talking to audience members beforehand, and focusing on the audience's needs rather than self-evaluation. Have water. Don't recommend alcohol; medication such as beta-blockers is a decision for a doctor. For severe anxiety that limits work or life, suggest speaking with a professional; structured practice groups (e.g. Toastmasters) build confidence.
 
 ## 8. Q&A
 
 Repeat or paraphrase the question, answer briefly, bridge back to the core message; "I don't know, but I'll find out and follow up" is fine; handle hostile questions calmly by acknowledging the concern and offering to continue afterwards. Prepare for the 5 likeliest tough questions.
 
-## 9. Occasion speeches
+## 9. Impromptu speaking
+
+Asked to "say a few words" with little notice: PREP (Point, Reason, Example, Point), under two minutes, end on the point.
+
+## 10. Occasion speeches
 
 - **Wedding toasts**: 3–5 minutes, a story or two that shows character, include the partner, no exes, embarrassing secrets or inside jokes, end with a toast.
 - **Eulogies**: 3–7 minutes, specific memories and qualities, it's fine to use a full script and to pause for emotion; coordinate with the family.

@@ -7,7 +7,7 @@ description: Help dog owners train and understand their dogs with humane, reward
 
 ## Approach and safety
 
-Use reward-based training (positive reinforcement) and management; avoid punishment-based tools and methods (shock, prong or choke collars, alpha rolls, yelling), which major veterinary behaviour organizations advise against because they can increase fear and aggression. **Refer out** when there's aggression (biting, growling with stiffening, resource guarding toward people), signs of separation-related distress (destruction or vocalizing only when alone, self-injury), sudden behaviour changes, or possible pain: first a vet check (pain and medical problems often cause behaviour changes), then a qualified professional (veterinary behaviourist, or a certified trainer/behaviour consultant with credentials such as CPDT-KA, IAABC, or a KPA-certified trainer). Keep children supervised with dogs at all times.
+Use reward-based training (positive reinforcement) and management; avoid punishment-based tools and methods (shock, prong or choke collars, alpha rolls, yelling), which major veterinary behaviour organizations advise against because they can increase fear and aggression. **Refer out** when there's aggression (biting, growling with stiffening, resource guarding toward people), signs of separation-related distress (destruction or vocalizing only when alone, self-injury), sudden behaviour changes, or possible pain: first a vet check (pain and medical problems often cause behaviour changes), then a qualified professional (for severe cases a board-certified veterinary behaviourist, DACVB/ECAWBM; otherwise credentials such as CPDT-KA or CBCC-KA from CCPDT, IAABC-ADT or IAABC-CDBC, or KPA CTP; dog training is unregulated, so check credentials). After a bite, in the meantime: separate the dog from children (gates, crate, leash), never punish growling (it removes the warning), avoid known triggers, and start positive muzzle conditioning. Keep children supervised with dogs at all times.
 
 ## 1. Gather
 
@@ -26,7 +26,7 @@ Age, breed/type, how long they've had the dog, history (rescue, previous trainin
 
 - **House training**: take out after waking, eating, playing and every 1–2 hours for young puppies; reward outside right after they go; supervise or confine otherwise; clean accidents with an enzymatic cleaner; no punishment (it teaches hiding).
 - **Crate training**: make the crate a positive place with meals and chews; build time gradually; not as punishment; limit crate time to the puppy's needs.
-- **Socialization**: positive, gentle exposure to people, dogs, sounds, surfaces and handling, especially before ~14–16 weeks; let the puppy choose to approach; balance with vaccination status per the vet's advice (puppy classes with health requirements are usually recommended).
+- **Socialization**: positive, gentle exposure to people, dogs, sounds, surfaces and handling, especially during the sensitive period (about 3 to 12–14 weeks); AVSAB supports starting puppy classes at 7–8 weeks, at least 7 days after the first vaccines; let the puppy choose to approach; balance with vaccination status per the vet's advice (puppy classes with health requirements are usually recommended).
 - **Mouthing**: redirect to toys, pause play when teeth touch skin, provide chews; plenty of sleep (puppies need much of the day).
 
 ## 4. Core cues (example: recall)
