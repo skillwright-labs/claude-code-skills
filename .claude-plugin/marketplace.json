@@ -906,6 +906,42 @@
       ],
       "description": "R analysis: tidyverse cleaning, choosing tests, regression checks, ggplot2, APA reporting.",
       "category": "data"
+    },
+    {
+      "name": "vue-nuxt-development",
+      "source": "./skills/vue-nuxt-development",
+      "skills": [
+        "."
+      ],
+      "description": "Vue 3 + Nuxt: script setup, reactivity pitfalls, Pinia, useFetch, SSR hydration fixes.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "django-development",
+      "source": "./skills/django-development",
+      "skills": [
+        "."
+      ],
+      "description": "Django: models/migrations, ORM N+1 fixes, views, DRF, production settings, tests.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "fastapi-development",
+      "source": "./skills/fastapi-development",
+      "skills": [
+        "."
+      ],
+      "description": "FastAPI: Pydantic v2, dependencies, async vs sync, SQLAlchemy 2.0, auth, tests.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "laravel-development",
+      "source": "./skills/laravel-development",
+      "skills": [
+        "."
+      ],
+      "description": "Laravel: Form Requests, Eloquent eager loading, policies, queues, Sanctum, Pest tests.",
+      "category": "developer-tools"
     }
   ]
 }

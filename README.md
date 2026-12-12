@@ -70,6 +70,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [rust-programming](skills/rust-programming) | Rust: borrow-checker fixes, Result/?, traits, Tokio, Cargo, clippy |
 | [golang-development](skills/golang-development) | Go: error wrapping, context, goroutines, net/http routing, race detector |
 | [typescript-types](skills/typescript-types) | TypeScript: fix type errors, narrowing, generics, satisfies, runtime validation |
+| [vue-nuxt-development](skills/vue-nuxt-development) | Vue 3/Nuxt: reactivity pitfalls, Pinia, useFetch, hydration mismatches |
+| [django-development](skills/django-development) | Django: migrations, N+1 queries, DRF, check --deploy settings |
+| [fastapi-development](skills/fastapi-development) | FastAPI: Pydantic v2, async pitfalls, SQLAlchemy 2.0, dependency overrides |
+| [laravel-development](skills/laravel-development) | Laravel: Eloquent N+1, Form Requests, policies, queues, Pest |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
