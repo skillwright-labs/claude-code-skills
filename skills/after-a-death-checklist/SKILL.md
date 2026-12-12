@@ -15,7 +15,7 @@ Lead with compassion and keep it manageable: offer the next few steps rather tha
 - **Unexpected death at home**: call emergency services; police or a medical examiner/coroner may need to be involved.
 - **In a hospital or facility**: staff handle pronouncement; they'll ask which funeral home to contact.
 - **Organ/tissue donation**: time-sensitive; hospitals typically coordinate; check for donor registration.
-- Contact a funeral home (or cremation provider) to transport the body. You don't have to choose the first one; prices vary: the FTC Funeral Rule requires itemized price lists (including by phone).
+- Contact a funeral home (or cremation provider) to transport the body. You don't have to choose the first one; prices vary: the FTC Funeral Rule requires an itemized General Price List in person and price information over the phone on request.
 - Notify close family and friends; ask someone to help with calls.
 
 ## 3. First days
@@ -33,12 +33,12 @@ Lead with compassion and keep it manageable: offer the next few steps rather tha
 - **Probate**: if required, file with the local probate court to be appointed; small estates may use simplified procedures. Consult a probate attorney for anything beyond simple situations.
 - Get an EIN for the estate and open an estate bank account if needed (after appointment).
 - Inventory assets (bank, investment and retirement accounts, real estate, vehicles, valuables, digital assets) and debts.
-- Notify creditors per state rules; pay valid debts from estate assets in the legally required order; family members generally **aren't personally responsible** for the deceased's debts unless they co-signed, were joint account holders, or in some community property situations: don't pay debts out of your own pocket because a collector pressures you.
+- Notify creditors per state rules; pay valid debts from estate assets in the legally required order; family members generally **aren't personally responsible** for the deceased's debts unless they co-signed, were joint account holders, or in some community property situations: don't pay debts out of your own pocket because a collector pressures you. Under the FDCPA and the CFPB's Regulation F, collectors may contact the executor or spouse about the estate but may not imply family members are personally liable; ask for written validation of any debt. Medicaid may seek repayment from the estate (estate recovery) for long-term care costs: ask an attorney.
 - Distribute assets according to the will (or state law) after debts, taxes and expenses; keep detailed records.
 
 ## 5. Notifications
 
-- **Social Security** (US): usually the funeral home reports the death; ask. Payments received for the month of death or after may need to be returned. Ask about survivor benefits (spouse, children, sometimes ex-spouses) and the one-time lump-sum death payment for eligible survivors.
+- **Social Security** (US): usually the funeral home reports the death; ask. Payments received for the month of death or after may need to be returned. Ask about survivor benefits (spouse, children, sometimes ex-spouses) and the one-time $255 lump-sum death payment for an eligible spouse or child.
 - Employer (final pay, benefits, life insurance, retirement plans), pension administrators.
 - Banks and financial institutions (accounts with POD/TOD designations or joint owners transfer directly).
 - Life insurance companies: file claims with the policy number and death certificate; search for unknown policies (e.g. the NAIC Life Insurance Policy Locator) and unclaimed property (state unclaimed property sites).

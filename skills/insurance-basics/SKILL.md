@@ -27,8 +27,8 @@ Principle: insure against losses you can't afford; self-insure small ones with a
 
 - Plan types: **HMO** (network only, referrals often needed, lower cost), **PPO** (out-of-network coverage, higher cost), **EPO** (network only, no referrals), **HDHP** (high deductible, eligible for an **HSA**: tax-advantaged savings that roll over).
 - Compare total expected cost: premiums × 12 + likely out-of-pocket spending (use the plan's out-of-pocket max as a worst case), and check that your doctors and prescriptions are covered (network directory and formulary).
-- Enrollment: employer open enrollment; ACA Marketplace (HealthCare.gov or state exchange) open enrollment usually runs November 1 to January 15 in most states; special enrollment periods after qualifying life events (losing coverage, moving, marriage, birth); Medicaid and CHIP anytime if eligible. Marketplace premium tax credits depend on income: check current subsidy rules each year, as they change.
-- Surprise bills: the No Surprises Act protects against many out-of-network emergency bills and some out-of-network bills at in-network facilities.
+- Enrollment: employer open enrollment; ACA Marketplace (HealthCare.gov or state exchange) open enrollment usually runs November 1 to January 15 in most states; special enrollment periods after qualifying life events (losing coverage, moving, marriage, birth); Medicaid and CHIP anytime if eligible. Marketplace premium tax credits depend on income; the enhanced subsidies expired after 2025, so credits again generally end above 400% of the federal poverty level (check current rules each year). Enroll by December 15 for a January 1 start; state exchanges set their own dates.
+- Surprise bills: the No Surprises Act protects against many out-of-network emergency bills, some out-of-network bills at in-network facilities, and air ambulance bills (ground ambulances aren't covered).
 
 ## 4. Auto
 

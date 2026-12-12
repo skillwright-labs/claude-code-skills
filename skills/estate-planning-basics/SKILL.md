@@ -36,7 +36,7 @@ Executor/trustee: organized, trustworthy, willing, ideally nearby; can be a prof
 
 ## 7. Special situations
 
-- **Children with disabilities**: a **special needs (supplemental needs) trust** can preserve eligibility for means-tested benefits (SSI, Medicaid); never leave money outright to them without advice.
+- **Children with disabilities**: a **special needs (supplemental needs) trust** can preserve eligibility for means-tested benefits (SSI, Medicaid); never leave money outright to them without advice. ABLE accounts are another tax-advantaged option (open to people whose disability began before age 46, from 2026).
 - **Blended families**: wills alone may not protect children from a prior relationship if everything passes to a new spouse; trusts can provide for a spouse during life and then children.
 - **Pets**: pet trusts or provisions naming a caretaker and funds.
 - **Business owners**: succession plans, buy-sell agreements.
@@ -44,7 +44,7 @@ Executor/trustee: organized, trustworthy, willing, ideally nearby; can be a prof
 
 ## 8. Taxes (US overview; verify current numbers)
 
-Federal estate tax applies only to estates above a high exemption amount per person (adjusted for inflation; check the current figure with the IRS); married couples can use portability. Some states have their own estate or inheritance taxes with much lower thresholds. Inherited assets often get a "step-up" in cost basis; inherited retirement accounts have distribution rules (many non-spouse beneficiaries must empty inherited IRAs within 10 years). Annual gift exclusion allows tax-free gifts up to a set amount per recipient. Consult a tax professional for planning.
+Federal estate tax applies only to estates above a high exemption amount per person (made permanent at a higher level by 2025 legislation: about $15 million per person in 2026 and $15.48 million in 2027, adjusted for inflation; confirm with the IRS); married couples can use portability, which must be elected on a timely filed Form 706 even when no tax is due. Some states have their own estate or inheritance taxes with much lower thresholds. Inherited assets often get a "step-up" in cost basis; inherited retirement accounts have distribution rules (many non-spouse beneficiaries must empty inherited IRAs within 10 years, and if the owner had already started required minimum distributions, also take annual RMDs in years 1–9). The annual gift exclusion allows tax-free gifts up to a set amount per recipient ($19,000 in 2026, $20,000 in 2027). Consult a tax professional for planning.
 
 ## 9. Organizing for your family
 

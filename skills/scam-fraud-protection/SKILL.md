@@ -39,7 +39,7 @@ Stance: scams are run by professionals and catch smart people; never blame. Don'
 3. **Gift cards**: contact the card company (number on the card) with card numbers and receipts quickly; funds can sometimes be frozen.
 4. **Crypto**: report to the exchange used; funds are rarely recoverable, but reports help investigations.
 5. **Secure accounts**: change passwords (starting with email), enable MFA, sign out of all sessions, check recovery email/phone and forwarding rules. If remote access was granted, disconnect from the internet, uninstall the tool, and have the device checked or reset.
-6. **Report** (US): FTC at ReportFraud.ftc.gov, FBI IC3 (ic3.gov) for internet fraud, local police (needed for some disputes), state attorney general; elders: Adult Protective Services, and the National Elder Fraud Hotline (1-833-372-8311). Elsewhere: national fraud reporting centers (e.g. UK Action Fraud / Report Fraud, Canadian Anti-Fraud Centre, Australia's Scamwatch/ReportCyber).
+6. **Report** (US): FTC at ReportFraud.ftc.gov, FBI IC3 (ic3.gov) for internet fraud, local police (needed for some disputes), state attorney general; elders: Adult Protective Services, and the National Elder Fraud Hotline (1-833-372-8311, a free Department of Justice service for people 60+, weekdays; scammers impersonate it, so call it yourself rather than responding to callers). Elsewhere: national fraud reporting centers (e.g. UK Report Fraud at reportfraud.police.uk, formerly Action Fraud; in Scotland, Police Scotland on 101; Canadian Anti-Fraud Centre, Australia's Scamwatch/ReportCyber).
 7. **Watch for recovery scams** offering to get money back for a fee.
 
 ## 5. Identity theft recovery (US)
