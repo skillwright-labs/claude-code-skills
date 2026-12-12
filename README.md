@@ -119,6 +119,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [helm-charts](skills/helm-charts) | Helm: charts, templates, upgrade/rollback errors |
 | [pulumi-iac](skills/pulumi-iac) | Pulumi: IaC in TS/Python with safe refactors |
 | [neovim-config](skills/neovim-config) | Neovim: Lua config, LSP, learning motions |
+| [vscode-setup](skills/vscode-setup) | VS Code: settings, debugging, remote, speed |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -236,6 +237,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [birdwatching](skills/birdwatching) | Birdwatching: binoculars, ID, feeders, ethics |
 | [bike-maintenance](skills/bike-maintenance) | Bike maintenance: flats, shifting, brakes |
 | [drone-flying](skills/drone-flying) | Drones: rules, pre-flight checks, better footage |
+| [ham-radio](skills/ham-radio) | Ham radio: license, gear, first contacts |
+| [sailing-basics](skills/sailing-basics) | Sailing: trim, tacking, rules of the road |
+| [rock-climbing](skills/rock-climbing) | Rock climbing: technique, training, safety |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

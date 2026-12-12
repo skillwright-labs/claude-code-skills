@@ -1833,6 +1833,42 @@
       ],
       "description": "Drones: FAA/CAA/EU rules overview, airspace checks, first drone, pre-flight checklist, batteries, footage.",
       "category": "lifestyle"
+    },
+    {
+      "name": "vscode-setup",
+      "source": "./skills/vscode-setup",
+      "skills": [
+        "."
+      ],
+      "description": "VS Code: settings.json, shortcuts, safe extensions, formatter conflicts, launch.json debugging, remote dev, slowdowns.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "ham-radio",
+      "source": "./skills/ham-radio",
+      "skills": [
+        "."
+      ],
+      "description": "Ham radio: licensing path, first radio, antennas and SWR, repeaters and CHIRP, etiquette, FT8, emcomm, safety.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "sailing-basics",
+      "source": "./skills/sailing-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Sailing: points of sail, trim, tacking and gybing, right-of-way, knots, weather, MOB and safety.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "rock-climbing",
+      "source": "./skills/rock-climbing",
+      "skills": [
+        "."
+      ],
+      "description": "Climbing: gym start, grades, technique drills, finger-safe training, partner checks, going outdoors.",
+      "category": "lifestyle"
     }
   ]
 }
