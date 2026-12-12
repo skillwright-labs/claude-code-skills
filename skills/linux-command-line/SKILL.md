@@ -24,7 +24,7 @@ OS and distro (`cat /etc/os-release`, or macOS where BSD tools differ from GNU: 
 | Processes | `ps aux | grep name`, `top`/`htop`, `kill PID` (then `kill -9` only if needed) |
 | Services (systemd) | `systemctl status nginx`, `sudo systemctl restart nginx`, `journalctl -u nginx -n 100 --no-pager` |
 | Memory | `free -h` |
-| Network | `ss -tulpn` (listening ports), `curl -I https://site`, `dig example.com`, `ping -c 4 host` |
+| Network | `sudo ss -tulpn` (listening ports; sudo to see other users' processes), `curl -I https://site`, `dig example.com`, `ping -c 4 host` |
 
 ## 3. Pipes and text processing
 
@@ -32,8 +32,10 @@ OS and distro (`cat /etc/os-release`, or macOS where BSD tools differ from GNU: 
 # Top 10 IPs in an nginx access log
 awk '{print $1}' access.log | sort | uniq -c | sort -rn | head -10
 
-# Replace text in files (GNU sed); preview first
-grep -rl 'old.example.com' config/ | xargs sed -i.bak 's/old\.example\.com/new.example.com/g'
+# Replace text in files: preview, then edit with backups (macOS grep: use --null instead of -Z)
+grep -rn 'old\.example\.com' config/
+grep -rlZ 'old\.example\.com' config/ | xargs -0 sed -i.bak 's/old\.example\.com/new.example.com/g'
+# remove the .bak files afterwards: include globs like *.conf* may load them
 
 # Pretty-print and filter JSON
 curl -s https://api.example.com/items | jq '.items[] | {id, name}'
@@ -64,7 +66,7 @@ Quote everything, use `[[ ]]` for tests, check required variables (`: "${VAR:?no
 
 ## 7. Danger zone
 
-Double-check before `rm -rf` (never with an unset variable: `rm -rf "$dir/"*` with empty `$dir` hits `/`), `chmod -R 777`, `dd`, `mkfs`, `> file` (truncates), editing `/etc/fstab` or SSH config remotely (keep a second session), and `sudo` commands copied from the internet. Prefer `ls` / `--dry-run` / `echo` before running destructive versions.
+Double-check before `rm -rf` (never with an unset variable: `rm -rf "$dir/"*` with empty `$dir` hits `/`; write `rm -rf "${dir:?}/"*` so it aborts instead), `chmod -R 777`, `dd`, `mkfs`, `> file` (truncates), editing `/etc/fstab` or SSH config remotely (keep a second session), and `sudo` commands copied from the internet. Prefer `ls` / `--dry-run` / `echo` before running destructive versions.
 
 ## Output
 

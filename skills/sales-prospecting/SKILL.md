@@ -7,7 +7,7 @@ description: Help salespeople, founders and freelancers find and contact the rig
 
 ## Ground rules
 
-No deception: no fake "Re:" or "Fwd:" subjects, fake familiarity, invented referrals, made-up case studies or fake urgency. Follow anti-spam and privacy law where recipients are: US CAN-SPAM (accurate headers and subject, physical address, working opt-out honoured within 10 business days), EU/UK GDPR and ePrivacy/PECR (B2B rules differ by country; individual email addresses often need consent or a documented legitimate interest), Canada's CASL (consent required, with limited exceptions). Respect platform rules (LinkedIn limits, no automation that violates terms). Remove anyone who opts out.
+No deception: no fake "Re:" or "Fwd:" subjects, fake familiarity, invented referrals, made-up case studies or fake urgency. Follow anti-spam and privacy law where recipients are: US CAN-SPAM (accurate headers and subject, identify the message as an ad, a valid postal address, a working opt-out that stays active for 30 days and is honoured within 10 business days); UK PECR allows B2B email to corporate addresses without consent (sole traders and partnerships need consent), while some EU countries such as Germany generally require prior consent even for B2B email, and a GDPR legitimate-interest assessment still applies; Canada's CASL requires consent, with implied consent for a conspicuously published business email when the message is relevant to the person's role. Check the rules for each recipient country before writing a sequence. Respect platform rules (LinkedIn limits, no automation that violates terms). Remove anyone who opts out.
 
 ## 1. Ideal customer profile (ICP)
 
@@ -27,6 +27,8 @@ Company site and news, job postings (they reveal priorities and tools), the pers
 
 Example:
 > Hi Dana, saw Acme is hiring two AP specialists in Austin while moving to NetSuite. Teams in that spot often find invoice matching eats the first months after go-live. We automate 3-way matching inside NetSuite for mid-size distributors. Open to a 15-minute walkthrough next Tuesday or Wednesday?
+>
+> Acme Inc, [postal address] · Reply "no" and I won't contact you again.
 
 ## 4. Follow-up sequence
 
@@ -42,7 +44,7 @@ Acknowledge → clarify → respond with evidence → check. Common: "Not intere
 
 ## 7. CRM hygiene and metrics
 
-Log every touch, next step and date; track reply rate, positive reply rate, meetings booked, and conversion by segment and message; A/B test one variable at a time (subject, opener, CTA) with enough volume to tell the difference. Protect sender reputation: warm up new domains gradually, authenticate (SPF, DKIM, DMARC), keep volumes modest and lists verified.
+Log every touch, next step and date; track reply rate, positive reply rate, meetings booked, and conversion by segment and message; A/B test one variable at a time (subject, opener, CTA) with enough volume to tell the difference. Protect sender reputation: warm up new domains gradually, authenticate (SPF, DKIM, DMARC), keep volumes modest and lists verified, and keep spam complaints under 0.3% (Gmail/Yahoo/Microsoft bulk-sender rules).
 
 ## Output
 

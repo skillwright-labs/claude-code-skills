@@ -8,13 +8,13 @@ description: Help with Amazon Web Services fundamentals and common tasks, coveri
 ## 1. Secure the account first
 
 - Root user: strong password, **MFA**, no access keys; use it only for the few tasks that require it.
-- Day-to-day access via **IAM Identity Center** (SSO) or IAM users/roles with MFA; prefer roles and temporary credentials over long-lived access keys. Never commit keys to git; rotate any key that leaks immediately (and check for unexpected resources, which often appear within minutes).
-- Least privilege: start from AWS managed policies for exploration, then narrow to the actions and resources actually used. Turn on CloudTrail (management events are recorded by default in Event history) and consider GuardDuty.
+- Day-to-day access via **IAM Identity Center** (SSO) or IAM users/roles with MFA; prefer roles and temporary credentials over long-lived access keys. Never commit keys to git; deactivate and delete any leaked key immediately, then check every region for unexpected resources (they often appear within minutes).
+- Least privilege: start from AWS managed policies for exploration, then narrow to the actions and resources actually used. Turn on CloudTrail (Event history keeps 90 days of management events by default; create a trail for longer retention) and consider GuardDuty.
 
 ## 2. Cost control (do this on day one)
 
 - **AWS Budgets** with email alerts at low thresholds (e.g. $5, $20) and Cost Anomaly Detection.
-- Know free-tier limits and expiry; common surprise bills: NAT gateways, idle load balancers, unattached Elastic IPs (public IPv4 addresses are charged), large EBS volumes/snapshots, RDS instances left running, data transfer out, CloudWatch Logs retention, forgotten resources in other regions.
+- Know free-tier limits and expiry; common surprise bills: NAT gateways, idle load balancers, every public IPv4 address, attached or idle (roughly $3.60/month each), large EBS volumes/snapshots, RDS instances left running, data transfer out, CloudWatch Logs retention, forgotten resources in other regions.
 - Tag resources (project, owner, env); review Cost Explorer by service weekly; tear down experiments (CloudFormation/CDK/Terraform stacks make cleanup easy).
 
 ## 3. Choosing services
@@ -23,7 +23,7 @@ description: Help with Amazon Web Services fundamentals and common tasks, coveri
 |---|---|
 | Static website / SPA | S3 + CloudFront (or Amplify Hosting) |
 | API with spiky/low traffic | Lambda + API Gateway (or Lambda function URLs) |
-| Containerized web app | ECS on Fargate (or App Runner where available) |
+| Containerized web app | ECS on Fargate (App Runner closed to new customers in April 2026) |
 | Full control of a server | EC2 (with an Auto Scaling group for resilience) |
 | Relational database | RDS / Aurora (Multi-AZ for production) |
 | Key-value at scale | DynamoDB (design around access patterns) |

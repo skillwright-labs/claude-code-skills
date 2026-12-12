@@ -27,7 +27,7 @@ Usually: flights/long-distance trains → accommodation in each base → timed-e
 
 ## 5. Entry and documents (verify officially)
 
-Passport validity rules (some countries require 3–6 months beyond departure and blank pages), visas or electronic travel authorizations (e.g. ESTA for the US, ETA for the UK, eTA for Canada, ETIAS for Schengen once in force; check current status), proof of onward travel, vaccination requirements, driving permits (International Driving Permit where required), and minors travelling with one parent (consent letters). Use only official websites to apply; many look-alike sites charge extra fees.
+Passport validity rules (often 3–6 months beyond arrival or departure depending on the country; Schengen: 3 months beyond departure and issued within the last 10 years; blank pages), visas or electronic travel authorizations (e.g. ESTA for the US, the UK ETA (strictly enforced), Canada's eTA for air travel; ETIAS for Schengen is not yet operating, while EES biometric registration at Schengen borders is live; check current status), proof of onward travel, vaccination requirements, driving permits (International Driving Permit where required, obtained in your home country from authorized issuers only, e.g. AAA in the US; online "international licences" are scams), and minors travelling with one parent (consent letters). Use only official websites to apply; many look-alike sites charge extra fees.
 
 ## 6. Budget
 
