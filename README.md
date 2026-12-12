@@ -101,6 +101,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [csharp-programming](skills/csharp-programming) | C#: nullable, async pitfalls, LINQ, modern syntax |
 | [bash-scripting](skills/bash-scripting) | Bash: quoting, strict mode gotchas, safe loops, portability |
 | [regex-patterns](skills/regex-patterns) | Regex: write/explain across engines, ReDoS, replacements |
+| [nginx-configuration](skills/nginx-configuration) | nginx: proxy + HTTPS templates, location rules, 502 fixes |
+| [ansible-automation](skills/ansible-automation) | Ansible: idempotent playbooks, roles, Vault, debugging |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -143,6 +145,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [etsy-shop](skills/etsy-shop) | Etsy shop: pricing with fees, listing SEO, policies, IP pitfalls |
 | [youtube-channel-growth](skills/youtube-channel-growth) | YouTube: packaging, retention scripts, reading analytics |
 | [email-newsletter-marketing](skills/email-newsletter-marketing) | Newsletters: growth, welcome sequence, deliverability, monetization |
+| [obsidian-notes](skills/obsidian-notes) | Obsidian: vault design, templates, queries, sync |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -200,6 +203,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [plant-based-cooking](skills/plant-based-cooking) | Plant-based cooking: nutrients, tofu/legumes, veganize recipes |
 | [home-repair-diy](skills/home-repair-diy) | Home repair: DIY or pro, common fixes, maintenance checklist |
 | [moving-relocation](skills/moving-relocation) | Moving: timeline, vetting movers, packing, address changes |
+| [wine-pairing](skills/wine-pairing) | Wine: pairings by dish, buying, serving, tasting |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

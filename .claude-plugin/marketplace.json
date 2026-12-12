@@ -1509,6 +1509,42 @@
       ],
       "description": "Moving plans: week-by-week timeline, mover vetting and scams, packing system, address changes.",
       "category": "lifestyle"
+    },
+    {
+      "name": "nginx-configuration",
+      "source": "./skills/nginx-configuration",
+      "skills": [
+        "."
+      ],
+      "description": "nginx: reverse proxy and HTTPS templates, location precedence, SPAs, rate limits, 502/504/403 fixes.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "ansible-automation",
+      "source": "./skills/ansible-automation",
+      "skills": [
+        "."
+      ],
+      "description": "Ansible: inventories, idempotent playbooks, roles, Vault, check mode, common errors, linting.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "wine-pairing",
+      "source": "./skills/wine-pairing",
+      "skills": [
+        "."
+      ],
+      "description": "Wine pairing and basics: principles, dish pairings, buying, serving temps, tasting, NA options.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "obsidian-notes",
+      "source": "./skills/obsidian-notes",
+      "skills": [
+        "."
+      ],
+      "description": "Obsidian PKM: vault structure, links/properties, templates, Bases/Dataview, plugins, sync.",
+      "category": "productivity"
     }
   ]
 }
