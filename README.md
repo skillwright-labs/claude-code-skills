@@ -58,6 +58,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [react-native-expo](skills/react-native-expo) | React Native + Expo: Router, dev builds, EAS Build/Submit, OTA updates |
 | [docker-containers](skills/docker-containers) | Docker: multi-stage Dockerfiles, Compose stacks, debugging, secure images |
 | [wordpress-sites](skills/wordpress-sites) | WordPress: block/child themes, plugins, speed, security, fixing errors |
+| [technical-documentation](skills/technical-documentation) | Docs: READMEs, tutorials, API references, runbooks, Diátaxis |
+| [data-visualization](skills/data-visualization) | Right chart for the question, honest scales, matplotlib/Plotly/D3, dashboards |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -87,6 +89,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [customer-support-replies](skills/customer-support-replies) | Support replies, angry customers, saying no, macros, help articles |
 | [notion-workspace](skills/notion-workspace) | Notion: databases, relations, Formulas 2.0, dashboards, automations, API |
 | [grant-writing](skills/grant-writing) | Grant proposals: funder fit, logic models, SMART objectives, budgets |
+| [product-requirements](skills/product-requirements) | PRDs, user stories, success metrics, RICE/MoSCoW prioritization |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -105,6 +108,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [photo-editing](skills/photo-editing) | Fix, resize and batch-edit photos (Pillow, ImageMagick, app walkthroughs) |
 | [personal-budgeting](skills/personal-budgeting) | Budget from a bank CSV, 50/30/20 or zero-based, debt avalanche vs snowball |
 | [podcast-production](skills/podcast-production) | Podcasts: episode prep, budget recording, editing chain, loudness, publishing |
+| [tax-document-organizer](skills/tax-document-organizer) | Tax-season document checklist, expense categories, accountant summary |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

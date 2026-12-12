@@ -654,6 +654,42 @@
       ],
       "description": "Plan, record, edit and publish podcasts: interviews, audio cleanup, loudness, RSS.",
       "category": "creative"
+    },
+    {
+      "name": "technical-documentation",
+      "source": "./skills/technical-documentation",
+      "skills": [
+        "."
+      ],
+      "description": "READMEs, tutorials, how-tos, API references, runbooks, docs-as-code (Diátaxis).",
+      "category": "productivity"
+    },
+    {
+      "name": "data-visualization",
+      "source": "./skills/data-visualization",
+      "skills": [
+        "."
+      ],
+      "description": "Pick the right chart, keep it honest, and build it in Python, JS, BI tools or Sheets.",
+      "category": "data"
+    },
+    {
+      "name": "product-requirements",
+      "source": "./skills/product-requirements",
+      "skills": [
+        "."
+      ],
+      "description": "PRDs, user stories with acceptance criteria, metrics, RICE/MoSCoW, roadmaps.",
+      "category": "productivity"
+    },
+    {
+      "name": "tax-document-organizer",
+      "source": "./skills/tax-document-organizer",
+      "skills": [
+        "."
+      ],
+      "description": "Organize tax records for an accountant: checklists, expense categories, summaries.",
+      "category": "lifestyle"
     }
   ]
 }
