@@ -2013,6 +2013,42 @@
       ],
       "description": "Newborns: safe sleep, feeding, crying and soothing, red flags for the doctor, car seats, parent mental health.",
       "category": "health"
+    },
+    {
+      "name": "car-maintenance",
+      "source": "./skills/car-maintenance",
+      "skills": [
+        "."
+      ],
+      "description": "Cars: manual schedules, oil, tires, brakes, jump-starts, warning lights and OBD-II codes, fair repair quotes, EVs.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "decluttering-organizing",
+      "source": "./skills/decluttering-organizing",
+      "skills": [
+        "."
+      ],
+      "description": "Decluttering: quick wins, keep-or-go rules, sentimental items, organizing systems by room, letting go responsibly.",
+      "category": "home"
+    },
+    {
+      "name": "watercolor-painting",
+      "source": "./skills/watercolor-painting",
+      "skills": [
+        "."
+      ],
+      "description": "Watercolor: supplies, water control, washes and wet-on-wet, limited palette, avoiding mud, guided landscape.",
+      "category": "creative"
+    },
+    {
+      "name": "calligraphy-lettering",
+      "source": "./skills/calligraphy-lettering",
+      "skills": [
+        "."
+      ],
+      "description": "Calligraphy: brush and pointed pens, thin-up thick-down, drills, letter construction, layouts, faux calligraphy.",
+      "category": "creative"
     }
   ]
 }

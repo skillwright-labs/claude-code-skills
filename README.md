@@ -198,6 +198,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [amateur-astronomy](skills/amateur-astronomy) | Astronomy: first telescope, observing lists, solar safety |
 | [piano-learning](skills/piano-learning) | Piano: practice plans and playing from chords |
 | [drawing-basics](skills/drawing-basics) | Drawing: perspective, shading, practice plan |
+| [watercolor-painting](skills/watercolor-painting) | Watercolor: techniques and fixing muddy paintings |
+| [calligraphy-lettering](skills/calligraphy-lettering) | Calligraphy and hand lettering: drills to layouts |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -256,6 +258,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [tennis-improvement](skills/tennis-improvement) | Tennis: stroke fixes, drills, tactics |
 | [credit-and-debt](skills/credit-and-debt) | Credit scores and debt payoff plans |
 | [newborn-baby-care](skills/newborn-baby-care) | Newborn care: sleep, feeding, red flags |
+| [car-maintenance](skills/car-maintenance) | Car maintenance: warning lights, noises, fair quotes |
+| [decluttering-organizing](skills/decluttering-organizing) | Decluttering: where to start and how to keep it tidy |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
