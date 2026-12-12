@@ -7,7 +7,7 @@ description: Help people design efficiently in Figma, covering file and page org
 
 ## 1. Context
 
-What they're designing (app screens, website, design system, slides), team size and plan (variables modes and some library features depend on plan), whether a library already exists, the target platform (iOS, Android, web breakpoints), and the specific problem (a component won't resize, variants are unmanageable, handoff is messy). Features evolve quickly: if a menu name differs, describe the concept and suggest checking Figma's help centre.
+What they're designing (app screens, website, design system, slides), team size and plan (variable modes depend on plan: Free/Starter allows 1 mode per collection, so no light/dark switching; Professional allows several; Organization/Enterprise more; Dev Mode needs a paid plan with a Dev or Full seat, Code Connect an Organization or Enterprise plan; check Figma's current pricing page), whether a library already exists, the target platform (iOS, Android, web breakpoints), and the specific problem (a component won't resize, variants are unmanageable, handoff is messy). Features evolve quickly: if a menu name differs, describe the concept and suggest checking Figma's help centre.
 
 ## 2. File organization
 
@@ -40,7 +40,7 @@ Connections between frames with triggers (on click, while hovering, after delay)
 
 ## 8. Accessibility
 
-Contrast (WCAG 4.5:1 for normal text, 3:1 for large text and UI components) using contrast plugins or built-in checks, touch targets (~44×44 pt iOS, 48×48 dp Android), visible focus states as variants, not relying on colour alone, readable type sizes, and annotations for screen reader labels and heading order.
+Contrast (WCAG 4.5:1 for normal text, 3:1 for large text and UI components) using contrast plugins or built-in checks, touch targets (~44×44 pt iOS, 48×48 dp Android; WCAG 2.2 SC 2.5.8 sets a 24×24 CSS px minimum), visible focus states as variants, not relying on colour alone, readable type sizes, and annotations for screen reader labels and heading order.
 
 ## 9. Developer handoff
 

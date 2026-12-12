@@ -34,8 +34,8 @@ Mark stressed (/) and unstressed (u) syllables; feet: iamb (u /), trochee (/ u),
 | Shakespearean sonnet | 14 lines, iambic pentameter, ABAB CDCD EFEF GG, turn often at line 9 or the couplet |
 | Petrarchan sonnet | Octave ABBAABBA + sestet (CDECDE or CDCDCD), volta at line 9 |
 | Haiku | Traditionally 5-7-5 Japanese sound units (on); English haiku often shorter, focused on a moment and a seasonal reference |
-| Villanelle | 19 lines: five tercets + quatrain, two refrains (A1, A2) repeating in a set pattern, rhyme ABA |
-| Ghazal | Independent couplets, each ending with the same word/phrase (radif) preceded by a rhyme (qafia); poet's name often in the last couplet |
+| Villanelle | 19 lines: five tercets + quatrain, two refrains on the A rhyme: A1 b A2 / a b A1 / a b A2 / a b A1 / a b A2 / a b A1 A2 |
+| Ghazal | Independent couplets; both lines of the first couplet (matla) end in rhyme (qafia) + repeated word/phrase (radif), then only the second line of each later couplet does; poet's name (takhallus) often in the last couplet (maqta) |
 | Sestina | Six stanzas of six lines + three-line envoi; six end words rotate in a fixed pattern (6-1-5-2-4-3) |
 | Pantoum | Quatrains where lines 2 and 4 become lines 1 and 3 of the next stanza |
 | Free verse | No fixed meter or rhyme; music from rhythm, line and sound |

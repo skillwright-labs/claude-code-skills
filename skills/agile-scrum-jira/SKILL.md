@@ -49,7 +49,7 @@ Definition of Ready (optional, lightweight: clear value, acceptance criteria, de
   - `project = SHOP AND sprint in openSprints() AND assignee = currentUser()`
   - `project = SHOP AND type = Bug AND priority in (Highest, High) AND statusCategory != Done ORDER BY created DESC`
   - `project = SHOP AND updated <= -14d AND statusCategory = "In Progress"` (stale work)
-  - `parent = SHOP-123` (children of an epic in Jira Cloud)
+  - `parent = SHOP-123` (children of an epic in Jira Cloud; Data Center: `"Epic Link" = SHOP-123`)
 - Automation rules: auto-assign on transition, close parent when all children done, Slack/Teams notifications, add a comment template for bugs. Dashboards with filters, sprint burndown, created vs. resolved, and control chart (cycle time).
 
 ## 8. Retrospectives

@@ -45,11 +45,11 @@ Roman numerals let progressions move between keys: I–V–vi–IV (C–G–Am�
 
 ## 7. Process tips
 
-Voice memo every idea; write the chorus first if stuck; set a timer and write badly fast; "object writing" (10 minutes on sensory details); co-write with clear roles; finish songs, then rewrite. Demo with free tools (phone recorder, GarageBand, BandLab, Cakewalk) before investing.
+Voice memo every idea; write the chorus first if stuck; set a timer and write badly fast; "object writing" (10 minutes on sensory details); co-write with clear roles; finish songs, then rewrite. Demo with free tools (phone recorder, GarageBand on Apple devices, BandLab, Audacity) before investing.
 
 ## 8. Rights and business (verify for your country)
 
-Copyright exists once a song is fixed (recorded or written down); registration (e.g. with the US Copyright Office) adds legal benefits. Songs have two copyrights: the composition (lyrics + music) and the sound recording (master). Join a performing rights organization (e.g. ASCAP/BMI in the US, PRS in the UK, SOCAN in Canada) and, where relevant, collect mechanical royalties (the MLC in the US) via a publisher or admin service. Co-writers should agree splits in writing (a simple split sheet) right after writing. Avoid pay-to-pitch services that promise placements.
+Copyright exists once a song is fixed (recorded or written down); registration (e.g. with the US Copyright Office) adds legal benefits. Songs have two copyrights: the composition (lyrics + music) and the sound recording (master). Join a performing rights organization (e.g. ASCAP/BMI in the US, PRS in the UK, SOCAN in Canada) (a writer joins only one US PRO; self-published writers should also claim the publisher share), and register with the MLC for US digital mechanical royalties, directly (free for self-administered songwriters) or via a publisher/admin. Co-writers should agree splits in writing (a simple split sheet) right after writing. Avoid pay-to-pitch services that promise placements.
 
 ## Output
 
