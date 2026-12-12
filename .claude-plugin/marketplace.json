@@ -762,6 +762,42 @@
       ],
       "description": "Plan weddings, parties and conferences: budget, timeline, vendors, run of show.",
       "category": "lifestyle"
+    },
+    {
+      "name": "shopify-store",
+      "source": "./skills/shopify-store",
+      "skills": [
+        "."
+      ],
+      "description": "Shopify setup, OS 2.0 themes and Liquid, product pages, conversion, SEO, analytics.",
+      "category": "marketing"
+    },
+    {
+      "name": "freelance-business",
+      "source": "./skills/freelance-business",
+      "skills": [
+        "."
+      ],
+      "description": "Freelance pricing, proposals, SOWs, contracts, scope creep, getting paid.",
+      "category": "productivity"
+    },
+    {
+      "name": "ux-research",
+      "source": "./skills/ux-research",
+      "skills": [
+        "."
+      ],
+      "description": "Research plans, interview guides, usability tests, surveys, synthesis into insights.",
+      "category": "design"
+    },
+    {
+      "name": "home-renovation-planning",
+      "source": "./skills/home-renovation-planning",
+      "skills": [
+        "."
+      ],
+      "description": "Renovation scope, budget with contingency, contractor quotes, permits, sequencing.",
+      "category": "lifestyle"
     }
   ]
 }

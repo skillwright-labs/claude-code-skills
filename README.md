@@ -94,6 +94,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [grant-writing](skills/grant-writing) | Grant proposals: funder fit, logic models, SMART objectives, budgets |
 | [product-requirements](skills/product-requirements) | PRDs, user stories, success metrics, RICE/MoSCoW prioritization |
 | [real-estate-agent-assistant](skills/real-estate-agent-assistant) | Listing copy (fair-housing safe), CMA narratives, client follow-ups |
+| [shopify-store](skills/shopify-store) | Shopify: setup, Liquid/theme edits, product pages, conversion, SEO |
+| [freelance-business](skills/freelance-business) | Freelancing: pricing, proposals/SOWs, scope creep, late invoices |
+| [ux-research](skills/ux-research) | UX research: interview guides, usability tests, surveys, synthesis |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -117,6 +120,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [tax-document-organizer](skills/tax-document-organizer) | Tax-season document checklist, expense categories, accountant summary |
 | [personal-cybersecurity](skills/personal-cybersecurity) | Passwords, MFA/passkeys, phishing, home Wi-Fi, backups, what to do if hacked |
 | [event-planning](skills/event-planning) | Events: budget, timeline, vendor questions, invitations, run of show |
+| [home-renovation-planning](skills/home-renovation-planning) | Renovations: budget, contractor bids and contracts, permits, sequencing |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
