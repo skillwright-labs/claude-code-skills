@@ -183,6 +183,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [performance-reviews-feedback](skills/performance-reviews-feedback) | Performance reviews and feedback scripts |
 | [remote-team-management](skills/remote-team-management) | Remote/hybrid team norms and rituals |
 | [workplace-conflict](skills/workplace-conflict) | Workplace conflict: hard conversations, HR or not |
+| [salary-negotiation](skills/salary-negotiation) | Negotiate offers, raises and equity |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -209,6 +210,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [watercolor-painting](skills/watercolor-painting) | Watercolor: techniques and fixing muddy paintings |
 | [calligraphy-lettering](skills/calligraphy-lettering) | Calligraphy and hand lettering: drills to layouts |
 | [homeschooling](skills/homeschooling) | Homeschooling: laws, curriculum, schedules |
+| [study-abroad](skills/study-abroad) | Study abroad: programs, funding, visas |
+| [spanish-learning](skills/spanish-learning) | Spanish tutor: grammar, practice, corrections |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -272,6 +275,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [caregiving-aging-parents](skills/caregiving-aging-parents) | Caring for aging parents: options, costs, burnout |
 | [relationship-communication](skills/relationship-communication) | Couples communication and conflict |
 | [co-parenting-after-divorce](skills/co-parenting-after-divorce) | Co-parenting plans, schedules, messages |
+| [home-buying-mortgage](skills/home-buying-mortgage) | Buying a home: mortgages, offers, closing |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

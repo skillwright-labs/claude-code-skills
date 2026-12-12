@@ -2157,6 +2157,42 @@
       ],
       "description": "Google Cloud: projects and IAM, Workload Identity Federation, Cloud Run first, storage and SQL, budgets, errors.",
       "category": "developer-tools"
+    },
+    {
+      "name": "home-buying-mortgage",
+      "source": "./skills/home-buying-mortgage",
+      "skills": [
+        "."
+      ],
+      "description": "Home buying: affordability, mortgage types, comparing Loan Estimates, buyer agreements, offers, inspections, closing, wire fraud.",
+      "category": "finance"
+    },
+    {
+      "name": "salary-negotiation",
+      "source": "./skills/salary-negotiation",
+      "skills": [
+        "."
+      ],
+      "description": "Salary negotiation: market research, expectations question, counteroffer scripts, raises and promotions, equity basics.",
+      "category": "career"
+    },
+    {
+      "name": "study-abroad",
+      "source": "./skills/study-abroad",
+      "skills": [
+        "."
+      ],
+      "description": "Study abroad: choosing programs, costs and scholarships, applications, language tests, credits, visas, safety.",
+      "category": "education"
+    },
+    {
+      "name": "spanish-learning",
+      "source": "./skills/spanish-learning",
+      "skills": [
+        "."
+      ],
+      "description": "Spanish: study plans, pronunciation, ser/estar, por/para, subjunctive, regional variation, role-plays, corrections.",
+      "category": "education"
     }
   ]
 }
