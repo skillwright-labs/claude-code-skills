@@ -582,6 +582,42 @@
       ],
       "description": "Tailored, honest cover letters and application emails mapped to the job description.",
       "category": "productivity"
+    },
+    {
+      "name": "seo-content",
+      "source": "./skills/seo-content",
+      "skills": [
+        "."
+      ],
+      "description": "Rank honestly: intent research, briefs, titles, internal links, schema, Search Console fixes.",
+      "category": "marketing"
+    },
+    {
+      "name": "react-native-expo",
+      "source": "./skills/react-native-expo",
+      "skills": [
+        "."
+      ],
+      "description": "iOS + Android with Expo: Router, dev builds, native modules, EAS Build/Submit, OTA updates.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "customer-support-replies",
+      "source": "./skills/customer-support-replies",
+      "skills": [
+        "."
+      ],
+      "description": "Empathetic support replies, de-escalation, saying no well, macros and help articles.",
+      "category": "productivity"
+    },
+    {
+      "name": "notion-workspace",
+      "source": "./skills/notion-workspace",
+      "skills": [
+        "."
+      ],
+      "description": "Notion databases, relations, Formulas 2.0, views, automations, systems and the API.",
+      "category": "productivity"
     }
   ]
 }

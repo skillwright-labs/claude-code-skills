@@ -55,6 +55,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [sql-queries](skills/sql-queries) | SQL for Postgres/MySQL/BigQuery/Snowflake: correctness traps, patterns, plans |
 | [frontend-development](skills/frontend-development) | Frontend: components, loading/error states, forms, a11y, Core Web Vitals |
 | [python-automation](skills/python-automation) | Python scripts for files, Excel/PDF, APIs, scraping; dry-run first; scheduling |
+| [react-native-expo](skills/react-native-expo) | React Native + Expo: Router, dev builds, EAS Build/Submit, OTA updates |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -80,6 +81,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [excel-power-user](skills/excel-power-user) | Excel/Sheets: XLOOKUP, dynamic arrays, error fixes, Power Query, macros |
 | [copywriting](skills/copywriting) | Headlines, sales pages, ads and emails with honest proof and A/B variants |
 | [cover-letter-writer](skills/cover-letter-writer) | Tailored cover letters and application emails, career changers, gaps |
+| [seo-content](skills/seo-content) | SEO: free keyword research, briefs, on-page, schema, indexing fixes |
+| [customer-support-replies](skills/customer-support-replies) | Support replies, angry customers, saying no, macros, help articles |
+| [notion-workspace](skills/notion-workspace) | Notion: databases, relations, Formulas 2.0, dashboards, automations, API |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |

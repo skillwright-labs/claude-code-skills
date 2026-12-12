@@ -14,7 +14,7 @@ Framework and version (`package.json`), router (Next.js App vs. Pages Router), s
 - Small, single-purpose components; props typed (TypeScript); lift state only as high as needed.
 - Derive values instead of syncing state (`const total = items.reduce(...)`, not a `useEffect` that sets `total`).
 - React: effects are for synchronizing with external systems (subscriptions, timers, non-React widgets), not for data transformations; include all dependencies; clean up subscriptions. Keys must be stable IDs, not array indexes, for lists that reorder.
-- Next.js App Router: Server Components by default; add `"use client"` only where you need state, effects or browser APIs; fetch data on the server where possible.
+- Next.js App Router: Server Components by default; add `"use client"` only where you need state, effects or browser APIs; fetch data on the server where possible. In Next.js 15+, `params`, `searchParams`, `cookies()` and `headers()` are async (await them) and `fetch` is not cached by default; refresh data with `revalidatePath`/`revalidateTag` or the `"use cache"` directive, depending on the project's version.
 
 ## 3. Data, loading and errors
 
@@ -22,7 +22,7 @@ Every async UI has loading, empty, error and success states. Use the project's d
 
 ## 4. Forms
 
-Native elements (`<form>`, `<label for>`, `<button type="submit">`), validation on submit and on blur with messages next to fields, disabled/pending state during submit, server-side validation always (client validation is UX, not security). Libraries: React Hook Form + Zod, or the framework's form actions.
+Native elements (`<form>`, `<label for>` (`htmlFor` in JSX), `<button type="submit">`), validation on submit and on blur with messages next to fields, disabled/pending state during submit, server-side validation always (client validation is UX, not security). Libraries: React Hook Form + Zod, or the framework's form actions.
 
 ## 5. Styling and layout
 
@@ -32,7 +32,7 @@ Native elements (`<form>`, `<label for>`, `<button type="submit">`), validation 
 
 ## 6. Accessibility (non-negotiable basics)
 
-Semantic HTML (buttons for actions, links for navigation, headings in order), every input labelled, images with meaningful `alt` (empty for decorative), visible focus styles, full keyboard operation, colour contrast ≥ 4.5:1 for body text, dialogs that trap and restore focus (use the native `<dialog>` or a tested library). Check with axe DevTools or Lighthouse and by tabbing through the page.
+Semantic HTML (buttons for actions, links for navigation, headings in order), every input labelled, images with meaningful `alt` (empty for decorative), visible focus styles, full keyboard operation, colour contrast ≥ 4.5:1 for normal text and ≥ 3:1 for large text (24px, or ~18.66px bold) and UI components/focus indicators (WCAG 1.4.3 / 1.4.11), dialogs that trap and restore focus (native `<dialog>` opened with `showModal()`, or a tested library). Check with axe DevTools or Lighthouse and by tabbing through the page.
 
 ## 7. Performance
 
@@ -40,7 +40,7 @@ Measure first (Lighthouse, the Performance panel, field data from CrUX/analytics
 
 ## 8. Debugging
 
-Reproduce, then use DevTools: Console errors first, Elements for computed styles and layout, Network for failed/slow requests and response shapes, React/Vue DevTools for props and state. Hydration mismatch: look for server/client differences (dates, `window`, random values, invalid HTML nesting like `<div>` in `<p>`).
+Reproduce, then use DevTools: Console errors first, Elements for computed styles and layout, Network for failed/slow requests and response shapes, React/Vue DevTools for props and state. Hydration mismatch: look for server/client differences (dates, `window`, random values, invalid HTML nesting like `<div>` in `<p>`, browser extensions altering the DOM).
 
 ## 9. Tests
 

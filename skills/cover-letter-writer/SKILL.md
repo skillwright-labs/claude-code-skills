@@ -11,7 +11,8 @@ Use only the applicant's real experience. Don't invent achievements, numbers, em
 
 ## 1. Gather
 
-- The job description (full text) and company (what they do, a recent project or value that genuinely connects to the applicant).
+- The job description (full text) and company (what they do, a recent project or value that genuinely connects to the applicant). Only cite company facts the user provides or you verified; otherwise use `[ADD: company detail]`.
+- If the CV or achievements are missing, draft with `[ADD]` placeholders anyway and list the questions whose answers would strengthen it.
 - The applicant's CV and 2–3 achievements they're proudest of, with results.
 - Why this role/company, any referral name, and constraints (relocation, career change, gap).
 

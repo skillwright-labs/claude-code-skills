@@ -15,7 +15,7 @@ Monthly take-home income (after tax; average it if it varies), fixed bills, debt
 
 ## 2. Categorize spending
 
-From a CSV: group by merchant into categories (housing, utilities, groceries, eating out, transport, insurance, subscriptions, debt payments, shopping, other). Show monthly totals per category and the top merchants. Flag recurring charges and subscriptions the user may have forgotten. Totals should reconcile with the statement.
+From a CSV: group by merchant into categories (housing, utilities, groceries, eating out, transport, insurance, subscriptions, debt payments, shopping, other). Show monthly totals per category and the top merchants. Flag recurring charges and subscriptions the user may have forgotten. Exclude transfers between the user's own accounts and credit-card payments (the card's purchases are already counted), treat refunds as negative spending, and check each bank's sign convention. Totals should reconcile with the statement.
 
 ## 3. Pick a method that fits the person
 
@@ -28,7 +28,7 @@ From a CSV: group by merchant into categories (housing, utilities, groceries, ea
 
 1. Essentials and minimum payments on all debts.
 2. A starter emergency fund (often ~$1,000 or one month of essentials).
-3. Any employer retirement match (it's part of pay).
+3. Any employer retirement match (it's part of pay). Explain concepts only; don't recommend specific accounts, funds or allocations. Account types and amounts vary by country.
 4. High-interest debt (credit cards).
 5. Full emergency fund (commonly 3–6 months of essential expenses; more for variable income).
 6. Other goals and longer-term saving.
@@ -37,7 +37,7 @@ From a CSV: group by merchant into categories (housing, utilities, groceries, ea
 
 - **Avalanche**: extra payment to the highest interest rate first (least interest paid).
 - **Snowball**: smallest balance first (quick wins, motivation).
-Build a month-by-month table: balances, interest, payments, payoff dates, total interest, under both methods so the user can choose. Mention options like calling issuers for a lower rate or balance transfers, with their fees and risks.
+Whichever method: pay minimums on everything, put all extra money on the target debt, and when it's paid off roll its payment into the next one. Monthly interest ≈ balance × APR / 12; flag any minimum payment that doesn't cover the interest. Build a month-by-month table: balances, interest, payments, payoff dates, total interest, under both methods so the user can choose. Mention options like calling issuers for a lower rate or balance transfers, with their fees and risks.
 
 ## 6. Cutting costs without misery
 
@@ -45,7 +45,7 @@ Biggest levers first: housing, transport, insurance (shop around annually), groc
 
 ## 7. The spreadsheet
 
-Tabs: Income, Budget (category, planned, actual, difference), Transactions (date, merchant, amount, category), Debts, Goals. Formulas: `SUMIFS` for actual by category and month, conditional formatting for over-budget categories. Monthly 20-minute review: import transactions, categorize, compare, adjust next month.
+Tabs: Income, Budget (category, planned, actual, difference), Transactions (date, merchant, amount, category), Debts, Goals. Formulas: actual by category and month with `=SUMIFS(Tx[Amount], Tx[Category], A2, Tx[Date], ">="&Start, Tx[Date], "<"&EDATE(Start,1))`, conditional formatting for over-budget categories. Monthly 20-minute review: import transactions, categorize, compare, adjust next month.
 
 ## Output
 
