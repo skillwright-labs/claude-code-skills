@@ -1,6 +1,6 @@
 ---
 name: academic-research-writing
-description: Help with academic research papers, theses and literature reviews. Covers research questions, search strategy, literature synthesis matrices, IMRaD structure, methods and results writing, academic style, citations, and responding to reviewers, without fabricating sources or data. Use when a student or researcher is writing a paper, thesis, dissertation, literature review, abstract, or journal submission.
+description: Help researchers and graduate students write empirical research papers, theses and literature reviews, covering research questions, database search strategy, literature synthesis matrices, IMRaD structure, methods and results writing, academic style, citations, and responding to peer reviewers, without fabricating sources or data. Use when someone is writing a research paper, thesis, dissertation, systematic or narrative literature review, abstract, or journal submission or revision. For coursework essays and citation basics, see the academic-writing skill.
 ---
 
 # Academic Research & Writing

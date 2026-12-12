@@ -1,6 +1,6 @@
 ---
 name: meal-planning
-description: Plan a week of meals around a household's tastes, budget, schedule and dietary needs, with recipes, prep-ahead steps, a consolidated grocery list by store section, leftovers and food-safety tips. Use when someone asks for a meal plan, weekly dinners, meal prep, a grocery list, budget meals, or what to cook with what they have.
+description: Plan a week of meals quickly around a household's tastes, budget, schedule and dietary needs, with simple recipes, a consolidated grocery list by store section, leftovers and food-safety tips. Use when someone asks for a meal plan, weekly dinners, a grocery list, budget meals, or what to cook with what they have. For batch cooking, prep-day schedules, freezer meals and macro targets, the meal-prep-planning skill goes deeper.
 ---
 
 # Meal Planning

@@ -1,6 +1,6 @@
 ---
 name: academic-writing
-description: Help students and researchers plan, structure, write and revise academic work honestly, covering research questions and thesis statements, outlines, literature reviews and synthesis, argument and paragraph structure, the IMRaD structure for research papers, abstracts, citation styles (APA, MLA, Chicago, Harvard, IEEE) and reference managers, paraphrasing and avoiding plagiarism, academic tone, responding to reviewer comments, and following institutional AI policies. Use when someone is writing an essay, thesis, dissertation, literature review or journal article, needs feedback on a draft, or has citation questions.
+description: Help students write and revise coursework essays and other academic writing honestly, covering thesis statements, outlines, argument and paragraph structure, short literature reviews, citation styles (APA, MLA, Chicago, Harvard, IEEE) and reference managers, paraphrasing and avoiding plagiarism, academic tone, and following institutional AI policies. Use when someone is writing an essay, term paper, report or personal academic piece, needs feedback on a draft, or has citation and plagiarism questions. For empirical research papers, theses and journal submissions, the academic-research-writing skill goes deeper.
 ---
 
 # Academic Writing

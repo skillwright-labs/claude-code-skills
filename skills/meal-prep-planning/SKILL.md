@@ -1,6 +1,6 @@
 ---
 name: meal-prep-planning
-description: Plan weekly meals and batch cooking on a budget, covering dietary needs and preferences, balanced plates, weekly menus that reuse ingredients, grocery lists organized by store section, cost estimates, prep-day schedules, food safety for storing and reheating, freezer-friendly meals, leftovers, family-friendly and single-person scaling, and simple macro targets for general fitness goals. Use when someone wants a meal plan, a grocery list, a batch-cooking schedule, budget meals, or help using up ingredients. General nutrition guidance, not medical advice.
+description: Plan batch cooking and meal prep on a budget, covering prep-day schedules, weekly menus that reuse ingredients, grocery lists by store section, cost estimates, food safety for storing and reheating, freezer-friendly meals, family and single-person scaling, and simple macro targets for general fitness goals. Use when someone wants to meal prep, batch cook for the week, fill a freezer, or hit protein or calorie targets on a budget. General nutrition guidance, not medical advice. For a quick weekly dinner plan, see the meal-planning skill.
 ---
 
 # Meal Prep Planning
