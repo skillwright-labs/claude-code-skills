@@ -58,7 +58,7 @@ con.sql("""
     WHERE date >= DATE '2026-01-01'
     GROUP BY ALL
     ORDER BY revenue DESC
-""").pl()                # → Polars DataFrame (.df() for pandas, .arrow() for Arrow)
+""").pl()                # → Polars DataFrame (.df() for pandas, .to_arrow_table() for an Arrow table)
 ```
 - Query CSV/Parquet/JSON files directly by path or glob; `read_csv('f.csv', auto_detect=true)`.
 - Query a Python DataFrame variable by name in SQL (replacement scans).
@@ -86,7 +86,7 @@ Filter and select early (lazy handles this), avoid row-wise Python functions, us
 
 - Polars `ColumnNotFoundError` or `SchemaError`: typos, case sensitivity, or mismatched schemas across files (use `how="diagonal"` concat or cast first).
 - Polars `ComputeError` parsing CSV: inconsistent types in a column; increase `infer_schema_length` or set dtypes.
-- "expression ambiguity" after joins: suffixes (`_right`); rename explicitly.
+- Duplicate column names after joins: non-key columns get a `_right` suffix; rename explicitly.
 - DuckDB `Conversion Error` / `Invalid Input`: CSV sniffing guessed wrong types; set `types` or `all_varchar=true` then cast.
 - Out of memory in eager Polars: switch to lazy/streaming or DuckDB.
 - Chained pandas habits (`inplace=True`, index alignment) don't exist; reassign results.

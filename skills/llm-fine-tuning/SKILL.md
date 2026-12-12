@@ -30,7 +30,7 @@ Task and examples, base model options (open-weight vs. a provider's hosted fine-
 ## 4. Methods
 
 - **LoRA**: trains small adapter matrices; far less memory; adapters are small files and swappable.
-- **QLoRA**: LoRA on a 4-bit quantized base model; fine-tune 7–8B models on a single consumer GPU (~16–24 GB VRAM, less with optimizations) and larger ones on bigger GPUs.
+- **QLoRA**: LoRA on a 4-bit quantized base model; fine-tune 7–8B models on a single consumer GPU (roughly 10–16 GB VRAM; under 10 GB with Unsloth-style optimizations) and larger ones on bigger GPUs.
 - **Full fine-tuning**: all weights; most memory and risk of forgetting; rarely needed.
 - **Preference tuning (DPO, ORPO, KTO)**: learn from chosen vs. rejected responses after supervised fine-tuning (SFT); good for tone and quality preferences.
 - **Distillation**: train a small model on a larger model's outputs for a specific task.

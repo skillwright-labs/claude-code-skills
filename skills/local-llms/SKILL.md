@@ -33,7 +33,7 @@ Larger model at 4-bit usually beats a smaller model at 8-bit, within memory limi
 
 ## 5. Runtimes
 
-- **Ollama**: easiest; `ollama pull <model>` then `ollama run <model>`; serves an API on `localhost:11434` with an OpenAI-compatible endpoint (`/v1`); Modelfiles customize system prompts and parameters (`num_ctx` for context length; Ollama's default context is small, so raise it for long documents).
+- **Ollama**: easiest; `ollama pull <model>` then `ollama run <model>`; serves an API on `localhost:11434` with an OpenAI-compatible endpoint (`/v1`); Modelfiles customize system prompts and parameters (`num_ctx` for context length; Ollama's default context depends on VRAM (4k under 24 GB), so raise it for long documents with `OLLAMA_CONTEXT_LENGTH` or `num_ctx`).
 - **LM Studio**: desktop GUI, model browser, local server.
 - **llama.cpp**: maximum control and performance tuning (`llama-server -m model.gguf -ngl 99 -c 8192`); `-ngl` = layers offloaded to GPU.
 - **vLLM / SGLang**: high-throughput GPU serving for multiple users (paged attention, continuous batching).
@@ -68,7 +68,7 @@ vLLM or Ollama behind a reverse proxy with authentication (never expose an unaut
 
 ## 10. Performance tuning
 
-Fit the whole model in GPU memory if possible; reduce context length if memory is tight; use quantized KV cache options where supported; enable flash attention (llama.cpp `-fa`); batch requests for throughput; on Macs, close memory-heavy apps. Measure tokens/second for prompt processing and generation separately.
+Fit the whole model in GPU memory if possible; reduce context length if memory is tight; use quantized KV cache options where supported; flash attention (llama.cpp `-fa on`; default is auto); batch requests for throughput; on Macs, close memory-heavy apps. Measure tokens/second for prompt processing and generation separately.
 
 ## 11. Troubleshooting
 

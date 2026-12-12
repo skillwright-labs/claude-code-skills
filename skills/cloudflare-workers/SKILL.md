@@ -11,7 +11,7 @@ What they're building (API, full-stack site, edge middleware, scheduled job, rea
 
 ## 2. Workers basics
 
-Workers run JavaScript/TypeScript (and Wasm, Python in beta) on V8 isolates at Cloudflare's edge: fast cold starts, standard Web APIs (`fetch`, `Request`, `Response`, `crypto`, streams). Not a full Node.js environment: enable `nodejs_compat` compatibility flag for many Node APIs; native Node addons don't work. CPU time per request and memory (128 MB per isolate) are limited; long work goes to Queues, Workflows or Durable Objects.
+Workers run JavaScript/TypeScript (and Wasm and Python) on V8 isolates at Cloudflare's edge: fast cold starts, standard Web APIs (`fetch`, `Request`, `Response`, `crypto`, streams). Not a full Node.js environment: enable `nodejs_compat` compatibility flag for many Node APIs; native Node addons don't work. CPU time per request and memory (128 MB per isolate) are limited; long work goes to Queues, Workflows or Durable Objects.
 
 ```ts
 // src/index.ts
@@ -78,6 +78,8 @@ Cache API (`caches.default`) for custom caching of responses in the local data c
 
 Use one object per chat room, document or user to serialize access:
 ```ts
+import { DurableObject } from "cloudflare:workers";
+
 export class Counter extends DurableObject {
   async increment(): Promise<number> {
     let n = (await this.ctx.storage.get<number>("n")) ?? 0;
@@ -88,7 +90,7 @@ export class Counter extends DurableObject {
 }
 // in fetch: const stub = env.COUNTER.get(env.COUNTER.idFromName("global")); await stub.increment();
 ```
-(Requires a `durable_objects` binding and a migration entry in config.) WebSocket hibernation lets idle connections avoid billing.
+(Requires a `durable_objects` binding and a migration entry (`new_sqlite_classes`) in config.) WebSocket hibernation lets idle connections avoid billing.
 
 ## 9. Testing and observability
 
@@ -103,7 +105,7 @@ Free plan: limited daily requests and CPU time per request; paid plans raise lim
 - `Error 1101 Worker threw exception`: unhandled exception; check `wrangler tail`.
 - `Error 1102 exceeded resource limits`: CPU or memory limit; optimize, move work to Queues.
 - `X is not defined` / module not found: missing `nodejs_compat` flag or unsupported Node API.
-- Binding undefined: name mismatch between config and code, or not configured for that environment (`[env.production]` blocks don't inherit bindings).
+- Binding undefined: name mismatch between config and code, or not configured for that environment (bindings aren't inherited by named environments under `"env"`; redeclare them).
 - D1 `no such table`: migrations not applied remotely (`--remote`).
 - Stale KV reads: eventual consistency; use D1/Durable Objects for consistent data.
 
