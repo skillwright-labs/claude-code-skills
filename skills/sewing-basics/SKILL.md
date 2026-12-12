@@ -16,7 +16,7 @@ Project or problem, machine model, fabric type, skill level, pattern (brand and 
 ## 2. Machine setup and troubleshooting
 
 Thread with the presser foot **up** (opens tension discs), follow every thread guide, use the correct bobbin type inserted in the right direction, and start with the needle at its highest position. Fixes in order: re-thread top and bobbin, change the needle (a new needle fixes many problems; replace every ~8 hours of sewing or after hitting a pin), clean lint from the bobbin area, check bobbin winding, then adjust tension.
-- **Thread nest under fabric**: usually top threading (re-thread with foot up).
+- **Thread nest under fabric**: usually top threading (re-thread with foot up); hold both thread tails for the first few stitches.
 - **Skipped stitches**: wrong or dull needle (use ballpoint/stretch for knits).
 - **Puckering**: tension too tight, stitch length too short, needle too big.
 - **Loops on top**: bobbin tension issue; **loops underneath**: upper tension or threading.

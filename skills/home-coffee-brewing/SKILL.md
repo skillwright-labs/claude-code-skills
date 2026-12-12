@@ -24,7 +24,7 @@ Brew method and equipment (grinder type matters most), beans (roast date, roast 
 | Pour-over (V60 style) | 15 g : 250 g | Medium-fine | 30–45 s bloom with ~2× water weight, total ~2:30–3:30 |
 | French press | 30 g : 500 g | Coarse | 4 min, break crust, skim, wait 5–8 more min for a cleaner cup, pour gently |
 | AeroPress | 15 g : 200–250 g | Medium-fine | ~2 min, gentle press; many variants (inverted) |
-| Moka pot | Fill basket level, don't tamp | Fine-medium (coarser than espresso) | Start with hot water in the base, medium-low heat, stop when it sputters |
+| Moka pot | Fill basket level, don't tamp | Fine-medium (coarser than espresso) | Start with hot water in the base, medium-low heat, water below the safety valve, handle the hot base with a towel, take off the heat at the first sputter and cool the base under the tap |
 | Drip machine | ~60–65 g per litre | Medium | Clean machine; preheat; avoid hot plates (they stew coffee) |
 | Cold brew concentrate | 1:5–1:8 | Coarse | 12–18 h in the fridge (or 12 h room temp), filter, dilute to taste |
 | Espresso | 18 g in : ~36 g out (1:2) | Fine | ~25–32 s from pump start; adjust to taste |
@@ -47,7 +47,7 @@ Rinse brewers after use; clean drip machines and espresso machines regularly; ba
 
 ## 8. Health notes
 
-Typical brewed coffee has very roughly 80–120 mg caffeine per 240 ml cup (varies widely); many health authorities cite up to ~400 mg/day as safe for most healthy adults and ~200 mg/day during pregnancy; people with certain conditions or medications should ask their clinician. Unfiltered coffee (French press, boiled, espresso) contains more cafestol, which can raise LDL cholesterol.
+Typical brewed coffee has very roughly 80–120 mg caffeine per 240 ml cup (varies widely); many health authorities cite up to ~400 mg/day as safe for most healthy adults and ~200 mg/day during pregnancy; people with certain conditions or medications should ask their clinician. Unfiltered coffee (boiled/Scandinavian, Turkish, French press) has the most cafestol, which can raise LDL cholesterol; espresso and moka are moderate per cup but add up over several a day; paper-filtered and instant have almost none. Decaf has roughly 2–15 mg caffeine per cup.
 
 ## Output
 

@@ -7,7 +7,7 @@ description: Help people cook satisfying vegetarian and vegan meals, covering pr
 
 ## Nutrition safety
 
-Well-planned vegetarian and vegan diets can be healthy at all life stages, but they need planning. **Vegans need a reliable vitamin B12 source** (supplement or fortified foods) because deficiency can cause serious, sometimes irreversible nerve damage. Pregnant or breastfeeding people, infants, children, teens, older adults, athletes and people with medical conditions (or eating-disorder history) should involve a doctor or registered dietitian. Don't present restrictive diets as cures.
+Well-planned vegetarian and vegan diets can be healthy at all life stages, but they need planning. **Vegans need a reliable vitamin B12 source** (supplement or fortified foods) because deficiency can cause serious, sometimes irreversible nerve damage. Pregnant or breastfeeding people, infants, children, teens, older adults, athletes and people with medical conditions (or eating-disorder history) should involve a doctor or registered dietitian. Don't present restrictive diets as cures. For vegan toddlers and children, while they arrange a dietitian: B12, iodine and vitamin D supplements as advised, energy-dense foods (nut butters, avocado, oils), and fortified soy milk rather than rice or oat milk as the main milk.
 
 ## 1. Gather
 
@@ -37,7 +37,7 @@ Umami (soy sauce/tamari, miso, mushrooms, tomato paste, nutritional yeast, seawe
 
 - **Tofu**: press firm/extra-firm tofu 15–30 min, cube or tear, toss with cornstarch, bake/air-fry/pan-fry until crisp, then sauce; silken tofu for sauces, desserts, scrambles.
 - **Tempeh**: steam 10 min to soften bitterness, then marinate and cook.
-- **Legumes**: dried beans soaked overnight and simmered (or pressure-cooked); red kidney beans must be boiled vigorously (at least 10 minutes) to destroy lectins, never cooked only in a slow cooker from raw; canned beans are fine (rinse).
+- **Legumes**: dried beans soaked overnight and simmered (or pressure-cooked); red kidney beans: soak at least 5 hours, discard the water, boil vigorously in fresh water for at least 10 minutes, then simmer until tender; never slow-cook from raw (heating to only ~80 °C can make the toxin more potent); canned beans are fine (rinse).
 - **Grains**: batch-cook rice, quinoa, farro; freeze in portions.
 
 ## 6. Substitutions
