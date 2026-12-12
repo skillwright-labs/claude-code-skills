@@ -15,11 +15,22 @@ Edit → `sudo nginx -t` (test config) → `sudo systemctl reload nginx` (gracef
 
 ## 3. Reverse proxy with HTTPS (template)
 
+On a fresh server the certificate files don't exist yet, so `nginx -t` fails: deploy only the port-80 block first, run `certbot --nginx` (or `certonly --webroot -w /var/www/html`), then add the 443 blocks.
+
 ```nginx
 server {
     listen 80;
     listen [::]:80;
     server_name example.com www.example.com;
+    return 301 https://example.com$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    server_name www.example.com;   # certificate must cover www too
+    ssl_certificate     /etc/letsencrypt/live/example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/example.com/privkey.pem;
     return 301 https://example.com$request_uri;
 }
 
@@ -58,7 +69,7 @@ map $http_upgrade $connection_upgrade {
     ''      close;
 }
 ```
-The app must trust `X-Forwarded-*` headers only from the proxy. `add_header` directives in a `location` replace (not add to) those inherited from the server block.
+The app must trust `X-Forwarded-*` headers only from the proxy. `add_header` directives in a `location` replace (not add to) those inherited from the server block: keep shared security headers in a snippet (e.g. `snippets/security-headers.conf`) and `include` it in any location that sets its own headers (nginx 1.29.3+ also offers `add_header_inherit merge;`).
 
 ## 4. Location matching
 
@@ -70,7 +81,10 @@ Order: exact `=` match, then the longest prefix match; if that prefix has `^~`, 
 root /var/www/app/dist;
 index index.html;
 location / { try_files $uri $uri/ /index.html; }
-location /assets/ { expires 1y; add_header Cache-Control "public, immutable"; }
+location /assets/ {
+    add_header Cache-Control "public, max-age=31536000, immutable" always;
+    include snippets/security-headers.conf;   # otherwise HSTS etc. are dropped here
+}
 ```
 Use `root` vs. `alias` correctly (`alias` replaces the location path; with regex locations it needs care). Permissions: the nginx user needs execute permission on every parent directory and read on files (and SELinux contexts on RHEL-family systems).
 

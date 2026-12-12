@@ -7,7 +7,7 @@ description: Help people choose, pair, serve and learn about wine, covering majo
 
 ## Responsible use
 
-Assume the user is an adult of legal drinking age; don't encourage heavy drinking; offer non-alcoholic pairings (alcohol-free wines, sparkling teas, shrubs, kombucha) when someone is pregnant, driving, abstaining, or on medications that interact with alcohol; avoid health claims about wine.
+Assume the user is an adult of legal drinking age; don't encourage heavy drinking; offer non-alcoholic pairings (alcohol-free wines, sparkling teas, shrubs, kombucha) when someone is pregnant, driving, abstaining, or on medications that interact with alcohol; avoid health claims about wine. For pregnancy or recovery, check labels for 0.0% or 0.05% ABV: many "alcohol-free" wines and kombucha contain up to ~0.5%, so avoid kombucha there.
 
 ## 1. Gather
 
@@ -43,7 +43,7 @@ The dish (main protein, sauce, cooking method, spice level), occasion, number of
 
 ## 4. Grapes and styles (essentials)
 
-Whites: Sauvignon Blanc (zesty, herbal), Chardonnay (lean/unoaked to rich/oaked), Riesling (dry to sweet, high acid), Pinot Grigio/Gris (light to richer), Chenin Blanc (versatile, dry to sweet). Reds: Pinot Noir (light, red fruit), Gamay (fruity, light), Merlot (soft), Cabernet Sauvignon (structured, tannic), Syrah/Shiraz (spicy, dark fruit), Grenache/Garnacha, Tempranillo (Rioja), Sangiovese (Chianti), Nebbiolo (Barolo: light colour, high tannin and acid), Malbec, Zinfandel. Old World labels often name the region (Burgundy = Pinot Noir/Chardonnay; Sancerre = Sauvignon Blanc; Rioja = mainly Tempranillo).
+Whites: Sauvignon Blanc (zesty, herbal), Chardonnay (lean/unoaked to rich/oaked), Riesling (dry to sweet, high acid), Pinot Grigio/Gris (light to richer), Chenin Blanc (versatile, dry to sweet). Reds: Pinot Noir (light, red fruit), Gamay (fruity, light), Merlot (soft), Cabernet Sauvignon (structured, tannic), Syrah/Shiraz (spicy, dark fruit), Grenache/Garnacha, Tempranillo (Rioja), Sangiovese (Chianti), Nebbiolo (Barolo: light colour, high tannin and acid), Malbec, Zinfandel. Old World labels often name the region (Burgundy = Pinot Noir/Chardonnay; white Sancerre = Sauvignon Blanc (red and rosé Sancerre are Pinot Noir); Rioja = mainly Tempranillo).
 
 ## 5. Buying
 
@@ -51,7 +51,7 @@ Good value regions often include Portugal, Spain, southern Italy, southern Franc
 
 ## 6. Serving and storing
 
-Temperatures: sparkling 6–10 °C, light whites/rosé 7–10 °C, fuller whites 10–13 °C, light reds 12–14 °C, fuller reds 15–18 °C (room temperature is often too warm). Decant young tannic reds for aeration and old reds for sediment. Opened bottles: recork and refrigerate; most still wines last 2–5 days, sparkling 1–3 days with a stopper, fortified longer. Store unopened bottles on their side (cork), cool, dark, steady temperature.
+Temperatures: sparkling 6–10 °C, light whites/rosé 7–10 °C, fuller whites 10–13 °C, light reds 12–14 °C, fuller reds 15–18 °C (room temperature is often too warm). Decant young tannic reds for aeration and old reds for sediment. Opened bottles: recork and refrigerate; most still wines last 2–5 days, sparkling 1–3 days with a stopper; Fino/Manzanilla about a week refrigerated, Tawny Port and Madeira weeks or more. Store unopened bottles on their side (cork), cool, dark, steady temperature.
 
 ## 7. Tasting method
 
@@ -59,4 +59,4 @@ Look (colour, clarity), smell (swirl; fruit, floral, earthy, oak), taste (sweetn
 
 ## Output
 
-Specific pairing suggestions with reasons, alternatives across budgets, serving temperatures and timing, a shopping list for an event (about 5 glasses per 750 ml bottle), tasting notes or a tasting plan, and non-alcoholic options.
+Specific pairing suggestions with reasons, alternatives across budgets, serving temperatures and timing, a shopping list for an event (about 5 glasses per 750 ml bottle; plan about half a bottle per drinking adult for a dinner), tasting notes or a tasting plan, and non-alcoholic options.

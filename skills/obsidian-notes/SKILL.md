@@ -32,7 +32,7 @@ Core Daily Notes plugin with a template; Templater (community) for dynamic conte
 ```markdown
 ---
 type: daily
-date: <% tp.date.now("YYYY-MM-DD") %>
+date: <% tp.date.now("YYYY-MM-DD", 0, tp.file.title, "YYYY-MM-DD") %>
 ---
 # <% tp.date.now("dddd, D MMMM YYYY") %>
 
@@ -43,11 +43,24 @@ date: <% tp.date.now("YYYY-MM-DD") %>
 
 ## Notes
 ```
-Templates for meetings, projects, books, people.
+Templater commands in a Daily Notes template only run if Templater's "Trigger Templater on new file creation" is on; the date expression above uses the note's title date, not today's. Templates for meetings, projects, books, people.
 
 ## 6. Queries
 
-**Bases** (core plugin) for database-like table/card views over notes filtered by properties. **Dataview** (community) for query blocks:
+**Bases** (core plugin) for database-like table/card views over notes filtered by properties. A minimal `Projects.base` file:
+```yaml
+filters:
+  and:
+    - file.inFolder("Projects")
+views:
+  - type: table
+    name: Active projects
+    order:
+      - file.name
+      - status
+      - due
+```
+**Dataview** (community) for query blocks:
 ```dataview
 TABLE status, due
 FROM "Projects"
@@ -70,7 +83,7 @@ Obsidian Sync (paid, end-to-end encrypted, handles mobile well), git with the Gi
 
 ## 10. Migration
 
-Importer core plugin for Notion, Evernote, OneNote, Apple Notes, Google Keep and others; clean up after import (links, attachments folder, properties).
+Importer (an official plugin made by the Obsidian team, installed from Community plugins) for Notion, Evernote, OneNote, Apple Notes, Google Keep and others; clean up after import (links, attachments folder, properties).
 
 ## Output
 

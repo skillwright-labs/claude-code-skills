@@ -63,7 +63,7 @@ Group variables in `group_vars/<group>.yml`, host variables in `host_vars/<host>
         name: nginx
         state: reloaded
 ```
-A conf.d snippet can't be validated alone with `validate:` (it needs `%s` and a full config), so test with a `command: nginx -t` task or handler before reloading. Use fully qualified collection names (`ansible.builtin.copy`), quote file modes as strings, and name every task.
+`validate: nginx -t -c %s` fails on a conf.d snippet because it isn't a full nginx.conf. Instead, also notify a `Validate nginx` handler (`ansible.builtin.command: nginx -t`, `changed_when: false`) defined above `Reload nginx` (handlers run in definition order), and set `backup: true` on the template for rollback. Use fully qualified collection names (`ansible.builtin.copy`), quote file modes as strings, and name every task.
 
 ## 4. Idempotency
 
