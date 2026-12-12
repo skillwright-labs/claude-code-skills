@@ -31,12 +31,12 @@ Order tasks by time and equipment: start the longest-cooking items first (oven-r
 
 ## 5. Food safety
 
-- Cool cooked food quickly (shallow containers) and refrigerate within 2 hours (1 hour if very hot weather).
+- Cool cooked food quickly (shallow containers) and refrigerate within 2 hours (1 hour above 32 °C / 90 °F).
 - Fridge at or below 4 °C / 40 °F, freezer at −18 °C / 0 °F.
-- Cooked leftovers: eat within 3–4 days refrigerated; freeze portions for later in the week. Label containers with the date.
-- Reheat leftovers to 74 °C / 165 °F; reheat rice only once and refrigerate it promptly.
-- Thaw in the fridge, cold water, or microwave, not on the counter.
-- Cook poultry to 74 °C / 165 °F, ground meat to 71 °C / 160 °F.
+- Cooked leftovers: eat within 3–4 days refrigerated; freeze portions for later in the week (anything eaten on day 4 or later goes in the freezer on prep day). Label containers with the date.
+- Reheat leftovers to 74 °C / 165 °F. Rice: cool fast, refrigerate within 1 hour, eat within 1 day (UK NHS advice) or freeze portions; reheat until steaming hot, only once.
+- Thaw in the fridge, cold water, or microwave (cook immediately after microwave-thawing), not on the counter.
+- Cook poultry (including ground) to 74 °C / 165 °F; ground beef/pork to 71 °C / 160 °F; whole cuts of beef/pork/lamb and fish to 63 °C / 145 °F (rest meat 3 min).
 
 ## 6. Freezer-friendly
 

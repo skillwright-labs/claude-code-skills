@@ -13,7 +13,7 @@ Terraform or OpenTofu and version (`terraform version`), providers and versions,
 
 ```hcl
 terraform {
-  required_version = ">= 1.6"
+  required_version = ">= 1.11"
   required_providers {
     aws = { source = "hashicorp/aws", version = "~> 6.0" }
   }
@@ -21,7 +21,7 @@ terraform {
     bucket       = "acme-tf-state"
     key          = "network/prod.tfstate"
     region       = "us-east-1"
-    use_lockfile = true   # S3-native locking (Terraform 1.10+); older setups use a DynamoDB table
+    use_lockfile = true   # S3-native locking (GA in Terraform 1.11); DynamoDB locking (dynamodb_table) is deprecated
     encrypt      = true
   }
 }
@@ -42,7 +42,13 @@ Pin provider versions and commit `.terraform.lock.hcl`; use typed variables with
 
 ## 3. State
 
-Remote state with locking and encryption, one state per environment and per blast radius (network, data, app); never edit state by hand. Useful commands: `terraform state list`, `state show`, `state mv` (or better, `moved` blocks), `state rm` (or `removed` blocks), `terraform import` or `import` blocks (Terraform 1.5+) with `-generate-config-out`. Mark sensitive outputs `sensitive = true` (they're still stored in state in plaintext: protect the state bucket).
+Remote state with locking and encryption, one state per environment and per blast radius (network, data, app); never edit state by hand. Useful commands: `terraform state list`, `state show`, `state mv` (or better, `moved` blocks, 1.1+), `state rm` (or `removed` blocks, 1.7+), `terraform import` or `import` blocks (1.5+) with `terraform plan -generate-config-out=generated.tf`, e.g.:
+```hcl
+import {
+  to = aws_s3_bucket.assets
+  id = "acme-assets"
+}
+``` Mark sensitive outputs `sensitive = true` (they're still stored in state in plaintext: protect the state bucket).
 
 ## 4. for_each vs count
 
@@ -62,11 +68,11 @@ Renaming a resource or moving it into a module looks like destroy+create to Terr
 
 ## 8. Secrets
 
-Don't put secrets in `.tf` files or `terraform.tfvars` committed to git; read them from a secrets manager via data sources or have the app read them at runtime; ephemeral resources/write-only arguments (newer Terraform versions) avoid storing some secrets in state.
+Don't put secrets in `.tf` files or `terraform.tfvars` committed to git; read them from a secrets manager via data sources or have the app read them at runtime; ephemeral resources (1.10+) and write-only arguments (1.11+) avoid storing some secrets in state.
 
 ## 9. Common errors
 
-"Error acquiring the state lock" (someone else running, or a stale lock: confirm before `force-unlock`), "Provider produced inconsistent result" (provider bug/eventual consistency: retry, upgrade), cycles (break dependencies, use outputs), "value depends on resource attributes that cannot be determined until apply" in `for_each` keys (use known values for keys), and version constraint conflicts (`terraform init -upgrade`).
+"Error acquiring the state lock" (someone else running, or a stale lock: confirm before `force-unlock`), "Provider produced inconsistent result" (provider bug/eventual consistency: retry, upgrade), cycles (break dependencies, use outputs), "Invalid for_each argument … includes keys derived from resource attributes that cannot be determined until apply" (use known values for keys), and version constraint conflicts (`terraform init -upgrade`).
 
 ## Output
 

@@ -7,7 +7,7 @@ description: Plan a wedding or elopement from engagement to the day, covering bu
 
 ## 1. Start with the three numbers
 
-Budget (who's contributing and how much, as firm amounts), guest count (an A-list and B-list), and date/season range. These drive everything else: the venue must fit the guest count, and the venue plus catering are usually the largest share of the budget. Ask what matters most to the couple (pick top three: food, photos, music, venue, attire, guest experience) and spend there.
+Budget (who's contributing and how much, as firm amounts), guest count (an A-list and B-list), and date/season range. These drive everything else: the venue must fit the guest count, and the venue plus catering are usually the largest share of the budget. Sanity-check cost per guest (budget ÷ guests) against local venue/catering prices. Ask what matters most to the couple (pick top three: food, photos, music, venue, attire, guest experience) and spend there.
 
 ## 2. Budget allocation (starting point, adjust to priorities)
 
@@ -20,15 +20,15 @@ Budget (who's contributing and how much, as firm amounts), guest count (an A-lis
 | Flowers and décor | 8–10% |
 | Stationery, favours, rings, officiant, transport | 5–10% |
 | Contingency | 5–10% |
-Track quoted vs. contracted vs. paid with due dates; include service charges, gratuities and taxes (they can add 20–30% to catering). Keep every payment in one tracker.
+Track quoted vs. contracted vs. paid with due dates; include service charges, gratuities and taxes (they can add 25–35% to catering; a service charge is often not a tip). Keep every payment in one tracker.
 
 ## 3. Timeline (12+ months out → day of)
 
 - **12+ months**: budget, guest list draft, venue (and date), photographer, planner/coordinator if any.
-- **9–11**: caterer (if not with the venue), music, officiant, attire, wedding website, save-the-dates (6–8 months ahead; more for destination weddings).
+- **9–11**: caterer (if not with the venue), music, officiant, attire, wedding website, save-the-dates ordered (mail 6–8 months out; 8–12 for destination weddings), and research legal marriage requirements now.
 - **6–8**: florist, rentals, hair/makeup, cake, accommodation blocks, transport.
 - **4–5**: invitations ordered; ceremony and reception plan; rings.
-- **2–3**: invitations sent (6–8 weeks before), menu tasting, legal requirements started, day-of timeline drafted.
+- **2–3**: invitations sent (6–8 weeks before), menu tasting, legal requirements started, day-of timeline drafted; apply for the marriage licence within its validity window (often 30–90 days).
 - **1 month**: RSVPs closed, seating chart, final counts to vendors, vendor timeline and contact sheet, vows and speeches.
 - **Week of**: confirm all vendors, pack an emergency kit, delegate day-of tasks, final payments, rest.
 

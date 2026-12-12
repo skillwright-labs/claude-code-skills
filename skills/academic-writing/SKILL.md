@@ -21,7 +21,7 @@ A good research question is specific, arguable/researchable and significant. A t
 
 ## 3. Literature reviews
 
-Synthesize, don't summarize: organize by theme, debate or method rather than source by source. A synthesis matrix (sources × themes) helps. Show agreements, contradictions, gaps, and how the person's work addresses the gap. Prioritize peer-reviewed and recent sources plus seminal works; note search strategy (databases, keywords, inclusion criteria) for systematic reviews (PRISMA).
+Synthesize, don't summarize: organize by theme, debate or method rather than source by source. A synthesis matrix (sources × themes) helps. Show agreements, contradictions, gaps, and how the person's work addresses the gap. Prioritize peer-reviewed and recent sources plus seminal works; note search strategy (databases, keywords, inclusion criteria) for systematic reviews (PRISMA 2020).
 
 ## 4. Paragraphs and style
 
@@ -29,7 +29,7 @@ Topic sentence → evidence → analysis (why it matters) → link. Academic ton
 
 ## 5. Citations
 
-Use the required style consistently and a reference manager (Zotero, free; Mendeley; EndNote) to generate citations from verified metadata (DOI). Quick distinctions: APA 7 (author–date, common in social sciences), MLA 9 (author–page, humanities), Chicago (notes-bibliography for history; author–date variant), Harvard (author–date, many variants: follow the institution's guide), IEEE (numbered, engineering). Every in-text citation must appear in the reference list and vice versa. Check DOIs and details against the source.
+Use the required style consistently and a reference manager (Zotero, free; Mendeley Reference Manager; EndNote) to generate citations from verified metadata (DOI). Quick distinctions: APA 7 (author–date, common in social sciences), MLA 9 (author–page, humanities), Chicago 18th ed. (2024) (notes-bibliography for history; author–date variant), Harvard (author–date, many variants: follow the institution's guide), IEEE (numbered, engineering). Every in-text citation must appear in the reference list and vice versa. Check DOIs and details against the source.
 
 ## 6. Paraphrasing and plagiarism
 
