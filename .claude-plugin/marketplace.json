@@ -1329,6 +1329,42 @@
       ],
       "description": "Guitar practice plans: chords, strumming, barre chords, pentatonic, fingerpicking, theory.",
       "category": "education"
+    },
+    {
+      "name": "php-development",
+      "source": "./skills/php-development",
+      "skills": [
+        "."
+      ],
+      "description": "Modern PHP 8: types, enums, Composer, PDO prepared statements, security, upgrades, PHPStan.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "woodworking-projects",
+      "source": "./skills/woodworking-projects",
+      "skills": [
+        "."
+      ],
+      "description": "Woodworking: cut lists, wood movement, joinery, glue-ups, finishing, shop safety.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "bread-baking",
+      "source": "./skills/bread-baking",
+      "skills": [
+        "."
+      ],
+      "description": "Bread and sourdough: baker's percentages, starters, fermentation cues, troubleshooting loaves.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "chess-improvement",
+      "source": "./skills/chess-improvement",
+      "skills": [
+        "."
+      ],
+      "description": "Chess training: blunder checks, tactics, opening principles, endgames, game review, study plans.",
+      "category": "education"
     }
   ]
 }
