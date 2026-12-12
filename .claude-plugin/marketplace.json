@@ -1401,6 +1401,42 @@
       ],
       "description": "Running plans from couch-to-5K to marathon: effort zones, progression, fuelling, taper, injury signs.",
       "category": "health"
+    },
+    {
+      "name": "meditation-mindfulness",
+      "source": "./skills/meditation-mindfulness",
+      "skills": [
+        "."
+      ],
+      "description": "Meditation: breath, body scan, metta, guided scripts, habit building, trauma-sensitive options.",
+      "category": "health"
+    },
+    {
+      "name": "rental-lease-review",
+      "source": "./skills/rental-lease-review",
+      "skills": [
+        "."
+      ],
+      "description": "Review residential leases: deposits, fees, repairs, entry, break clauses, red flags, questions to ask.",
+      "category": "legal"
+    },
+    {
+      "name": "knitting-crochet",
+      "source": "./skills/knitting-crochet",
+      "skills": [
+        "."
+      ],
+      "description": "Knitting and crochet: patterns, US/UK terms, gauge, fixing mistakes, sizing, yarn substitution.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "aquarium-fishkeeping",
+      "source": "./skills/aquarium-fishkeeping",
+      "skills": [
+        "."
+      ],
+      "description": "Freshwater aquariums: nitrogen cycle, testing, stocking, quarantine, maintenance, troubleshooting.",
+      "category": "lifestyle"
     }
   ]
 }

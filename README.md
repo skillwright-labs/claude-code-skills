@@ -188,6 +188,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [hiking-camping-trips](skills/hiking-camping-trips) | Hikes and camping: route timing, packing lists, safety |
 | [used-car-buying](skills/used-car-buying) | Used car buying: checks, inspection, out-the-door price, scams |
 | [running-training](skills/running-training) | Running plans 5K to marathon, pacing, fuelling, injury signs |
+| [meditation-mindfulness](skills/meditation-mindfulness) | Meditation: guided scripts, habits, stuck points, safety notes |
+| [rental-lease-review](skills/rental-lease-review) | Lease review: key terms, red-flag clauses, move-in checklist |
+| [knitting-crochet](skills/knitting-crochet) | Knit/crochet: decode patterns, fix mistakes, resize, swap yarn |
+| [aquarium-fishkeeping](skills/aquarium-fishkeeping) | Aquariums: cycling, stocking, water tests, sick fish |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
