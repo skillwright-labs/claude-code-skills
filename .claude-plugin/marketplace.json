@@ -2256,6 +2256,42 @@
       ],
       "description": "PyTorch: data loaders, training loops, loss inputs, AMP, torch.compile, fine-tuning, checkpoints, OOM and NaN fixes.",
       "category": "data"
+    },
+    {
+      "name": "houseplant-care",
+      "source": "./skills/houseplant-care",
+      "skills": [
+        "."
+      ],
+      "description": "Houseplants: light by window, watering by soil check, mixes and repotting, symptom diagnosis, pests, propagation, pet safety.",
+      "category": "home"
+    },
+    {
+      "name": "backyard-chickens",
+      "source": "./skills/backyard-chickens",
+      "skills": [
+        "."
+      ],
+      "description": "Backyard chickens: local rules, breeds, brooder safety, predator-proof coops, feed by age, eggs, health and biosecurity.",
+      "category": "home"
+    },
+    {
+      "name": "beekeeping-basics",
+      "source": "./skills/beekeeping-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Beekeeping: siting and allergy plan, hive types, nucs vs packages, inspections, swarms, Varroa monitoring, harvest.",
+      "category": "home"
+    },
+    {
+      "name": "adhd-productivity-strategies",
+      "source": "./skills/adhd-productivity-strategies",
+      "skills": [
+        "."
+      ],
+      "description": "ADHD-friendly systems: externalized lists, tiny first steps, time blindness tools, body doubling, routines, accommodations.",
+      "category": "productivity"
     }
   ]
 }

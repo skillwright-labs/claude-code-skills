@@ -188,6 +188,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [remote-team-management](skills/remote-team-management) | Remote/hybrid team norms and rituals |
 | [workplace-conflict](skills/workplace-conflict) | Workplace conflict: hard conversations, HR or not |
 | [salary-negotiation](skills/salary-negotiation) | Negotiate offers, raises and equity |
+| [adhd-productivity-strategies](skills/adhd-productivity-strategies) | ADHD-friendly focus and follow-through |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -283,6 +284,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [caregiving-aging-parents](skills/caregiving-aging-parents) | Caring for aging parents: options, costs, burnout |
 | [relationship-communication](skills/relationship-communication) | Couples communication and conflict |
 | [co-parenting-after-divorce](skills/co-parenting-after-divorce) | Co-parenting plans, schedules, messages |
+| [houseplant-care](skills/houseplant-care) | Houseplant care and rescue |
+| [backyard-chickens](skills/backyard-chickens) | Backyard chickens: coop, feed, health |
+| [beekeeping-basics](skills/beekeeping-basics) | Beekeeping: inspections, mites, harvest |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
