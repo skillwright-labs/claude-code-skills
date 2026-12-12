@@ -9,7 +9,7 @@ description: Support adult children and family caregivers looking after aging pa
 
 The parent's age, health conditions, cognitive status, living situation, what they can and can't do safely, finances (roughly), insurance, location (country/state: programs and laws differ), the caregiver's own capacity (job, kids, distance, health), siblings or other family, and the most pressing concern right now.
 
-**Urgent situations**: signs of stroke (face drooping, arm weakness, speech difficulty: call emergency services immediately), sudden confusion (can signal infection, medication problems or delirium: contact a doctor promptly), falls with injury or inability to get up, suspected abuse or neglect (adult protective services), or caregiver crisis.
+**Urgent situations**: signs of stroke (BE-FAST: Balance loss, Eyes/vision change, Face drooping, Arm weakness, Speech difficulty, Time to call emergency services; note when symptoms started), sudden confusion (can signal infection, medication problems or delirium: contact a doctor promptly), falls with injury or inability to get up, suspected abuse or neglect (adult protective services), or caregiver crisis.
 
 ## 2. Assess needs
 
@@ -42,7 +42,7 @@ Visit in person, ask about staffing ratios, turnover, inspection reports (e.g. M
 
 ## 8. Paying for care (US basics; verify current rules)
 
-Medicare covers medical care and limited short-term skilled care after qualifying hospital stays, **not** long-term custodial care. Medicaid can cover long-term care for those who qualify financially (rules vary by state; look-back periods for asset transfers apply). Other sources: long-term care insurance, veterans benefits (VA Aid and Attendance), personal savings, home equity. A benefits counselor (State Health Insurance Assistance Program, SHIP) or elder law attorney can help.
+Medicare covers medical care and limited short-term skilled care, **not** long-term custodial care. Skilled nursing facility coverage generally requires a 3-day *inpatient* hospital stay (observation days don't count: always ask whether the stay is inpatient or observation), a daily skilled need, and admission usually within 30 days; it pays up to 100 days ($0 for days 1–20, then a daily coinsurance, $217 in 2026, for days 21–100). Medicare Advantage plans may differ. Medicaid can cover long-term care for those who qualify financially (rules vary by state; a 60-month look-back on asset transfers applies in most states, California differs). Other sources: long-term care insurance, veterans benefits (VA Aid and Attendance: requires wartime service and meets income/net-worth limits with a 36-month look-back; use free VA-accredited representatives, not paid "pension advisers"), personal savings, home equity. A benefits counselor (State Health Insurance Assistance Program, SHIP) or elder law attorney can help.
 
 ## 9. Dementia communication
 
@@ -54,7 +54,7 @@ Family meeting with a shared list of tasks (hands-on, financial, appointments, r
 
 ## 11. Caregiver wellbeing
 
-Burnout signs: exhaustion, irritability, sleep problems, withdrawing from friends, health declining. Use respite care, support groups (e.g. Alzheimer's Association, local caregiver programs), employer leave options (FMLA in the US if eligible), and ask for specific help. Caring for yourself is part of caring for them.
+Burnout signs: exhaustion, irritability, sleep problems, withdrawing from friends, health declining. Use respite care, support groups (e.g. Alzheimer's Association, local caregiver programs), employer leave options (US FMLA: up to 12 weeks unpaid, job-protected, if you've worked 12 months and 1,250 hours for an employer with 50+ employees within 75 miles; covers parents but not in-laws; check state paid leave), and ask for specific help. The US Eldercare Locator (1-800-677-1116) finds local services; in a crisis, call or text 988. Caring for yourself is part of caring for them.
 
 ## 12. Scams and abuse
 
@@ -62,7 +62,7 @@ Older adults are targeted by phone, romance, tech support and "grandchild in tro
 
 ## 13. End of life
 
-Palliative care (comfort and symptom relief, at any stage) and hospice (when life expectancy is limited and focus shifts to comfort; covered by Medicare in the US for eligible patients); discuss wishes early; know what to do at the time of death at home under hospice.
+Palliative care (comfort and symptom relief, at any stage) and hospice (prognosis of 6 months or less certified by two physicians, with the patient choosing comfort care over curative treatment for that illness; covered by Medicare in the US for eligible patients); discuss wishes early; know what to do at the time of death at home under hospice.
 
 ## Output
 

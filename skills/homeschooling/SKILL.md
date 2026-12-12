@@ -9,7 +9,7 @@ description: Help families plan and run homeschooling, covering legal requiremen
 
 Location (laws differ by country and US state), children's ages and grades, reasons for homeschooling, learning needs and interests, parent availability (working parents?), budget, and whether it's short-term or long-term.
 
-**Legal first**: requirements range from minimal notification to detailed oversight (notice of intent, required subjects, instruction hours, teacher qualifications, portfolios, standardized testing or evaluations). In some countries homeschooling is heavily restricted or not allowed. Check the state department of education or official government guidance, and reputable homeschool organizations for summaries; formally withdraw from school according to local rules to avoid truancy issues.
+**Legal first**: requirements range from minimal notification to detailed oversight (notice of intent, required subjects, instruction hours, teacher qualifications, portfolios, standardized testing or evaluations). In some countries homeschooling is heavily restricted or not allowed (e.g. generally illegal in Germany, very restricted in Sweden, prior authorization required in France since 2022). Check the state department of education or official government guidance, and reputable homeschool organizations for summaries; formally withdraw from school according to local rules to avoid truancy issues. State education savings accounts or school-choice funds can change a family's legal status or obligations: check before accepting them.
 
 ## 2. Is it a good fit?
 
@@ -44,11 +44,11 @@ Co-ops (shared teaching and group classes), sports teams, scouts, library progra
 
 ## 8. Special educational needs
 
-Tailor pacing and methods, use multisensory approaches; in the US, public schools may still be required to evaluate (child find) and, depending on state, may offer some services to homeschooled students; specialists (tutors, therapists) can support.
+Tailor pacing and methods, use multisensory approaches; in the US, public schools may still be required to evaluate (child find) and, depending on state, may offer some services to homeschooled students (there's no individual right to IEP services, and withdrawing from public school typically ends the current IEP); specialists (tutors, therapists) can support.
 
 ## 9. High school
 
-Plan courses by credit (typical college-prep: 4 English, 3–4 math, 3–4 science, 3–4 social studies, 2+ foreign language, arts, PE), keep course descriptions and grading criteria, create a transcript, consider dual enrollment at community colleges, AP or CLEP exams, SAT/ACT where useful, and check target colleges' homeschool admissions requirements early.
+Plan courses by credit (typical college-prep: 4 English, 3–4 math, 3–4 science, 3–4 social studies, 2+ foreign language, arts, PE), keep course descriptions and grading criteria, create a transcript, consider dual enrollment at community colleges (check costs and age limits; grades go on a permanent college transcript), AP or CLEP exams, SAT/ACT where useful, and check target colleges' homeschool admissions requirements early.
 
 ## 10. Working parents
 

@@ -9,11 +9,11 @@ description: Help separated and divorced parents co-parent in children's best in
 
 Children's ages, current arrangement or court order, distance between homes, work schedules, level of conflict with the other parent, specific issue (schedule, communication, holidays, new partner, child struggling), and location (custody law differs by country and state).
 
-Legal questions (custody, support, relocation, modifying orders) need a family lawyer or local legal aid; give general information and questions to ask. **Safety**: if there's domestic violence, abuse, threats or child safety concerns, prioritize safety planning, protective orders and professional legal help; recommend supervised exchanges or visitation where appropriate and domestic violence resources (e.g. National Domestic Violence Hotline in the US, 1-800-799-7233). Standard "co-operative co-parenting" advice may not be safe in these situations.
+Legal questions (custody, support, relocation, modifying orders) need a family lawyer or local legal aid; give general information and questions to ask. **Safety**: if there's domestic violence, abuse, threats or child safety concerns, prioritize safety planning, protective orders and professional legal help; recommend supervised exchanges or visitation where appropriate and domestic violence resources (e.g. National Domestic Violence Hotline in the US, 1-800-799-7233, text START to 88788, thehotline.org). Save abusive messages (screenshots with dates, app records) for a lawyer or court.. Standard "co-operative co-parenting" advice may not be safe in these situations.
 
 ## 2. Telling the children
 
-Tell them together if possible, before one parent moves out, with a simple, honest, age-appropriate explanation without blame: "Mom and Dad have decided to live in two homes. This is a grown-up decision, and it's not because of anything you did. We both love you and that will never change." Explain what will stay the same and what changes (where they'll live, school, pets). Expect questions over time; reassure repeatedly.
+Tell them together if possible and safe, before one parent moves out, with a simple, honest, age-appropriate explanation without blame: "Mom and Dad have decided to live in two homes. This is a grown-up decision, and it's not because of anything you did. We both love you and that will never change." Explain what will stay the same and what changes (where they'll live, school, pets). Expect questions over time; reassure repeatedly.
 
 ## 3. Keep children out of the middle
 
@@ -21,7 +21,7 @@ Never use children as messengers, spies or confidants; don't criticize the other
 
 ## 4. Parenting plans and schedules
 
-Common schedules for roughly equal time: alternating weeks (fewer transitions; long gaps for young kids), 2-2-3 (frequent contact; many transitions), 2-2-5-5 (consistent weekdays). Very young children often benefit from more frequent, shorter contact with both parents; teens need input into schedules. Long distance: school-year primary residence with extended summer and holiday time, video calls, shared travel costs. A written plan covers: schedule, holidays and birthdays, vacations, transportation and exchange logistics, decision-making (education, health, religion), communication methods, travel consent, introducing new partners, and how disputes are resolved (e.g. mediation before court).
+Common schedules for roughly equal time: alternating weeks (fewer transitions; long gaps for young kids), 2-2-3 (frequent contact; many transitions), 2-2-5-5 (consistent weekdays). Very young children often benefit from more frequent, shorter contact with both parents; teens need input into schedules. Long distance: school-year primary residence with extended summer and holiday time, video calls, shared travel costs. Relocating with a child usually requires notice to the other parent or court approval. A written plan covers: schedule, holidays and birthdays, vacations, transportation and exchange logistics, decision-making (education, health, religion), communication methods, travel consent, introducing new partners, and how disputes are resolved (e.g. mediation before court, unless there is domestic violence; many states exempt survivors from mandatory mediation).
 
 ## 5. Transitions and holidays
 
@@ -29,7 +29,7 @@ Predictable exchange times, calm and short handoffs (school pickup can avoid fac
 
 ## 6. Communication with the other parent
 
-Business-like and child-focused: brief, informative, friendly, firm (**BIFF** response method for hostile messages). Use written channels (email or co-parenting apps like OurFamilyWizard, TalkingParents, AppClose) for scheduling and records; respond within agreed timeframes; don't argue about the past. Example: "Hi Sam, Maya's dentist appointment is moved to Thursday 4 pm. I can take her; let me know if you'd prefer to. Thanks."
+Business-like and child-focused: brief, informative, friendly, firm (**BIFF** response method for hostile messages, from Bill Eddy of the High Conflict Institute). Use written channels (email or co-parenting apps like OurFamilyWizard, TalkingParents, AppClose; OurFamilyWizard is paid and often court-ordered, the others have free tiers) for scheduling and records; respond within agreed timeframes; don't argue about the past. Example: "Hi Sam, Maya's dentist appointment is moved to Thursday 4 pm. I can take her; let me know if you'd prefer to. Thanks."
 
 ## 7. Parallel parenting (high conflict)
 

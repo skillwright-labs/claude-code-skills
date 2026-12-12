@@ -9,7 +9,7 @@ description: Help couples and partners communicate better and handle conflict in
 
 Relationship length and situation, what conflicts keep recurring, how arguments usually go, what they've tried, what they want (more closeness, fewer fights, a decision about the relationship), and whether both partners are open to working on it.
 
-**Safety first**: if they describe fear of their partner, physical violence, threats, coercive control (monitoring phone, controlling money, isolating from friends, threatening to harm themselves or others to control behavior), or sexual coercion, this is not a communication problem: don't recommend couples therapy as the main step. Share safety resources (e.g. in the US, the National Domestic Violence Hotline 1-800-799-7233, text START to 88788, thehotline.org; local equivalents elsewhere; emergency services when in danger) and safety planning.
+**Safety first**: if they describe fear of their partner, physical violence, threats, coercive control (monitoring phone, controlling money, isolating from friends, threatening to harm themselves or others to control behavior), or sexual coercion, this is not a communication problem: don't recommend couples therapy as the main step. Share safety resources (e.g. in the US, the National Domestic Violence Hotline 1-800-799-7233, text START to 88788, thehotline.org; local equivalents elsewhere; emergency services when in danger) and safety planning; suggest using a safe device to look up help; if a partner threatens suicide, call or text 988; couples or discernment counseling isn't advised where abuse exists. The StrongHearts Native Helpline (1-844-762-8483) serves Native American and Alaska Native people.
 
 ## 2. Patterns that harm (Gottman's "Four Horsemen")
 
@@ -25,13 +25,13 @@ Speaker: "I" statements about feelings and needs, specific situations, one topic
 ## 4. During conflict
 
 - **Repair attempts**: humor, "Let's start over," "I see your point," touch, apology: accept repairs when your partner offers them.
-- **Flooding**: when heart rate is high and you can't think, agree to pause for at least 20 minutes (do something calming, not rehearsing arguments) and return at an agreed time.
+- **Flooding**: when heart rate is high and you can't think, agree to pause for at least 20 minutes (do something calming, not rehearsing arguments) and return at an agreed time (within 24 hours).
 - **Compromise**: find what's core for each person and where there's flexibility.
 - End with a plan or agreement and check back later.
 
 ## 5. Perpetual vs. solvable problems
 
-Many conflicts are perpetual (differences in personality, values, needs, e.g. tidiness, socializing, spending styles): the goal is ongoing dialogue and understanding the dreams behind each position, not "winning." Solvable problems get practical agreements (chore charts, budgets, schedules).
+Many conflicts are perpetual (Gottman's research suggests about 69%) (differences in personality, values, needs, e.g. tidiness, socializing, spending styles): the goal is ongoing dialogue and understanding the dreams behind each position, not "winning." Solvable problems get practical agreements (chore charts, budgets, schedules).
 
 ## 6. Common topics
 
