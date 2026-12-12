@@ -204,6 +204,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [workplace-conflict](skills/workplace-conflict) | Workplace conflict: hard conversations, HR or not |
 | [salary-negotiation](skills/salary-negotiation) | Negotiate offers, raises and equity |
 | [adhd-productivity-strategies](skills/adhd-productivity-strategies) | ADHD-friendly focus and follow-through |
+| [product-management](skills/product-management) | PM discovery, roadmaps and interviews |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -238,6 +239,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [korean-learning](skills/korean-learning) | Korean tutor: Hangul, grammar, TOPIK |
 | [english-learning](skills/english-learning) | English tutor for any level |
 | [ielts-toefl-prep](skills/ielts-toefl-prep) | IELTS/TOEFL coach with graded essays |
+| [sat-act-prep](skills/sat-act-prep) | SAT/ACT coach with study plans |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -314,6 +316,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [diabetes-self-management](skills/diabetes-self-management) | Type 2 diabetes day-to-day self-care |
 | [nutrition-basics](skills/nutrition-basics) | Evidence-based eating, no fad diets |
 | [weight-loss-sustainable](skills/weight-loss-sustainable) | Lose weight safely and keep it off |
+| [crypto-basics](skills/crypto-basics) | Crypto explained, scams avoided |
+| [apartment-hunting](skills/apartment-hunting) | Find a rental and avoid scams |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

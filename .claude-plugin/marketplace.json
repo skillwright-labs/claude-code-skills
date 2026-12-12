@@ -2472,6 +2472,42 @@
       ],
       "description": "IELTS, TOEFL, Duolingo and PTE prep: choosing a test, formats, graded essays, speaking practice, question strategies, study plan.",
       "category": "education"
+    },
+    {
+      "name": "sat-act-prep",
+      "source": "./skills/sat-act-prep",
+      "skills": [
+        "."
+      ],
+      "description": "SAT and ACT prep: digital SAT and enhanced ACT formats, choosing a test, Desmos, grammar rules, math, error logs, study plans.",
+      "category": "education"
+    },
+    {
+      "name": "product-management",
+      "source": "./skills/product-management",
+      "skills": [
+        "."
+      ],
+      "description": "Product management coach: discovery, metrics and OKRs, prioritization, roadmaps, specs, experiments, launches, PM interviews.",
+      "category": "career"
+    },
+    {
+      "name": "crypto-basics",
+      "source": "./skills/crypto-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Crypto basics, safety first: how it works, wallets and seed phrases, scams and what to do if scammed, risks, US taxes.",
+      "category": "finance"
+    },
+    {
+      "name": "apartment-hunting",
+      "source": "./skills/apartment-hunting",
+      "skills": [
+        "."
+      ],
+      "description": "Apartment hunting: budget and upfront costs, rental scams, viewing checklist, landlord questions, applications, fair housing.",
+      "category": "home"
     }
   ]
 }
