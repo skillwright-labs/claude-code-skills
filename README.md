@@ -60,6 +60,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [wordpress-sites](skills/wordpress-sites) | WordPress: block/child themes, plugins, speed, security, fixing errors |
 | [technical-documentation](skills/technical-documentation) | Docs: READMEs, tutorials, API references, runbooks, Diátaxis |
 | [data-visualization](skills/data-visualization) | Right chart for the question, honest scales, matplotlib/Plotly/D3, dashboards |
+| [chrome-extension-development](skills/chrome-extension-development) | Chrome MV3 extensions: service workers, messaging, permissions, Web Store |
+| [unity-game-development](skills/unity-game-development) | Unity C#: lifecycle, input, physics, ScriptableObjects, common errors, builds |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -99,6 +101,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [book-writing](skills/book-writing) | Novels, memoir and nonfiction: outlines, scene structure, revision, query letters |
 | [medical-school-study](skills/medical-school-study) | USMLE/COMLEX study: mechanisms, original vignettes, Anki cards, schedules |
 | [economics-analysis](skills/economics-analysis) | Economics: models, FRED/World Bank data, econometrics (FE, IV, DiD, RD) |
+| [language-learning](skills/language-learning) | Language tutor: level check, plans, conversation with corrections, Anki |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -109,6 +112,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [personal-budgeting](skills/personal-budgeting) | Budget from a bank CSV, 50/30/20 or zero-based, debt avalanche vs snowball |
 | [podcast-production](skills/podcast-production) | Podcasts: episode prep, budget recording, editing chain, loudness, publishing |
 | [tax-document-organizer](skills/tax-document-organizer) | Tax-season document checklist, expense categories, accountant summary |
+| [personal-cybersecurity](skills/personal-cybersecurity) | Passwords, MFA/passkeys, phishing, home Wi-Fi, backups, what to do if hacked |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

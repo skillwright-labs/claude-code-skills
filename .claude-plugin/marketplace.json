@@ -690,6 +690,42 @@
       ],
       "description": "Organize tax records for an accountant: checklists, expense categories, summaries.",
       "category": "lifestyle"
+    },
+    {
+      "name": "chrome-extension-development",
+      "source": "./skills/chrome-extension-development",
+      "skills": [
+        "."
+      ],
+      "description": "Manifest V3 extensions: service workers, content scripts, messaging, Web Store review.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "unity-game-development",
+      "source": "./skills/unity-game-development",
+      "skills": [
+        "."
+      ],
+      "description": "Unity C#: lifecycle, Input System, physics, ScriptableObjects, profiling, builds.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "language-learning",
+      "source": "./skills/language-learning",
+      "skills": [
+        "."
+      ],
+      "description": "Language tutor: CEFR level, study plan, conversation with corrections, Anki cards.",
+      "category": "education"
+    },
+    {
+      "name": "personal-cybersecurity",
+      "source": "./skills/personal-cybersecurity",
+      "skills": [
+        "."
+      ],
+      "description": "Protect accounts and devices: passwords, MFA/passkeys, phishing, backups, after a hack.",
+      "category": "lifestyle"
     }
   ]
 }
