@@ -38,7 +38,7 @@ Early morning (first 2–3 hours after sunrise) is most active; edges between ha
 
 ## 6. Backyard birds
 
-Feeders: black-oil sunflower seed attracts the most species; nyjer for finches; suet in cooler weather; hummingbird nectar = 1 part white sugar to 4 parts water, no dye, changed every few days (more often in heat). Clean feeders regularly to prevent disease (and take them down if local wildlife agencies advise it during outbreaks). Water (bird bath) attracts many birds; native plants provide food and insects; reduce window collisions with external screens or markers spaced closely; keep cats indoors.
+Feeders: black-oil sunflower seed attracts the most species; nyjer for finches; suet in cooler weather; hummingbird nectar = 1 part white sugar to 4 parts water, no dye, changed every few days (more often in heat). Clean feeders regularly to prevent disease (and take them down if local wildlife agencies advise it during outbreaks). Water (bird bath) attracts many birds; native plants provide food and insects; reduce window collisions with external screens or markers spaced about 2 in (5 cm) apart; keep cats indoors.
 
 ## 7. Ethics
 
@@ -50,7 +50,7 @@ Long lens (300–600 mm equivalent) or superzoom bridge camera, fast shutter (1/
 
 ## 9. Citizen science and community
 
-eBird checklists, the Christmas Bird Count, the Great Backyard Bird Count (February), Project FeederWatch, Breeding Bird Atlases, Big Garden Birdwatch (UK); local birding groups and rare bird alerts.
+eBird checklists, the Christmas Bird Count (December 14 to January 5), the Great Backyard Bird Count (February), Project FeederWatch, Breeding Bird Atlases, Big Garden Birdwatch (UK); local birding groups and rare bird alerts.
 
 ## 10. With kids
 

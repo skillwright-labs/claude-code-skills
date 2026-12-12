@@ -13,14 +13,15 @@ Rules change and differ by country: give the general framework and point to the 
 
 ## 2. United States (overview)
 
-- **Recreational**: pass the free TRUST (The Recreational UAS Safety Test) and carry the certificate; register drones over 250 g (or any drone with Remote ID broadcast used under Part 107) with FAADroneZone and mark the registration number on it; fly at or below 400 ft above ground in uncontrolled (Class G) airspace or get authorization in controlled airspace via LAANC (apps such as those listed by the FAA) at approved recreational sites/altitudes; keep visual line of sight; don't fly over people or moving vehicles in ways the rules prohibit; yield to manned aircraft; follow community-based organization safety guidelines.
+- **Recreational**: pass the free TRUST (The Recreational UAS Safety Test) and carry the certificate; register drones over 250 g with FAADroneZone (under Part 107 every drone must be registered, whatever its weight) and mark the registration number on it; fly at or below 400 ft above ground in uncontrolled (Class G) airspace or get authorization in controlled airspace via LAANC (FAA-approved apps) up to the facility-map altitude, or fly at FAA-recognized fixed sites; keep visual line of sight; don't fly over people or moving vehicles in ways the rules prohibit; yield to manned aircraft; follow community-based organization safety guidelines.
 - **Remote ID**: required for registered drones (built-in Remote ID or a broadcast module) unless flying at an FAA-recognized identification area (FRIA).
+- **Night**: recreational night flights need anti-collision lights visible for 3 statute miles.
 - **Commercial**: Part 107 Remote Pilot Certificate (knowledge test at a testing center, recurrent online training every 24 months).
-- **No-fly / restricted**: airports (controlled airspace), stadiums during events, national parks (drones banned in most NPS areas), military bases, wildfires (never: it grounds firefighting aircraft), and Temporary Flight Restrictions (TFRs) for VIP movements, disasters and events: check an app (B4UFLY-approved apps) before every flight.
+- **No-fly / restricted**: airports (controlled airspace), stadiums during events, national parks (launching or landing on any NPS-managed land or water is prohibited without a special permit), military bases, wildfires (never: it grounds firefighting aircraft), and Temporary Flight Restrictions (TFRs) for VIP movements, disasters and events: check an app (B4UFLY-approved apps) before every flight.
 
 ## 3. UK and EU (overview)
 
-- **UK**: register with the CAA: Operator ID for the person responsible (needed for drones 100 g and over, or with a camera unless it's a toy), Flyer ID (free online test) to fly drones 100 g and over; label drones with the Operator ID; 120 m (400 ft) max height; keep away from airports' flight restriction zones (check apps such as Drone Assist/NATS maps); class marks (UK0–UK6) and transitional rules apply depending on drone and date.
+- **UK**: register with the CAA: Operator ID for the person responsible (since 1 January 2026: drones 250 g or more, or 100 g or more with a camera), Flyer ID (free online test) to fly drones 100 g and over; label drones with the Operator ID; 120 m (400 ft) max height; keep away from airports' flight restriction zones (check the CAA's airspace guidance and NATS sources; some third-party apps have shown out-of-date zones); class marks (UK0–UK6) and transitional rules apply depending on drone and date; UK1–UK3 class drones need Remote ID now, and UK0 drones of 100 g or more with a camera need it from 1 January 2028.
 - **EU**: register as an operator with your national aviation authority (needed for drones with cameras unless toys, or over 250 g), complete online training for the open category (A1/A3; A2 certificate for some heavier drones near people), drones with C0–C4 class labels determine subcategories, 120 m max height, geographical zones set by each country.
 
 ## 4. Choosing a first drone
@@ -41,7 +42,7 @@ Practice in an open field at low altitude: hovering, orbiting a point, flying sq
 
 ## 7. Batteries (LiPo / Li-ion) safety
 
-Charge on a non-flammable surface and don't leave charging unattended; let hot batteries cool before charging; store at storage charge (~50–60%, many smart batteries do this automatically); don't use swollen or damaged batteries (dispose at battery recycling); follow airline rules for travel (carry-on only, terminals protected, Wh limits).
+Charge on a non-flammable surface and don't leave charging unattended; let hot batteries cool before charging; store at storage charge (~50–60%, many smart batteries do this automatically); don't use swollen or damaged batteries (dispose at battery recycling); follow airline rules for travel (spare batteries in carry-on only with terminals protected; up to 100 Wh allowed; 101–160 Wh needs airline approval, maximum two spares; over 160 Wh not allowed).
 
 ## 8. Photography and video
 
@@ -53,7 +54,7 @@ Don't hover over private property or film people without consent where that's un
 
 ## 10. Crashes and flyaways
 
-If signal is lost, the drone should return home (if set up properly); if it crashes, note the last GPS location in the app (find-my-drone features); report accidents if required (e.g. in the US to the FAA within 10 days for serious injury or significant property damage under Part 107). Check for damage before flying again; replace damaged props and batteries.
+If signal is lost, the drone should return home (if set up properly); if it crashes, note the last GPS location in the app (find-my-drone features); report accidents if required (e.g. under Part 107 in the US, report to the FAA within 10 calendar days if there is serious injury, loss of consciousness, or more than $500 of damage to property other than the drone). Check for damage before flying again; replace damaged props and batteries.
 
 ## Output
 

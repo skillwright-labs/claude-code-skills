@@ -55,7 +55,7 @@ Life jackets on boats (and for kids near water), tell someone where you're going
 
 ## 11. Next steps
 
-Fly fishing (casting lessons pay off), saltwater (surf, pier, inshore: corrosion-resistant gear, rinse after use, separate saltwater licenses in many places), ice fishing (ice thickness safety: check local guidance; clear ice of at least 4 inches is a common minimum for walking, more for vehicles), kayak fishing.
+Fly fishing (casting lessons pay off), saltwater (surf, pier, inshore: corrosion-resistant gear, rinse after use, separate saltwater licenses in many places), ice fishing (ice safety: check local guidance; common minimums for new, clear ice are 4 inches for walking, about 5–7 inches for snowmobiles and 8–12 inches for cars; white or snow ice is roughly half as strong; avoid ice over moving water; carry ice picks, test ahead with a spud bar, never go alone), kayak fishing.
 
 ## Output
 

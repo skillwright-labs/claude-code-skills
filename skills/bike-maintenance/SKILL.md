@@ -19,7 +19,7 @@ Brakes are the critical system: if braking is weak, spongy or noisy in a new way
 
 ## 4. Tires and flats
 
-Pressure depends on tire width, rider weight and surface: wider tires run lower (e.g. road 28 mm ~70–90 psi, gravel 40 mm ~30–45 psi, MTB ~20–30 psi; use a tire pressure calculator from a tire maker). Never exceed the max on the tire or rim (hookless rims have lower limits, typically 72.5 psi / 5 bar).
+Pressure depends on tire width, rider weight and surface: wider tires run lower (e.g. road 28 mm ~60–80 psi, gravel 40 mm ~30–45 psi, MTB ~20–30 psi; use a tire pressure calculator from a tire maker). Never exceed the max on the tire or rim (hookless rims have lower limits, typically 72.5 psi / 5 bar): use the lower of the two, and hookless rims need tires approved for them.
 
 Flat repair: remove wheel, unseat tire with levers, remove tube, **find the cause** (run fingers carefully inside the tire for glass/wire; check rim tape), patch or replace, put a little air in the tube, install, check the tube isn't pinched under the bead, inflate. Tubeless: sealant usually seals small holes; plugs for bigger ones; refresh sealant every few months.
 
@@ -29,7 +29,7 @@ Clean and lube regularly (wipe the chain, apply lube to the rollers, let it soak
 
 ## 6. Shifting adjustment (rear derailleur)
 
-1. Check the derailleur hanger is straight (bent hangers cause most "can't adjust" problems; a shop can check with an alignment tool). Many new bikes use SRAM's UDH (universal derailleur hanger); some SRAM Transmission derailleurs mount directly and have no limit screws: follow the manufacturer's setup guide for those.
+1. Check the derailleur hanger is straight (bent hangers cause most "can't adjust" problems; a shop can check with an alignment tool). Many new bikes use SRAM's UDH (universal derailleur hanger). SRAM Transmission (T-Type) derailleurs are electronic (AXS), mount directly to the UDH without a hanger, and have no limit screws, B-screw or barrel adjuster: set them up with SRAM's Setup Key and guide; steps 2–4 don't apply.
 2. Limit screws (H and L) stop the chain going off the smallest/largest cogs.
 3. Cable tension with the barrel adjuster: if it's slow to shift to bigger cogs, add tension (turn the adjuster counterclockwise, i.e. out); slow to smaller cogs, reduce tension. Quarter turns at a time.
 4. B-tension sets the gap between top pulley and the largest cog.
@@ -39,7 +39,7 @@ Electronic groups (Di2, AXS) use their own adjustment modes or apps.
 
 - **Rim brakes**: pads aligned to the rim (not touching the tire), toe-in slightly, cable tension via barrel adjuster, replace pads when grooves are gone; clean rims.
 - **Mechanical disc**: adjust pad position with the pad knobs/caliper alignment.
-- **Hydraulic disc**: center the caliper (loosen bolts, squeeze lever, tighten), replace pads when the friction material is ~0.5 mm left (check manufacturer spec; including backing plate, ~3 mm total is a common replacement point); spongy lever means air: bleed with the correct fluid (**mineral oil vs. DOT fluid are not interchangeable** and will ruin seals). Never get oil or lube on rotors or pads; contaminated pads are usually replaced, rotors cleaned with isopropyl alcohol. New pads need bedding in.
+- **Hydraulic disc**: center the caliper (loosen bolts, squeeze lever, tighten), replace pads when the friction material is ~0.5 mm left (check manufacturer spec; including backing plate, ~3 mm total is a common replacement point); spongy lever means air: bleed with the correct fluid (**mineral oil vs. DOT fluid are not interchangeable** and will ruin seals). Never get oil or lube on rotors or pads; contaminated pads are usually replaced, rotors cleaned with isopropyl alcohol. New pads need bedding in. Replace rotors below their minimum thickness (often about 1.5 mm, stamped on the rotor); on rim brakes, replace the rim when its wear indicator disappears.
 - Squealing: contamination, glazed pads, loose rotor bolts, misalignment.
 
 ## 8. Noises
@@ -52,7 +52,7 @@ Saddle height: with the heel on the pedal at the bottom of the stroke, the leg s
 
 ## 10. E-bikes
 
-Keep battery charged between ~20–80% for storage, avoid extreme temperatures, use only the manufacturer's charger, don't pressure-wash motors or connectors, have electrical issues handled by authorized dealers, and expect faster chain and brake wear (heavier bike, more torque). Damaged batteries are a fire risk: don't charge them.
+Store the battery at ~30–60% charge at room temperature, don't charge it below 0°C (32°F), charge on a hard surface away from exits and not unattended or overnight, use only certified batteries (e.g. UL 2849 in the US), never aftermarket or rebuilt packs, use only the manufacturer's charger, don't pressure-wash motors or connectors, have electrical issues handled by authorized dealers, and expect faster chain and brake wear (heavier bike, more torque). Damaged batteries are a fire risk: don't charge them.
 
 ## 11. Tools and schedule
 
