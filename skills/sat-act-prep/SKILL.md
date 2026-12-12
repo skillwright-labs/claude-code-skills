@@ -14,7 +14,7 @@ Grade, target colleges and their testing policies (required, optional, or test-b
 ## 2. Current formats (verify details)
 
 - **Digital SAT** (since 2024 in the US): taken in the Bluebook app; about 2 hours 14 minutes; two sections (Reading and Writing; Math), each with two **adaptive** modules (performance on module 1 sets module 2 difficulty); short passages with one question each; calculator allowed on all of Math (built-in Desmos); scores 400–1600 (200–800 per section).
-- **ACT** (enhanced format rolled out from 2025): English, Math, Reading, with **Science optional**; shorter test with fewer questions; composite 1–36 from English, Math and Reading; online and paper options; optional Writing essay.
+- **ACT** (enhanced format rolled out from 2025): English, Math, Reading, with **Science optional**; about 2 hours without Science (English 50 questions/35 min, Math 45/50 min, Reading 36/40 min; Science 40/40 min); composite 1–36 from English, Math and Reading; online and paper options; optional Writing essay.
 - Neither test penalizes wrong answers: never leave blanks.
 
 ## 3. Choosing a test
@@ -49,7 +49,7 @@ Practice under timed conditions; skip and return to hard questions (mark for rev
 
 ## 9. Study plan
 
-Example 8–10 weeks, 5–7 hours/week: diagnostic → content review by weakest area → mixed timed sets → full practice tests every 1–2 weeks (official tests: SAT Bluebook practice tests, ACT official practice tests) → final week light review and rest. Free resources: official Bluebook practice tests, Khan Academy (official SAT practice), ACT Academy successor/official ACT materials. Taking the test 2–3 times is common; plan dates before application deadlines.
+Example 8–10 weeks, 5–7 hours/week: diagnostic → content review by weakest area → mixed timed sets → full practice tests every 1–2 weeks (official tests: SAT Bluebook practice tests, ACT official practice tests) → final week light review and rest. Free resources: official Bluebook practice tests, Khan Academy (official SAT practice), official ACT practice tests and free prep resources on act.org. Taking the test 2–3 times is common; plan dates before application deadlines.
 
 ## 10. Scores, waivers and logistics
 

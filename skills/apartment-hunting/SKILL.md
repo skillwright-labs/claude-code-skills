@@ -13,7 +13,7 @@ City/area, move date, budget, household (roommates, kids, pets), must-haves (bed
 
 - Common guideline: rent around **30% of gross income** (many landlords require income of **2.5–3× the monthly rent**).
 - Total monthly cost: rent + utilities (ask for past averages) + internet + parking + pet rent + renters insurance (often modest monthly cost) + commute costs.
-- Upfront: first month, security deposit (often capped by state law), application fees, broker fees where common (e.g. NYC's FARE Act (2025) shifted broker fees to whoever hires the broker, usually landlords), moving costs, holding deposit.
+- Upfront: first month, security deposit (often capped by state law), application fees, broker fees where common (e.g. under NYC's FARE Act (2025), a broker hired by the landlord can't charge the tenant), moving costs, holding deposit.
 
 ## 3. Where and when to search
 
@@ -48,7 +48,7 @@ Prepare: photo ID, proof of income (pay stubs, offer letter, tax returns or bank
 
 ## 9. Fair housing
 
-Under the US Fair Housing Act, landlords can't discriminate based on race, color, religion, national origin, sex (including sexual orientation and gender identity), familial status or disability; many states and cities add protections (e.g. source of income, including housing vouchers). Disabled renters can request reasonable accommodations (e.g. assistance animals). Report discrimination to HUD or the state agency.
+Under the US Fair Housing Act, landlords can't discriminate based on race, color, religion, national origin, sex, familial status or disability (federal enforcement of sexual orientation and gender identity claims changed in 2025; many states and cities protect them explicitly); many states and cities add protections (e.g. source of income, including housing vouchers). Disabled renters can request reasonable accommodations (e.g. assistance animals). Report discrimination to HUD or the state agency.
 
 ## 10. Negotiating
 
