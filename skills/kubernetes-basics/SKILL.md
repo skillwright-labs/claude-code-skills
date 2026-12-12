@@ -12,6 +12,11 @@ Cluster type (EKS, GKE, AKS, k3s, kind/minikube locally), Kubernetes version (`k
 ## 2. A complete minimal app
 
 ```yaml
+apiVersion: v1
+kind: ConfigMap
+metadata: { name: web-config }
+data: { LOG_LEVEL: info }
+---
 apiVersion: apps/v1
 kind: Deployment
 metadata: { name: web, labels: { app: web } }
@@ -31,7 +36,7 @@ spec:
             limits: { memory: 256Mi }
           readinessProbe: { httpGet: { path: /healthz, port: 8080 }, periodSeconds: 5 }
           livenessProbe: { httpGet: { path: /healthz, port: 8080 }, initialDelaySeconds: 10 }
-          securityContext: { runAsNonRoot: true, allowPrivilegeEscalation: false }
+          securityContext: { runAsNonRoot: true, runAsUser: 10001, allowPrivilegeEscalation: false, capabilities: { drop: [ALL] }, seccompProfile: { type: RuntimeDefault } }
 ---
 apiVersion: v1
 kind: Service
@@ -40,7 +45,7 @@ spec:
   selector: { app: web }
   ports: [{ port: 80, targetPort: 8080 }]
 ```
-Pin image tags (not `latest`). Readiness controls traffic; liveness restarts stuck containers (don't make liveness depend on external services). Set memory limits; CPU limits are optional and can cause throttling.
+The image must be able to run as UID 10001 (with `runAsNonRoot`, a root image is refused at startup); these settings also satisfy the "restricted" Pod Security level. Pin image tags (not `latest`). Readiness controls traffic; liveness restarts stuck containers (don't make liveness depend on external services). Set memory limits; CPU limits are optional and can cause throttling.
 
 ## 3. Config and secrets
 
@@ -48,7 +53,7 @@ ConfigMaps for non-secret config; Secrets for credentials (base64 is encoding, n
 
 ## 4. Exposing apps
 
-Service types: ClusterIP (internal), NodePort, LoadBalancer (cloud LB). HTTP routing via an Ingress with an installed controller, or the Gateway API (Gateway + HTTPRoute), which is the successor model; check what the cluster supports. TLS with cert-manager.
+Service types: ClusterIP (internal), NodePort, LoadBalancer (cloud LB). HTTP routing via an Ingress with an installed controller, or the Gateway API (Gateway + HTTPRoute), which is the successor model; check what the cluster supports. The Ingress API is frozen (not removed), and the community ingress-nginx controller has been retired, so plan new work on a maintained controller or the Gateway API. TLS with cert-manager.
 
 ## 5. Debugging
 
@@ -56,15 +61,16 @@ Service types: ClusterIP (internal), NodePort, LoadBalancer (cloud LB). HTTP rou
 kubectl get pods -n <ns> -o wide
 kubectl describe pod <pod> -n <ns>        # events at the bottom
 kubectl logs <pod> -n <ns> [-c container] [--previous]
-kubectl get events -n <ns> --sort-by=.lastTimestamp
+kubectl events -n <ns>                    # sorted; or kubectl get events --sort-by=.metadata.creationTimestamp
 kubectl exec -it <pod> -n <ns> -- sh
 kubectl port-forward svc/web 8080:80 -n <ns>
 ```
 - **Pending**: insufficient CPU/memory for requests, node selectors/taints, unbound PersistentVolumeClaims.
 - **ImagePullBackOff**: wrong image name/tag, private registry without `imagePullSecrets`, wrong architecture.
+- **CreateContainerConfigError**: a referenced ConfigMap/Secret or key is missing, or `runAsNonRoot` with an image that runs as root.
 - **CrashLoopBackOff**: app exits; check `logs --previous`, missing env/config, failing liveness probe, wrong command.
 - **OOMKilled**: raise memory limit or fix the leak.
-- Service not reachable: selector labels don't match pod labels (`kubectl get endpointslices`), wrong `targetPort`, readiness failing.
+- Service not reachable: selector labels don't match pod labels (`kubectl get endpointslices -n <ns> -l kubernetes.io/service-name=web`), wrong `targetPort`, readiness failing.
 
 ## 6. Scaling and rollouts
 

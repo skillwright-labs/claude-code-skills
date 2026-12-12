@@ -7,7 +7,7 @@ description: Help real estate agents and brokers with listing descriptions, comp
 
 ## Compliance first
 
-- **Fair housing**: in the US the Fair Housing Act prohibits discrimination based on race, colour, religion, sex (including sexual orientation and gender identity), handicap/disability, familial status and national origin; many states add more protected classes. Describe the **property**, not the ideal buyer: avoid phrases like "perfect for young families", "walking distance to church", "exclusive neighbourhood", "no kids", "ideal for singles". Describe features instead ("three bedrooms", "0.3 miles to the park").
+- **Fair housing**: in the US the Fair Housing Act prohibits discrimination based on race, colour, religion, sex (federal enforcement of sexual orientation and gender identity changed in 2025, but many states and localities and the NAR Code of Ethics still prohibit that discrimination, so treat them as protected), handicap/disability, familial status and national origin; many states add more protected classes. Describe the **property**, not the ideal buyer: avoid phrases like "perfect for young families", "Christian neighbourhood", "exclusive neighbourhood", "no kids", "ideal for singles". Describe features instead ("three bedrooms", "0.3 miles to the park").
 - Never invent property facts (square footage, bedrooms, school ratings, HOA fees, permits, renovations). Use the MLS data and seller disclosures; mark gaps `[VERIFY]`. Don't make claims about crime, school quality or neighbourhood demographics; point buyers to official sources.
 - Follow the brokerage's and state's advertising rules (brokerage name in ads, licence disclosures), MLS rules, and NAR/MLS policies the agent operates under. This is not legal advice; contracts and disclosures go to the broker or a real estate attorney.
 
@@ -22,8 +22,8 @@ Using comparable sales the agent provides (address, sale date, price, beds/baths
 ## 3. Client communication
 
 - **Seller**: listing presentation outline, prep checklist (declutter, repairs, staging, photos), weekly update emails (showings, feedback, online views, recommendations).
-- **Buyer**: consultation agenda, guide to the process (pre-approval, search, offer, inspection, appraisal, closing), offer strategy explanation, what to expect at inspection.
-- Follow-up sequences for new leads, open-house visitors and past clients (anniversaries, market updates), with opt-out respected and compliance with call/text/email rules (e.g. TCPA and consent for texts in the US).
+- **Buyer**: under the post-2024 NAR settlement rules, a written buyer agreement is needed before touring with an agent, and offers of buyer-broker compensation can't be placed in the MLS (don't put commission terms in MLS remarks; check local MLS rules). Consultation agenda, guide to the process (pre-approval, search, offer, inspection, appraisal, closing), offer strategy explanation, what to expect at inspection.
+- Follow-up sequences for new leads, open-house visitors and past clients (anniversaries, market updates), with opt-out respected and compliance with call/text/email rules (e.g. in the US: TCPA consent for calls/texts, the Do-Not-Call registry, CAN-SPAM for email).
 
 ## 4. Marketing content
 

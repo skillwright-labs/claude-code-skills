@@ -31,8 +31,8 @@ Plan checks for understanding throughout (cold-call with wait time, mini whitebo
 
 - **Content/process/product** options: tiered tasks, scaffolds (sentence starters, graphic organizers, worked examples), extension challenges.
 - **ELL**: visuals, vocabulary pre-teaching, sentence frames, partner talk, home-language support where possible.
-- **IEP/504**: follow each student's documented accommodations (extended time, read-aloud, reduced items, breaks); don't invent or change them; suggest checking with the special education teacher.
-- Universal Design for Learning: multiple means of engagement, representation and expression.
+- **IEP/504**: don't paste student names, IEP/504 documents or grades into AI tools unless the district has approved them (FERPA and local rules); use "Student A" and list only the accommodations. Follow each student's documented accommodations (extended time, read-aloud, reduced items, breaks); don't invent or change them; suggest checking with the special education teacher.
+- Universal Design for Learning: multiple means of engagement, representation, and action and expression (CAST UDL Guidelines 3.0).
 
 ## 5. Materials
 

@@ -11,7 +11,7 @@ Purpose and the feeling or outcome wanted, date (or range) and flexibility, appr
 
 ## 2. Budget
 
-Allocate by category with a 10–15% contingency. Typical big categories: venue, food and drink (often the largest), staffing/vendors (photography, entertainment, AV), décor/rentals, attire, invitations/stationery, transport/accommodation, permits and insurance, gratuities and taxes/service charges (often 20%+ on catering; ask for "all-in" quotes). Track quoted vs. contracted vs. paid, with deposit and balance due dates.
+Allocate by category with a 10–15% contingency. Typical big categories: venue, food and drink (often the largest), staffing/vendors (photography, entertainment, AV), décor/rentals, attire, invitations/stationery, transport/accommodation, permits and insurance, gratuities and taxes/service charges (often 20%+ on catering, commonly 22–26% at US hotels; a service charge isn't always a gratuity, so ask whether it goes to staff, and tax is often charged on it; ask for "all-in" quotes). Track quoted vs. contracted vs. paid, with deposit and balance due dates.
 
 ## 3. Timeline (work backward from the date)
 
@@ -31,7 +31,7 @@ A minute-by-minute schedule for the day: vendor arrivals and setup, key moments 
 
 ## 7. Contingency and safety
 
-Weather backup, vendor no-show plan, extra seating/food buffer, first aid kit and nearest medical facility, emergency exits and capacity limits, a plan for intoxicated guests, lost items, and power/AV failure. For public events: permits, insurance, security and crowd management as required locally.
+Weather backup, vendor no-show plan, extra seating/food buffer, first aid kit and nearest medical facility, emergency exits and capacity limits, a plan for intoxicated guests, lost items, and power/AV failure. For public events: permits, insurance (liquor liability if alcohol is served), security and crowd management as required locally. Ticketed events and fundraisers in the US: show the all-in ticket price up front (FTC fee rule), check state rules before running a raffle (often regulated as gambling), and for charity tickets over $75 that include goods or services (e.g. a dinner), give donors a written statement of the deductible portion.
 
 ## 8. Afterwards
 
