@@ -169,6 +169,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [songwriting](skills/songwriting) | Songwriting: hooks, lyrics, chords, song rights |
 | [math-tutoring](skills/math-tutoring) | Math tutoring: hints first, verified steps, practice sets |
 | [physics-chemistry-tutoring](skills/physics-chemistry-tutoring) | Physics/chem: guided problems, units, sig figs, lab reports |
+| [college-applications](skills/college-applications) | College apps: list, deadlines, essay feedback, aid comparison |
+| [amateur-astronomy](skills/amateur-astronomy) | Astronomy: first telescope, observing lists, solar safety |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -212,6 +214,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [home-repair-diy](skills/home-repair-diy) | Home repair: DIY or pro, common fixes, maintenance checklist |
 | [moving-relocation](skills/moving-relocation) | Moving: timeline, vetting movers, packing, address changes |
 | [wine-pairing](skills/wine-pairing) | Wine: pairings by dish, buying, serving, tasting |
+| [toasts-and-speeches](skills/toasts-and-speeches) | Toasts and speeches: wedding, retirement, awards |
+| [cat-care](skills/cat-care) | Cat care: litter fixes, behaviour, toxins, vet red flags |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

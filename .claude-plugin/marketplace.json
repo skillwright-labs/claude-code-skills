@@ -1617,6 +1617,42 @@
       ],
       "description": "Solidity security-first: OpenZeppelin, CEI, vulnerability checklist, Foundry fuzz/invariant tests.",
       "category": "developer-tools"
+    },
+    {
+      "name": "college-applications",
+      "source": "./skills/college-applications",
+      "skills": [
+        "."
+      ],
+      "description": "College applications: balanced lists, ED/EA timelines, essays in the student's voice, aid and offers.",
+      "category": "education"
+    },
+    {
+      "name": "toasts-and-speeches",
+      "source": "./skills/toasts-and-speeches",
+      "skills": [
+        "."
+      ],
+      "description": "Wedding toasts and occasion speeches: structure, humour that lands, cultural care, cue cards, delivery.",
+      "category": "writing"
+    },
+    {
+      "name": "cat-care",
+      "source": "./skills/cat-care",
+      "skills": [
+        "."
+      ],
+      "description": "Cat care: emergencies and toxins, litter problems, feeding, enrichment, behaviour, preventive and senior care.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "amateur-astronomy",
+      "source": "./skills/amateur-astronomy",
+      "skills": [
+        "."
+      ],
+      "description": "Stargazing: binoculars, choosing a telescope, what to observe, session planning, solar safety, astrophotography.",
+      "category": "education"
     }
   ]
 }
