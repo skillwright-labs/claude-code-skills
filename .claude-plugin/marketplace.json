@@ -942,6 +942,42 @@
       ],
       "description": "Laravel: Form Requests, Eloquent eager loading, policies, queues, Sanctum, Pest tests.",
       "category": "developer-tools"
+    },
+    {
+      "name": "terraform-infrastructure",
+      "source": "./skills/terraform-infrastructure",
+      "skills": [
+        "."
+      ],
+      "description": "Terraform/OpenTofu: state and locking, for_each, modules, moved/import blocks, CI plans.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "academic-writing",
+      "source": "./skills/academic-writing",
+      "skills": [
+        "."
+      ],
+      "description": "Honest academic writing: thesis, structure, literature reviews, citations, revision.",
+      "category": "education"
+    },
+    {
+      "name": "wedding-planning",
+      "source": "./skills/wedding-planning",
+      "skills": [
+        "."
+      ],
+      "description": "Wedding budget, month-by-month timeline, vendor questions, legal checks, day-of schedule.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "meal-prep-planning",
+      "source": "./skills/meal-prep-planning",
+      "skills": [
+        "."
+      ],
+      "description": "Weekly menus, grocery lists by section, prep-day schedules, food safety, budget meals.",
+      "category": "lifestyle"
     }
   ]
 }

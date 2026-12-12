@@ -74,6 +74,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [django-development](skills/django-development) | Django: migrations, N+1 queries, DRF, check --deploy settings |
 | [fastapi-development](skills/fastapi-development) | FastAPI: Pydantic v2, async pitfalls, SQLAlchemy 2.0, dependency overrides |
 | [laravel-development](skills/laravel-development) | Laravel: Eloquent N+1, Form Requests, policies, queues, Pest |
+| [terraform-infrastructure](skills/terraform-infrastructure) | Terraform: remote state, for_each vs count, moved blocks, safe plan/apply |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -121,6 +122,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [language-learning](skills/language-learning) | Language tutor: level check, plans, conversation with corrections, Anki |
 | [teacher-lesson-planning](skills/teacher-lesson-planning) | Lesson and unit plans, differentiation, rubrics, quizzes with keys |
 | [r-statistics](skills/r-statistics) | R: pick the right test, regression diagnostics, ggplot2, APA results |
+| [academic-writing](skills/academic-writing) | Essays, theses, lit reviews, citation styles; never fabricated sources |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -137,6 +139,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [workout-planning](skills/workout-planning) | Workout plans: splits, progressive overload, substitutions, running |
 | [childrens-book-writing](skills/childrens-book-writing) | Children's books: page turns, read-aloud rhythm, art notes, publishing |
 | [travel-itinerary-planning](skills/travel-itinerary-planning) | Trip itineraries, pacing, booking order, entry rules, budgets |
+| [wedding-planning](skills/wedding-planning) | Wedding budget, timeline, vendor contracts, RSVP tracker, day-of plan |
+| [meal-prep-planning](skills/meal-prep-planning) | Meal plans, grocery lists, batch-cooking schedule, food-safety rules |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
