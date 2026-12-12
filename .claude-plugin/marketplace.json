@@ -2121,6 +2121,42 @@
       ],
       "description": "Co-parenting: telling kids, parenting plans and schedules, BIFF messages, parallel parenting, safety concerns.",
       "category": "lifestyle"
+    },
+    {
+      "name": "flask-development",
+      "source": "./skills/flask-development",
+      "skills": [
+        "."
+      ],
+      "description": "Flask: app factory and blueprints, SQLAlchemy 2.x and migrations, auth and CSRF, APIs, pytest, Gunicorn deploys.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "matlab-programming",
+      "source": "./skills/matlab-programming",
+      "skills": [
+        "."
+      ],
+      "description": "MATLAB: vectorization, arguments blocks, tables, plotting, ode45 and backslash, profiling, errors, porting to NumPy.",
+      "category": "data"
+    },
+    {
+      "name": "azure-cloud-basics",
+      "source": "./skills/azure-cloud-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Azure: subscriptions and RBAC, managed identities, App Service vs Container Apps vs AKS, Bicep, budgets, errors.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "google-cloud-basics",
+      "source": "./skills/google-cloud-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Google Cloud: projects and IAM, Workload Identity Federation, Cloud Run first, storage and SQL, budgets, errors.",
+      "category": "developer-tools"
     }
   ]
 }

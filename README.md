@@ -121,6 +121,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [neovim-config](skills/neovim-config) | Neovim: Lua config, LSP, learning motions |
 | [vscode-setup](skills/vscode-setup) | VS Code: settings, debugging, remote, speed |
 | [sql-server-tsql](skills/sql-server-tsql) | SQL Server: plans, sniffing, deadlocks, backups |
+| [flask-development](skills/flask-development) | Flask: structure, auth, deploy |
+| [matlab-programming](skills/matlab-programming) | MATLAB: fix errors, vectorize, port to Python |
+| [azure-cloud-basics](skills/azure-cloud-basics) | Azure: services, identity, cost guardrails |
+| [google-cloud-basics](skills/google-cloud-basics) | Google Cloud: Cloud Run, IAM, cost guardrails |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
