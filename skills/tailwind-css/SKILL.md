@@ -25,7 +25,7 @@ Tailwind version (v4 changed setup and configuration substantially), framework a
 /* class-based dark mode instead of the default prefers-color-scheme */
 @custom-variant dark (&:where(.dark, .dark *));
 ```
-Theme variables generate utilities (`bg-brand-500`, `font-display`, `3xl:`) and are available as CSS variables. Content is detected automatically; add `@source "../node_modules/some-ui-lib";` for files outside detection. v3 projects use `tailwind.config.js` (`content`, `theme.extend`) and `@tailwind base/components/utilities`; the upgrade tool (`npx @tailwindcss/upgrade`) migrates most projects.
+Theme variables generate utilities (`bg-brand-500`, `font-display`, `3xl:`) and are available as CSS variables. Content is detected automatically; add `@source "../node_modules/some-ui-lib";` for files outside detection. v3 projects use `tailwind.config.js` (`content`, `theme.extend`) and `@tailwind base/components/utilities`; the upgrade tool (`npx @tailwindcss/upgrade`, Node 20+) migrates most projects. v4 needs Safari 16.4+, Chrome 111+, Firefox 128+ (stay on v3.4 for older browsers). In v4, plugins load with `@plugin "@tailwindcss/typography";`, `@config` loads a legacy JS config, `@utility` replaces `@layer utilities` for custom utilities, the important modifier `!` goes at the end, CSS-variable shorthand is `bg-(--x)`, and the default `ring` is 1px (`ring-3` matches the old `ring`).
 
 ## 3. Writing utilities well
 

@@ -27,7 +27,7 @@ Bedtime, time to fall asleep, awakenings, final wake time, out-of-bed time, naps
 ## 3. CBT-I techniques (first-line treatment for chronic insomnia per clinical guidelines)
 
 - **Stimulus control**: bed only for sleep and sex; go to bed only when sleepy; if awake for what feels like ~20 minutes, get up, do something calm in dim light, return when sleepy; same wake time regardless.
-- **Sleep restriction / compression**: temporarily limit time in bed to roughly actual sleep time (never below ~5–5.5 hours), then expand as efficiency improves. Because it causes temporary sleepiness, do it with a clinician or a structured CBT-I program, and not if driving or operating machinery is risky or with conditions like bipolar disorder or epilepsy.
+- **Sleep restriction / compression**: temporarily limit time in bed to roughly actual sleep time (never below ~5–5.5 hours), then expand as efficiency improves. Because it causes temporary sleepiness, do it with a clinician or a structured CBT-I program, and not if driving or operating machinery is risky or with conditions like bipolar disorder, epilepsy, untreated sleep apnoea or parasomnias.
 - **Cognitive tools**: challenge catastrophic thoughts about sleep ("one bad night won't ruin tomorrow"), scheduled "worry time" earlier in the evening, relaxation (slow breathing, progressive muscle relaxation).
 - Digital CBT-I programs and therapists trained in CBT-I are effective options.
 
@@ -38,7 +38,7 @@ Short (10–30 minutes), before mid-afternoon, or skip them if insomnia is the p
 ## 5. Shift work and jet lag
 
 - **Shift work**: keep a consistent sleep window even on days off when possible, blackout curtains and earplugs for daytime sleep, bright light during the night shift and sunglasses on the way home, a strategic nap before shifts, caffeine early in the shift only, and talk to a doctor about shift work disorder.
-- **Jet lag**: shift sleep times 1 hour per day toward the destination a few days before; on arrival, follow local time, seek daylight at the right times (morning light after flying east, evening light after flying west), stay hydrated, limit alcohol. Ask a doctor or pharmacist before using melatonin.
+- **Jet lag**: shift sleep times 1 hour per day toward the destination a few days before; on arrival, follow local time, seek daylight at the right times (morning light after flying east, evening light after flying west), stay hydrated, limit alcohol; for 8+ time zones east, avoid early-morning light for the first 2–3 days and seek late-morning light instead. Ask a doctor or pharmacist before using melatonin.
 
 ## 6. Teens and kids
 

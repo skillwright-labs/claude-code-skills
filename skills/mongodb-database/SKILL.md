@@ -38,11 +38,11 @@ Put `$match` (and `$sort` + `$limit`) early so indexes are used; `$lookup` after
 - Compound index field order follows **ESR**: Equality fields first, then Sort fields, then Range fields. Example for `{status: "paid", createdAt: {$gte: …}}` sorted by `createdAt`: `{ status: 1, createdAt: -1 }`.
 - Multikey indexes on arrays, TTL indexes for expiring data (`expireAfterSeconds`), partial indexes for subsets, unique indexes for integrity, text indexes or Atlas Search for full-text, Atlas Vector Search for embeddings.
 - Read `explain("executionStats")`: `IXSCAN` vs. `COLLSCAN`, `totalDocsExamined` vs. `nReturned` (close to 1:1 is good), in-memory `SORT` stages (add an index matching the sort).
-- Build indexes on large production collections during low traffic and monitor; remove unused indexes (`$indexStats`).
+- Build indexes on large production collections during low traffic and monitor; remove unused indexes: check `$indexStats` on every member over a full business cycle (counters reset on restart), then `hideIndex()` before dropping.
 
 ## 5. Writes, transactions, consistency
 
-Single-document operations are atomic, so modelling related data in one document often avoids transactions. Multi-document transactions exist (replica sets/sharded clusters) but keep them short. Use write concern `majority` for important writes and appropriate read concern/preference; upserts and `$inc`/`$push`/`$set` operators instead of read-modify-write races.
+Single-document operations are atomic, so modelling related data in one document often avoids transactions. Multi-document transactions exist (replica sets/sharded clusters; local dev needs a single-node replica set: `mongod --replSet rs0` then `rs.initiate()`) but keep them short. Use write concern `majority` for important writes and appropriate read concern/preference; upserts and `$inc`/`$push`/`$set` operators instead of read-modify-write races.
 
 ## 6. Pagination
 
@@ -50,11 +50,11 @@ Range-based pagination on an indexed field (`_id` or `createdAt` + `_id`): `find
 
 ## 7. Mongoose notes
 
-Define schemas with types, validation and indexes; `lean()` for read-only queries (plain objects, faster); `populate` is client-side joining (watch for N+1); beware middleware differences between document and query hooks.
+Define schemas with types, validation and indexes; `lean()` for read-only queries (plain objects, faster); `populate` adds a query per populated path (nested or looped populates multiply them); beware middleware differences between document and query hooks.
 
 ## 8. Operations and security
 
-Replica sets for high availability (3+ members); sharding for horizontal scale with a carefully chosen shard key (high cardinality, even distribution, matches common queries; changing it later is costly). Backups with point-in-time restore (Atlas) or tested `mongodump`/filesystem snapshots. Security: authentication on, role-based least-privilege users, TLS, never bind to public interfaces without auth (exposed databases get ransomed), IP access lists, encryption at rest, and sanitize user input to prevent operator injection (`{ $gt: "" }` in a login query).
+Replica sets for high availability (3+ members); sharding for horizontal scale with a carefully chosen shard key (high cardinality, even distribution, matches common queries; changing it later is costly). Backups with point-in-time restore (Atlas) or tested `mongodump`/filesystem snapshots. Security: authentication on, role-based least-privilege users, TLS, never bind to public interfaces without auth (exposed databases get ransomed), IP access lists, encryption at rest, and sanitize user input to prevent operator injection (`{ $gt: "" }` in a login query): cast inputs to strings or use Mongoose `sanitizeFilter`.
 
 ## Output
 

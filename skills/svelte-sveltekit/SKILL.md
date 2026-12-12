@@ -53,7 +53,7 @@ export const load: PageServerLoad = async ({ params, locals }) => {
   return { post };
 };
 ```
-(SvelteKit 2: `error` and `redirect` throw by themselves; no `throw` needed.)
+(SvelteKit 2: `error` and `redirect` throw by themselves; no `throw` needed. Don't call them inside `try` (the catch swallows them) or rethrow using `isHttpError`/`isRedirect`. Use `page` from `$app/state` (SvelteKit 2.12+) instead of `$app/stores`.)
 
 ## 4. Form actions
 
@@ -69,7 +69,7 @@ Per-route options: `export const prerender = true` for static pages, `ssr = fals
 
 ## 7. Common problems
 
-Reactivity not updating (reassigning a destructured `$props` value, mutating non-`$state` data, using `$effect` where `$derived` fits), hydration mismatches (browser-only APIs during SSR: guard with `browser` from `$app/environment` or `onMount`), load running twice (universal load runs on server then client: move to `+page.server.ts` if it shouldn't), and data not refreshing after mutations (`invalidate`/`invalidateAll`, or rely on form actions' automatic invalidation).
+Reactivity not updating (destructuring a `$state` object into plain variables (a snapshot), mutating a parent-owned prop that isn't `$bindable`, mutating non-`$state` data, using `$effect` where `$derived` fits), hydration mismatches (browser-only APIs during SSR: guard with `browser` from `$app/environment` or `onMount`), load running twice (universal load runs on server then client: move to `+page.server.ts` if it shouldn't), and data not refreshing after mutations (`invalidate`/`invalidateAll`, or rely on form actions' automatic invalidation).
 
 ## 8. Testing
 
