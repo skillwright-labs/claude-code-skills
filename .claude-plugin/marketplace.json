@@ -870,6 +870,42 @@
       ],
       "description": "Day-by-day itineraries, routing, booking order, entry rules to verify, budgets.",
       "category": "lifestyle"
+    },
+    {
+      "name": "rust-programming",
+      "source": "./skills/rust-programming",
+      "skills": [
+        "."
+      ],
+      "description": "Rust: ownership and borrow-checker fixes, errors, traits, Tokio async, Cargo, tests.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "golang-development",
+      "source": "./skills/golang-development",
+      "skills": [
+        "."
+      ],
+      "description": "Idiomatic Go: errors, interfaces, goroutines and context, net/http, tests, pprof.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "typescript-types",
+      "source": "./skills/typescript-types",
+      "skills": [
+        "."
+      ],
+      "description": "Fix TS errors and write strong types: narrowing, generics, satisfies, Zod, migration.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "r-statistics",
+      "source": "./skills/r-statistics",
+      "skills": [
+        "."
+      ],
+      "description": "R analysis: tidyverse cleaning, choosing tests, regression checks, ggplot2, APA reporting.",
+      "category": "data"
     }
   ]
 }

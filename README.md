@@ -67,6 +67,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [discord-bot-development](skills/discord-bot-development) | Discord bots: slash commands, intents, buttons/modals, hosting |
 | [linux-command-line](skills/linux-command-line) | Linux/macOS shell: find/grep/awk/jq, systemd, SSH, safe bash scripts |
 | [aws-cloud-basics](skills/aws-cloud-basics) | AWS: lock down the account, avoid surprise bills, IAM, debugging |
+| [rust-programming](skills/rust-programming) | Rust: borrow-checker fixes, Result/?, traits, Tokio, Cargo, clippy |
+| [golang-development](skills/golang-development) | Go: error wrapping, context, goroutines, net/http routing, race detector |
+| [typescript-types](skills/typescript-types) | TypeScript: fix type errors, narrowing, generics, satisfies, runtime validation |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -113,6 +116,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [economics-analysis](skills/economics-analysis) | Economics: models, FRED/World Bank data, econometrics (FE, IV, DiD, RD) |
 | [language-learning](skills/language-learning) | Language tutor: level check, plans, conversation with corrections, Anki |
 | [teacher-lesson-planning](skills/teacher-lesson-planning) | Lesson and unit plans, differentiation, rubrics, quizzes with keys |
+| [r-statistics](skills/r-statistics) | R: pick the right test, regression diagnostics, ggplot2, APA results |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
