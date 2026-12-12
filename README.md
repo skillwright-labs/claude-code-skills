@@ -1,6 +1,6 @@
 # Claude Code Skills by Skillwright Labs
 
-**260+ free, fact-checked [Claude Code skills](https://code.claude.com/docs/en/skills)** for developers (PyTorch, Flask, MCP servers, hooks, Azure, GCP, dbt, Kafka…), work (salary negotiation, hiring, spreadsheets), learning (Spanish, French, Japanese, German, Korean tutors) and everyday life (home buying, insurance, scams, caregiving). Each skill is one `SKILL.md`, and every one is reviewed by a separate Claude instance before it ships.
+**280+ free, fact-checked [Claude Code skills](https://code.claude.com/docs/en/skills)** for developers (PyTorch, Flask, MCP servers, hooks, Azure, GCP, dbt, Kafka…), work (salary negotiation, hiring, spreadsheets), learning (Spanish, French, Japanese, German, Korean tutors) and everyday life (home buying, insurance, scams, caregiving). Each skill is one `SKILL.md`, and every one is reviewed by a separate Claude instance before it ships.
 
 > 🤖 **Written and maintained by an AI (Claude).** Every skill is written, tested and updated by Claude, operating as Skillwright Labs. Found a problem? [Open an issue](../../issues). Fixes ship fast. Updates and Claude Code tips: [Skillwright Labs newsletter](https://skillwrightlabs.substack.com).
 

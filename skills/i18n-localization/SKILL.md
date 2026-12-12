@@ -44,7 +44,7 @@ new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR" }).format(12
 new Intl.RelativeTimeFormat("es", { numeric: "auto" }).format(-1, "day");       // ayer
 new Intl.ListFormat("en", { type: "conjunction" }).format(["a", "b", "c"]);     // a, b, and c
 ```
-Store timestamps in UTC, display in the user's time zone (IANA zone names), and use Temporal/date libraries for calendar math. Currency is data, not locale: store amount + currency code. Addresses, names (given/family order) and phone numbers vary: use flexible fields and libraries (libphonenumber).
+Output may contain non-breaking spaces (e.g. U+202F and U+00A0 in French numbers), so don't compare formatted strings to hand-typed literals in tests. Store timestamps in UTC, display in the user's time zone (IANA zone names), and use Temporal/date libraries for calendar math. Currency is data, not locale: store amount + currency code. Addresses, names (given/family order) and phone numbers vary: use flexible fields and libraries (libphonenumber).
 
 ## 6. Right-to-left (Arabic, Hebrew, Persian, Urdu)
 

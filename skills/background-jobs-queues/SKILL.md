@@ -18,7 +18,7 @@ Anything slow (over a few hundred ms), unreliable (third-party APIs), resource-h
 - **Python**: Celery (feature-rich, Redis/RabbitMQ), RQ or Dramatiq (simpler), Huey.
 - **Ruby**: Sidekiq (Redis), Solid Queue (database-backed, Rails 8 default), GoodJob (Postgres).
 - **Node**: BullMQ (Redis).
-- **Elixir**: Oban (Postgres). **.NET**: Hangfire. **PHP**: Laravel queues. **Go**: River (Postgres), Asynq (Redis).
+- **Elixir**: Oban (Postgres, also SQLite/MySQL). **.NET**: Hangfire. **PHP**: Laravel queues. **Go**: River (Postgres), Asynq (Redis).
 - **Cloud**: SQS + Lambda/workers, Google Cloud Tasks/Pub/Sub, Azure Queue Storage/Service Bus.
 - **Durable workflows** (multi-step, long-running, human waits): Temporal, Inngest, AWS Step Functions, Restate.
 - **Postgres-backed queues** (`SELECT ... FOR UPDATE SKIP LOCKED`) are great for moderate volume and give transactional enqueueing with your data.
@@ -58,7 +58,7 @@ Set job timeouts (hard and soft); visibility timeout longer than the max job dur
 
 ## 8. Scheduling
 
-Cron-style schedulers (Celery beat, sidekiq-cron, BullMQ repeatable jobs, Kubernetes CronJobs, cloud schedulers); ensure only one scheduler instance runs (or use locks); make scheduled jobs idempotent and catch up safely after downtime; use UTC and be careful with DST.
+Cron-style schedulers (Celery beat, sidekiq-cron, BullMQ Job Schedulers (`queue.upsertJobScheduler`; the older repeatable-jobs API is deprecated), Kubernetes CronJobs, cloud schedulers); ensure only one scheduler instance runs (or use locks); make scheduled jobs idempotent and catch up safely after downtime; use UTC and be careful with DST.
 
 ## 9. Long and multi-step work
 

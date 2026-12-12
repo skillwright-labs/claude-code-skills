@@ -48,7 +48,7 @@ const img = ctx.getImageData(0, 0, w, h);
 grayscale(img.data);              // Uint8ClampedArray → &mut [u8]: copied in and back out
 ctx.putImageData(img, 0, 0);
 ```
-Use `web-sys`/`js-sys` for browser APIs, `serde-wasm-bindgen` for structured data, and `console_error_panic_hook` for readable panics.
+From TypeScript, the generated types expect `Uint8Array`; use `wasm_bindgen::Clamped<&mut [u8]>` for canvas data to match `Uint8ClampedArray`. (The old rustwasm GitHub org was archived in 2025; wasm-bindgen and wasm-pack continue under new maintainers.) Use `web-sys`/`js-sys` for browser APIs, `serde-wasm-bindgen` for structured data, and `console_error_panic_hook` for readable panics.
 
 ## 3. C/C++ with Emscripten
 
@@ -56,7 +56,7 @@ Use `web-sys`/`js-sys` for browser APIs, `serde-wasm-bindgen` for structured dat
 
 ## 4. Other languages
 
-Go (`GOOS=js GOARCH=wasm` for browsers, `GOOS=wasip1` for WASI; binaries are large), **TinyGo** (much smaller), AssemblyScript (TypeScript-like), Zig, C#/.NET (Blazor), Kotlin/Wasm, Python via Pyodide (CPython compiled to Wasm).
+Go (`GOOS=js GOARCH=wasm` for browsers, `GOOS=wasip1 GOARCH=wasm` for WASI; binaries are large), **TinyGo** (much smaller), AssemblyScript (TypeScript-like), Zig, C#/.NET (Blazor), Kotlin/Wasm, Python via Pyodide (CPython compiled to Wasm).
 
 ## 5. Loading and the JS boundary
 
@@ -74,7 +74,7 @@ Release profile with `opt-level = "z"` or `"s"`, `lto = true`, `codegen-units = 
 
 ## 8. Server-side: WASI and the component model
 
-**WASI** gives Wasm modules system interfaces (files, clocks, sockets in WASI 0.2/Preview 2) with capability-based security (a module only gets the directories and permissions you grant). The **component model** (WIT interfaces) enables language-agnostic components that compose. Runtimes: **Wasmtime** (Bytecode Alliance), Wasmer, WasmEdge, Node's WASI support. Rust: `cargo build --target wasm32-wasip2` (or `cargo component`).
+**WASI** gives Wasm modules system interfaces (files, clocks, sockets in WASI 0.2/Preview 2) with capability-based security (a module only gets the directories and permissions you grant). The **component model** (WIT interfaces) enables language-agnostic components that compose. Runtimes: **Wasmtime** (Bytecode Alliance), Wasmer, WasmEdge, Node's WASI support (preview1 only; use jco to run components in JavaScript). Rust: `cargo build --target wasm32-wasip2` (or `cargo component`).
 
 ## 9. Edge and plugins
 

@@ -51,7 +51,7 @@ message UpdateOrderRequest { Order order = 1; google.protobuf.FieldMask update_m
 message WatchOrdersRequest { string customer_id = 1; }
 message OrderEvent { Order order = 1; }
 ```
-Conventions (Google AIP / Buf style): versioned packages (`v1`), one request/response message per RPC (never reuse or use bare primitives; lets you add fields later), enum zero value `_UNSPECIFIED`, enum values prefixed with the enum name, `snake_case` fields, money as integer minor units or `google.type.Money`, pagination with tokens, `FieldMask` for partial updates.
+Conventions (Google AIP / Buf style): versioned packages (`v1`), a unique request message per RPC (never bare primitives; lets you add fields later); Buf's STANDARD lint also wants unique `XxxResponse` messages, while Google AIP-131 returns the resource directly as above (if you follow AIP, disable `RPC_RESPONSE_STANDARD_NAME` and `RPC_REQUEST_RESPONSE_UNIQUE` in `buf.yaml`), enum zero value `_UNSPECIFIED`, enum values prefixed with the enum name, `snake_case` fields, money as integer minor units or `google.type.Money`, pagination with tokens, `FieldMask` for partial updates.
 
 ## 3. Compatibility rules
 
@@ -59,7 +59,7 @@ Conventions (Google AIP / Buf style): versioned packages (`v1`), one request/res
 - Adding fields is safe (old clients ignore unknown fields); renaming is wire-safe but breaks JSON and generated code.
 - proto3 scalars without `optional` can't distinguish "unset" from zero/empty: use `optional` or wrapper types where presence matters.
 - Changing `repeated`, `oneof` membership or enum semantics can break clients.
-- Use **Buf** (`buf lint`, `buf breaking --against '.git#branch=main'`) in CI to catch breaking changes. (Protobuf "editions" are replacing proto2/proto3 syntax declarations over time; check your toolchain.)
+- Use **Buf** (`buf lint`, `buf breaking --against '.git#branch=main'`) in CI to catch breaking changes. (Protobuf editions, starting with Edition 2023, are replacing proto2/proto3 syntax declarations; check your toolchain's support.)
 
 ## 4. Code generation
 
