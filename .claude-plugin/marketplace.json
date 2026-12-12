@@ -546,6 +546,42 @@
       ],
       "description": "Honest persuasive copy: headlines, sales pages, ads, emails, with test variants.",
       "category": "marketing"
+    },
+    {
+      "name": "frontend-development",
+      "source": "./skills/frontend-development",
+      "skills": [
+        "."
+      ],
+      "description": "React/Next.js/Vue/Svelte UI: components, data states, forms, a11y, Web Vitals, debugging.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "python-automation",
+      "source": "./skills/python-automation",
+      "skills": [
+        "."
+      ],
+      "description": "Automate boring tasks with safe Python scripts: files, Excel/PDF, APIs, scraping, scheduling.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "personal-budgeting",
+      "source": "./skills/personal-budgeting",
+      "skills": [
+        "."
+      ],
+      "description": "Budgets that stick: categorize a bank CSV, pick a method, debt payoff plans, a spreadsheet.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "cover-letter-writer",
+      "source": "./skills/cover-letter-writer",
+      "skills": [
+        "."
+      ],
+      "description": "Tailored, honest cover letters and application emails mapped to the job description.",
+      "category": "productivity"
     }
   ]
 }

@@ -53,6 +53,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [app-building-mvp](skills/app-building-mvp) | Idea to shipped MVP: scope, stack, vertical slices, launch checklist |
 | [skill-finder](skills/skill-finder) | Find, vet and install Claude skills/plugins; draft your own |
 | [sql-queries](skills/sql-queries) | SQL for Postgres/MySQL/BigQuery/Snowflake: correctness traps, patterns, plans |
+| [frontend-development](skills/frontend-development) | Frontend: components, loading/error states, forms, a11y, Core Web Vitals |
+| [python-automation](skills/python-automation) | Python scripts for files, Excel/PDF, APIs, scraping; dry-run first; scheduling |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -77,6 +79,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [keynote-presentations](skills/keynote-presentations) | Apple Keynote: masters, Magic Move, builds, export, JXA automation |
 | [excel-power-user](skills/excel-power-user) | Excel/Sheets: XLOOKUP, dynamic arrays, error fixes, Power Query, macros |
 | [copywriting](skills/copywriting) | Headlines, sales pages, ads and emails with honest proof and A/B variants |
+| [cover-letter-writer](skills/cover-letter-writer) | Tailored cover letters and application emails, career changers, gaps |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -93,6 +96,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [meal-planning](skills/meal-planning) | Weekly meal plans, prep-ahead steps and a grocery list by store section |
 | [cad-3d-modeling](skills/cad-3d-modeling) | Parametric OpenSCAD/CadQuery parts with real 3D-print tolerances |
 | [photo-editing](skills/photo-editing) | Fix, resize and batch-edit photos (Pillow, ImageMagick, app walkthroughs) |
+| [personal-budgeting](skills/personal-budgeting) | Budget from a bank CSV, 50/30/20 or zero-based, debt avalanche vs snowball |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

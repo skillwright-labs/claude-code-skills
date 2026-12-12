@@ -14,7 +14,7 @@ What task, what tools/stack, Claude Code vs. Claude apps (claude.ai/desktop) vs.
 1. **What's already installed**: in Claude Code, `/plugin` (browse installed/marketplaces) and the skills listing; in Claude apps, Settings → Capabilities/Skills.
 2. **Official**: Anthropic's skills repository (github.com/anthropics/skills) and the official plugin marketplace available in Claude Code.
 3. **Community marketplaces and collections**: plugin marketplaces added with `/plugin marketplace add owner/repo`; curated awesome-lists on GitHub (search "awesome claude skills").
-4. **GitHub search**: `"SKILL.md" <topic>` or `claude skill <topic>` with filters like `pushed:>2026-01-01` for active repos; `topic:claude-skills`.
+4. **GitHub search**: code search `filename:SKILL.md <topic>`; repository search `claude skill <topic> pushed:>2026-01-01` (active repos) or `topic:claude-skills`.
 5. This collection: `/plugin marketplace add skillwright-labs/claude-code-skills` then `/plugin install <skill-name>@skillwright`.
 
 If nothing fits after a short search, say so and offer to write one (see §5) instead of recommending a poor match.

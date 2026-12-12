@@ -23,7 +23,7 @@ description: Write, explain, debug and optimize SQL for PostgreSQL, MySQL, SQLit
 - **Join fan-out**: joining a one-to-many table before aggregating inflates sums. Aggregate in a CTE first, or check row counts before/after joins.
 - **NULLs**: `col = NULL` is never true (use `IS NULL`); `NOT IN (subquery)` returns nothing if the subquery has a NULL, so prefer `NOT EXISTS`; `COUNT(col)` skips NULLs, `COUNT(*)` doesn't; `AVG` ignores NULLs.
 - **LEFT JOIN turned INNER**: a `WHERE` filter on the right table's columns removes unmatched rows; move it into the `ON` clause.
-- **Integer division**: `1/2 = 0` in Postgres/SQL Server; cast: `1.0 * a / b` or `a::numeric / b`; guard zero with `NULLIF(b, 0)`.
+- **Integer division**: `1/2 = 0` in Postgres, SQL Server and SQLite (MySQL gives 0.5, BigQuery returns FLOAT64, Snowflake a decimal); cast: `1.0 * a / b` or `a::numeric / b`; guard zero with `NULLIF(b, 0)`.
 - **Time zones**: store UTC, convert for reporting (`AT TIME ZONE`), and be explicit about which day boundary is used.
 - **Duplicates**: `DISTINCT` hiding a bad join; find duplicates with `GROUP BY key HAVING COUNT(*) > 1`.
 
@@ -44,18 +44,18 @@ SELECT month, revenue,
        revenue - LAG(revenue) OVER (ORDER BY month) AS mom_change
 FROM monthly_revenue;
 ```
-Other patterns: conditional aggregation for pivots (`SUM(CASE WHEN status='paid' THEN amount END)`), `COALESCE` for defaults, gaps-and-islands with `ROW_NUMBER` differences, `GENERATE_SERIES`/calendar tables to include days with zero activity, `QUALIFY` in Snowflake/BigQuery to filter window results.
+Other patterns: conditional aggregation for pivots (`SUM(CASE WHEN status='paid' THEN amount END)`), `COALESCE` for defaults, gaps-and-islands with `ROW_NUMBER` differences, calendar tables or generated dates to include days with zero activity (`GENERATE_SERIES` in Postgres and SQL Server 2022+; `GENERATE_DATE_ARRAY` + `UNNEST` in BigQuery; `GENERATOR` in Snowflake; a recursive CTE in MySQL/SQLite), `QUALIFY` in Snowflake/BigQuery to filter window results.
 
 ## 5. Performance
 
-- Read the plan: `EXPLAIN ANALYZE` (Postgres; it actually runs the query, so be careful with writes), `EXPLAIN` (MySQL/SQLite), actual execution plan (SQL Server), the query profile (BigQuery/Snowflake).
+- Read the plan: `EXPLAIN ANALYZE` (Postgres; it actually runs the query, so be careful with writes), `EXPLAIN` / `EXPLAIN ANALYZE` (MySQL 8.0.18+; ANALYZE also executes), `EXPLAIN QUERY PLAN` (SQLite), actual execution plan (SQL Server), the query profile (BigQuery/Snowflake).
 - Look for full scans on large tables, row-estimate errors, sorts spilling to disk, and nested loops over large inputs.
 - Indexes on columns used in selective `WHERE`, `JOIN` and `ORDER BY` clauses; composite index column order matters (equality columns first). Don't wrap indexed columns in functions in `WHERE` (`WHERE DATE(created_at) = ...` can't use a plain index).
 - Warehouses (BigQuery/Snowflake): select only needed columns, filter on partition/cluster columns; cost scales with data scanned.
 
 ## 6. Changing data safely
 
-Run the `SELECT` with the same `WHERE` first and check the row count; wrap `UPDATE`/`DELETE` in a transaction (`BEGIN; ... ; ROLLBACK;` until you're sure, then `COMMIT`); back up or snapshot before large changes; never run destructive statements on production without the user's explicit confirmation.
+Run the `SELECT` with the same `WHERE` first and check the row count; wrap `UPDATE`/`DELETE` in a transaction (`BEGIN; ... ; ROLLBACK;` until you're sure, then `COMMIT`; SQL Server uses `BEGIN TRANSACTION`; in MySQL, DDL such as `ALTER`/`DROP` auto-commits and can't be rolled back); back up or snapshot before large changes; never run destructive statements on production without the user's explicit confirmation.
 
 ## Output
 

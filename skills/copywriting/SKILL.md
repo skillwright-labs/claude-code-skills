@@ -7,7 +7,7 @@ description: Write persuasive, honest marketing copy such as headlines, product 
 
 ## Honesty rules
 
-No invented testimonials, reviews, statistics, scarcity, guarantees or credentials. Claims must be true and supportable; regulated areas (health, finance, supplements, legal) need extra care and often a disclaimer. Disclose sponsorships and affiliate links. Mark places that need real proof as `[real customer quote]` / `[real number]`.
+No invented testimonials, reviews, statistics, scarcity, guarantees or credentials. Claims must be true and supportable; regulated areas (health, finance, supplements, legal) need extra care and often a disclaimer. Disclose sponsorships and affiliate links. In the US, testimonials showing results that aren't typical need a clear statement of typical results, and the FTC's 2024 rule bans fake or bought reviews. Mark places that need real proof as `[real customer quote]` / `[real number]`.
 
 ## 1. Research before writing
 
@@ -39,7 +39,7 @@ Write 10+ options, then pick. Patterns: outcome + timeframe ("Hire your first en
 ## 5. Formats
 
 - **Ads**: hook in the first line, one benefit, one CTA; respect each platform's character limits and ad policies (no personal-attribute targeting language like "Are you overweight?").
-- **Email**: subject (curiosity or clear benefit, ~30–50 characters), preview text that complements it, one main CTA; follow anti-spam law (CAN-SPAM, GDPR/PECR consent).
+- **Email**: subject (curiosity or clear benefit, ~30–50 characters), preview text that complements it, one main CTA; follow anti-spam law: US CAN-SPAM (no deceptive headers or subject lines, a valid postal address, a working unsubscribe honoured within 10 business days); EU/UK GDPR + ePrivacy/PECR and Canada's CASL require prior consent for marketing email, with a limited soft opt-in for existing customers.
 - **Product descriptions**: who it's for, top 3 benefits, key specs, what's included, objection-busting details (size, compatibility, returns).
 - **App store listings**: first line/subtitle carries the value proposition; keywords natural; screenshots captions tell the story.
 
