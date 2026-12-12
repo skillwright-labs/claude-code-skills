@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 ## 4. Data and caching
 
-Fetch on the server, close to where data is used (requests in the same render are deduplicated with React `cache`). Decide per route whether it's static, revalidated (`export const revalidate = 60`, or `fetch(url, { next: { revalidate: 60 } })`), or dynamic (reading cookies/headers, or `cache: 'no-store'`). After mutations, call `revalidatePath('/posts')` or `revalidateTag('posts')`. When something is "stuck" showing old data, check which cache layer applies for the installed version (data cache, full route cache, router cache) before adding `no-store` everywhere.
+Fetch on the server, close to where data is used (requests in the same render are deduplicated with React `cache`). Decide per route whether it's static, revalidated (`export const revalidate = 60`, or `fetch(url, { next: { revalidate: 60 } })`), or dynamic (reading cookies/headers, or `cache: 'no-store'`). After mutations, call `revalidatePath('/posts')` or `revalidateTag('posts')` (Next.js 16: `revalidateTag('posts', 'max')`, and `updateTag('posts')` in Server Actions for read-your-writes). When something is "stuck" showing old data, check which cache layer applies for the installed version (data cache, full route cache, router cache) before adding `no-store` everywhere.
 
 ## 5. Server Actions and forms
 
@@ -50,7 +50,7 @@ import { redirect } from 'next/navigation';
 
 const Post = z.object({ title: z.string().min(1).max(200), body: z.string().min(1) });
 
-export async function createPost(formData: FormData) {
+export async function createPost(prevState: { error?: string } | undefined, formData: FormData) {
   const user = await requireUser();                       // authenticate inside every action
   const parsed = Post.safeParse(Object.fromEntries(formData));
   if (!parsed.success) return { error: 'Please fill in a title and body.' };
@@ -59,7 +59,7 @@ export async function createPost(formData: FormData) {
   redirect('/posts');
 }
 ```
-Server Actions are public HTTP endpoints: validate input and check authentication/authorization inside each one. Use `useActionState` and `useFormStatus` for pending and error states.
+Server Actions are public HTTP endpoints: validate input and check authentication/authorization inside each one. Use it from a Client Component with `const [state, formAction, pending] = useActionState(createPost, undefined);` and `<form action={formAction}>`, showing `state?.error`; `useFormStatus` for pending buttons. The `(prevState, formData)` signature is what `useActionState` calls.
 
 ## 6. Common errors
 
@@ -70,7 +70,7 @@ Server Actions are public HTTP endpoints: validate input and check authenticatio
 
 ## 7. Auth, middleware, assets
 
-Check auth in data access and actions (not only middleware); middleware (renamed proxy in newer versions: check the docs) for redirects and lightweight checks. `next/image` with sizes for responsive images, `next/font` for self-hosted fonts, Metadata API and `sitemap.ts`/`robots.ts` for SEO.
+Check auth in data access and actions (not only middleware); middleware for redirects and lightweight checks (Next.js 16 renames `middleware.ts` to `proxy.ts`, exporting `proxy`, on the Node runtime). `next/image` with sizes for responsive images, `next/font` for self-hosted fonts, Metadata API and `sitemap.ts`/`robots.ts` for SEO.
 
 ## 8. Deployment
 

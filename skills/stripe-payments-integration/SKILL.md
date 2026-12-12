@@ -44,7 +44,8 @@ Never trust amounts or prices sent from the browser. The success page is not pro
 ## 3. Webhooks (the source of truth)
 
 ```javascript
-// Raw body required for signature verification (e.g. express.raw({ type: 'application/json' }))
+// Raw body required for signature verification: Express `express.raw({ type: 'application/json' })`;
+// Next.js App Router: `const body = await req.text()`. Never parse JSON before constructEvent.
 export async function webhook(req, res) {
   let event;
   try {
@@ -56,7 +57,7 @@ export async function webhook(req, res) {
   switch (event.type) {
     case 'checkout.session.completed': {
       const session = event.data.object;
-      if (session.payment_status === 'paid') await fulfilOrder(session);   // async methods: wait for checkout.session.async_payment_succeeded
+      if (session.payment_status !== 'unpaid') await fulfilOrder(session);   // 'paid', or 'no_payment_required' for trials/100% coupons;   // async methods: wait for checkout.session.async_payment_succeeded
       break;
     }
     case 'invoice.paid': await extendSubscriptionAccess(event.data.object); break;
@@ -67,7 +68,7 @@ export async function webhook(req, res) {
   res.sendStatus(200);
 }
 ```
-Return 2xx quickly (queue slow work); events can arrive out of order and be retried for days; store Stripe IDs (customer, subscription) on your user records. Local testing: `stripe listen --forward-to localhost:3000/api/webhooks` and `stripe trigger checkout.session.completed`.
+Return 2xx quickly (queue slow work); events can arrive out of order and be retried for days; store Stripe IDs (customer, subscription) on your user records. Local testing: `stripe listen --forward-to localhost:3000/api/webhooks` (use the `whsec_…` secret it prints as `STRIPE_WEBHOOK_SECRET` locally) and `stripe trigger checkout.session.completed`.
 
 ## 4. Subscriptions
 

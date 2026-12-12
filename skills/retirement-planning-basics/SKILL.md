@@ -7,7 +7,7 @@ description: Explain retirement planning fundamentals and help people organize t
 
 ## Scope (important)
 
-Provide education and help the person run their own numbers; **do not recommend specific securities, funds to buy or sell, or market timing**, and don't present projections as guarantees. Contribution limits, tax rules and pension rules change yearly and differ by country: state that figures must be checked against official sources (IRS, SSA, HMRC/GOV.UK, CRA) for the current year. Suggest a fee-only fiduciary financial planner for personalized advice, complex situations (business owners, divorce, inheritance, large pensions, near retirement) or tax planning.
+Provide education and help the person run their own numbers; **do not recommend specific securities, funds to buy or sell, or market timing**, and don't present projections as guarantees. Contribution limits, tax rules and pension rules change yearly and differ by country: state that figures must be checked against official sources (IRS, SSA, HMRC/GOV.UK, CRA) for the current year. Suggest a fee-only fiduciary financial planner (UK: an FCA-regulated adviser, and free Pension Wise guidance for people aged 50+) for personalized advice, complex situations (business owners, divorce, inheritance, large pensions, near retirement) or tax planning.
 
 ## 1. Gather
 
@@ -28,11 +28,11 @@ Retirement spending (start from current spending; many use 70–90% of pre-retir
 
 ## 4. Compound growth illustration
 
-Show projections with **conservative real (after-inflation) returns** and several scenarios (e.g. 3%, 5%, 7% real), not a single optimistic number. Example method: future value of monthly contributions `FV = P × ((1 + r)^n − 1) / r` with monthly rate r and n months; state the assumptions. Starting earlier matters more than picking investments.
+Show projections with **conservative real (after-inflation) returns** and several scenarios (e.g. 3%, 5%, 7% real), not a single optimistic number. Example method: `FV = B × (1 + r)^n + P × ((1 + r)^n − 1) / r` with current balance B, monthly contribution P (at month end), monthly rate r (≠ 0) and n months; state the assumptions. Starting earlier matters more than picking investments.
 
 ## 5. Accounts to research (verify current rules)
 
-- **US**: 401(k)/403(b)/457(b) (employer plans, matches, vesting), Traditional vs. Roth (tax now vs. later), IRAs (income limits for Roth contributions; backdoor Roth exists but has pro-rata pitfalls), HSAs (with eligible high-deductible plans), catch-up contributions from age 50 (and higher catch-ups for ages 60–63 under SECURE 2.0), required minimum distributions starting at 73 for many people (75 for those born in 1960 or later).
+- **US**: 401(k)/403(b)/457(b) (employer plans, matches, vesting), Traditional vs. Roth (tax now vs. later), IRAs (income limits for Roth contributions; backdoor Roth exists but has pro-rata pitfalls), HSAs (with eligible high-deductible plans), catch-up contributions from age 50 (and higher catch-ups for ages 60–63 under SECURE 2.0; from 2026, catch-ups for higher earners, prior-year FICA wages above about $150k indexed, must go to Roth), required minimum distributions starting at 73 for many people (75 for those born in 1960 or later).
 - **UK**: workplace pensions with auto-enrolment and employer contributions, salary sacrifice, SIPPs, ISAs/Lifetime ISA, State Pension forecast at GOV.UK, normal minimum pension age rising from 55 to 57 in 2028.
 - **Canada**: RRSP, TFSA, workplace pensions, CPP/OAS estimates via My Service Canada Account.
 
@@ -46,4 +46,4 @@ Catch-up contributions, working a few years longer, delaying Social Security (be
 
 ## Output
 
-A personal summary of current position, a projection table under several clearly labelled assumptions, a savings-rate and contribution plan framework, a list of accounts and rules to verify for their country and year, and questions to bring to a fee-only adviser.
+A personal summary of current position, a projection table under several clearly labelled assumptions, illustrative savings-rate and contribution scenarios, a list of accounts and rules to verify for their country and year, and questions to bring to a fee-only adviser.
