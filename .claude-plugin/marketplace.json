@@ -798,6 +798,42 @@
       ],
       "description": "Renovation scope, budget with contingency, contractor quotes, permits, sequencing.",
       "category": "lifestyle"
+    },
+    {
+      "name": "google-apps-script",
+      "source": "./skills/google-apps-script",
+      "skills": [
+        "."
+      ],
+      "description": "Automate Sheets, Gmail, Drive and Calendar with fast, safe Apps Script.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "discord-bot-development",
+      "source": "./skills/discord-bot-development",
+      "skills": [
+        "."
+      ],
+      "description": "Discord bots with slash commands, intents, components, hosting, token safety.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "workout-planning",
+      "source": "./skills/workout-planning",
+      "skills": [
+        "."
+      ],
+      "description": "Safe progressive workout plans: splits, overload, substitutions, running, tracking.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "childrens-book-writing",
+      "source": "./skills/childrens-book-writing",
+      "skills": [
+        "."
+      ],
+      "description": "Picture books to middle grade: structure, page turns, rhyme, art notes, publishing.",
+      "category": "creative"
     }
   ]
 }

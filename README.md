@@ -63,6 +63,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [chrome-extension-development](skills/chrome-extension-development) | Chrome MV3 extensions: service workers, messaging, permissions, Web Store |
 | [unity-game-development](skills/unity-game-development) | Unity C#: lifecycle, input, physics, ScriptableObjects, common errors, builds |
 | [kubernetes-basics](skills/kubernetes-basics) | Kubernetes: manifests, probes, Services/Ingress, Helm, debugging pods |
+| [google-apps-script](skills/google-apps-script) | Apps Script: batch Sheets I/O, emails from a sheet, triggers, quotas |
+| [discord-bot-development](skills/discord-bot-development) | Discord bots: slash commands, intents, buttons/modals, hosting |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -121,6 +123,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [personal-cybersecurity](skills/personal-cybersecurity) | Passwords, MFA/passkeys, phishing, home Wi-Fi, backups, what to do if hacked |
 | [event-planning](skills/event-planning) | Events: budget, timeline, vendor questions, invitations, run of show |
 | [home-renovation-planning](skills/home-renovation-planning) | Renovations: budget, contractor bids and contracts, permits, sequencing |
+| [workout-planning](skills/workout-planning) | Workout plans: splits, progressive overload, substitutions, running |
+| [childrens-book-writing](skills/childrens-book-writing) | Children's books: page turns, read-aloud rhythm, art notes, publishing |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
