@@ -2220,6 +2220,42 @@
       ],
       "description": "Korean: Hangul, sound changes, particles, conjugation, speech levels and honorifics, numbers and counters, TOPIK prep.",
       "category": "education"
+    },
+    {
+      "name": "roblox-luau-scripting",
+      "source": "./skills/roblox-luau-scripting",
+      "skills": [
+        "."
+      ],
+      "description": "Roblox Luau: Script vs LocalScript, secure RemoteEvents, safe DataStore saving, leaderstats, game passes and ProcessReceipt.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "minecraft-server-datapacks",
+      "source": "./skills/minecraft-server-datapacks",
+      "skills": [
+        "."
+      ],
+      "description": "Minecraft Java: Paper vs Fabric servers, setup, security, lag with spark, commands, data components, datapack structure.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "threejs-3d-web",
+      "source": "./skills/threejs-3d-web",
+      "skills": [
+        "."
+      ],
+      "description": "Three.js: scene setup, glTF loading and compression, PBR lighting and color, raycasting, React Three Fiber, performance.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "pytorch-deep-learning",
+      "source": "./skills/pytorch-deep-learning",
+      "skills": [
+        "."
+      ],
+      "description": "PyTorch: data loaders, training loops, loss inputs, AMP, torch.compile, fine-tuning, checkpoints, OOM and NaN fixes.",
+      "category": "data"
     }
   ]
 }

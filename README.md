@@ -125,6 +125,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [matlab-programming](skills/matlab-programming) | MATLAB: fix errors, vectorize, port to Python |
 | [azure-cloud-basics](skills/azure-cloud-basics) | Azure: services, identity, cost guardrails |
 | [google-cloud-basics](skills/google-cloud-basics) | Google Cloud: Cloud Run, IAM, cost guardrails |
+| [roblox-luau-scripting](skills/roblox-luau-scripting) | Roblox scripting: remotes, data, monetization |
+| [minecraft-server-datapacks](skills/minecraft-server-datapacks) | Minecraft servers, commands, datapacks |
+| [threejs-3d-web](skills/threejs-3d-web) | Three.js and React Three Fiber 3D |
+| [pytorch-deep-learning](skills/pytorch-deep-learning) | PyTorch training, fine-tuning, debugging |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
