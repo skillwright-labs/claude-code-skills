@@ -5,7 +5,9 @@ description: Design courses, training programs, and e-learning for instructional
 
 # Instructional Design
 
-Start from what learners must be able to **do** afterwards, then design backwards. Content that doesn't serve an objective gets cut, however interesting.
+Start from what learners must be able to **do** afterwards, then design backwards. Content that doesn't serve an objective gets cut, however interesting, **except legally mandated content** (compliance training often must cover set topics or durations). Keep it, flag it, and design engaging practice around it.
+
+The overall process follows **ADDIE**: Analysis → Design → Development → Implementation → Evaluation. The sections below cover each phase; iterate (pilot, then revise) rather than treating it as a strict waterfall.
 
 ## 1. Analysis (don't skip)
 
@@ -21,7 +23,7 @@ Write measurable objectives with Bloom's verbs:
 > *By the end, learners will be able to* **[verb]** **[what]** **[condition/standard]**.
 
 - Avoid unmeasurable verbs: "understand", "know", "appreciate", "be aware of".
-- Remember → define, list · Understand → explain, classify · Apply → use, demonstrate · Analyze → compare, diagnose · Evaluate → justify, critique · Create → design, build
+- Remember → define, list · Understand → explain, classify · Apply → use, demonstrate · Analyze → differentiate, diagnose · Evaluate → justify, critique · Create → design, build
 - Match the level to the job: if the job requires troubleshooting, an objective of "list the steps" isn't enough.
 
 ## 3. Assessment before content (backward design)
@@ -61,11 +63,11 @@ Keep on-screen text short when there's narration (don't duplicate it word for wo
 
 ## 6. Accessibility (always)
 
-Captions and transcripts for audio/video, alt text, sufficient color contrast, no information conveyed by color alone, keyboard-navigable interactions, plain language (roughly grade 8 reading level for general audiences), and readable fonts and sizes.
+Aim for WCAG 2.1 AA: captions and transcripts for audio/video, alt text, color contrast of at least 4.5:1 for normal text, no information conveyed by color alone, keyboard-navigable interactions, plain language (roughly grade 8 reading level for general audiences), and readable fonts and sizes.
 
 ## 7. Evaluation and iteration
 
-Provide: a short reaction survey (3–5 questions, including "What will you do differently?"), pre/post knowledge checks, and a 30–60 day behavior check (manager observation or self-report). Recommend a pilot with a few real learners before full rollout.
+Provide: a short reaction survey (3–5 questions, including "What will you do differently?"), pre/post knowledge checks, a 30–60 day behavior check (manager observation or self-report), and a Level 4 results metric agreed with the sponsor up front (e.g. error rate, time-to-competency, sales, incidents). Recommend a pilot with a few real learners before full rollout.
 
 ## Deliverables
 
