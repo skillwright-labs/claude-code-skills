@@ -1473,6 +1473,42 @@
       ],
       "description": "Vegetarian and vegan cooking: protein, B12 and key nutrients, tofu/legumes, substitutions, meal plans.",
       "category": "health"
+    },
+    {
+      "name": "bash-scripting",
+      "source": "./skills/bash-scripting",
+      "skills": [
+        "."
+      ],
+      "description": "Robust Bash: strict mode caveats, quoting, getopts, trap cleanup, safe file loops, portability, ShellCheck.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "regex-patterns",
+      "source": "./skills/regex-patterns",
+      "skills": [
+        "."
+      ],
+      "description": "Regex across engines: build, explain, test, replace; lookarounds, ReDoS, when not to use regex.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "home-repair-diy",
+      "source": "./skills/home-repair-diy",
+      "skills": [
+        "."
+      ],
+      "description": "Home repairs: DIY vs. pro, drywall, toilets, drains, safe electrical swaps, seasonal maintenance.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "moving-relocation",
+      "source": "./skills/moving-relocation",
+      "skills": [
+        "."
+      ],
+      "description": "Moving plans: week-by-week timeline, mover vetting and scams, packing system, address changes.",
+      "category": "lifestyle"
     }
   ]
 }

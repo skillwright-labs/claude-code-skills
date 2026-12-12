@@ -99,6 +99,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [php-development](skills/php-development) | PHP 8: PDO, escaping, password_hash, legacy upgrades |
 | [elixir-phoenix](skills/elixir-phoenix) | Elixir/Phoenix: OTP, Ecto, LiveView, ExUnit |
 | [csharp-programming](skills/csharp-programming) | C#: nullable, async pitfalls, LINQ, modern syntax |
+| [bash-scripting](skills/bash-scripting) | Bash: quoting, strict mode gotchas, safe loops, portability |
+| [regex-patterns](skills/regex-patterns) | Regex: write/explain across engines, ReDoS, replacements |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -196,6 +198,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [home-coffee-brewing](skills/home-coffee-brewing) | Coffee: brew recipes, fix sour/bitter, dial in espresso |
 | [sewing-basics](skills/sewing-basics) | Sewing: machine fixes, patterns, alterations, mending |
 | [plant-based-cooking](skills/plant-based-cooking) | Plant-based cooking: nutrients, tofu/legumes, veganize recipes |
+| [home-repair-diy](skills/home-repair-diy) | Home repair: DIY or pro, common fixes, maintenance checklist |
+| [moving-relocation](skills/moving-relocation) | Moving: timeline, vetting movers, packing, address changes |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
