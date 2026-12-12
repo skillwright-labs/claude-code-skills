@@ -15,7 +15,7 @@ Tenant (Microsoft Entra ID directory) → management groups → **subscriptions*
 
 ## 3. Identity and access
 
-- Enforce MFA for all users (Azure now requires MFA for portal, CLI and other management sign-ins).
+- Enforce MFA for all users (Azure now requires MFA for portal, CLI and other management sign-ins; workload identities are exempt, so automation should use managed identities or service principals, not user accounts).
 - Assign Azure RBAC roles at the narrowest scope (resource group or resource) to groups, not individuals; avoid Owner for daily work; use Privileged Identity Management for just-in-time admin where available.
 - **Managed identities** for apps to access other Azure resources (no secrets in code); otherwise store secrets in **Key Vault**, with RBAC on the vault.
 - Service principals with federated credentials (OIDC) for CI/CD (e.g. GitHub Actions) instead of client secrets.
@@ -23,10 +23,12 @@ Tenant (Microsoft Entra ID directory) → management groups → **subscriptions*
 ## 4. Choosing compute
 
 - **App Service**: managed web apps and APIs (code or containers), deployment slots, autoscale; simplest for typical web apps.
-- **Azure Functions**: event-driven serverless (HTTP, queues, timers); consumption or Flex Consumption plans for pay-per-use.
+- **Azure Functions**: event-driven serverless (HTTP, queues, timers); Flex Consumption is the pay-per-use plan for new apps (the Linux Consumption plan is legacy).
 - **Container Apps**: serverless containers with scale-to-zero, revisions, Dapr; good middle ground before Kubernetes.
 - **AKS**: full Kubernetes when you need it (more ops work).
 - **VMs**: lift-and-shift or special requirements; you patch and manage them.
+
+Quick starts: `az webapp up` deploys code to App Service; `az containerapp up --source .` builds and deploys to Container Apps.
 
 ## 5. Data and storage
 
@@ -42,7 +44,7 @@ Bicep (Azure-native, concise), Terraform (multi-cloud), or `azd` (Azure Develope
 
 ## 8. Cost control (set up on day one)
 
-- **Budgets with alerts** in Cost Management (at subscription or resource group scope).
+- **Budgets with alerts** in Cost Management (at subscription or resource group scope). Budgets only alert; they don't stop resources (action groups can automate a response).
 - Delete unused resources (orphaned disks, public IPs, old snapshots); auto-shutdown dev VMs; scale to zero where possible.
 - Right-size SKUs; reservations or savings plans for steady workloads; Azure Hybrid Benefit for existing Windows/SQL licenses.
 - Watch the free account: some services are free for 12 months or always-free up to limits; credits expire; review Cost Analysis weekly at first.

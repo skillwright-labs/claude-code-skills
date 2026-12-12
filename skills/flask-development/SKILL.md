@@ -59,7 +59,17 @@ def create_app(config_object="myapp.config.Config"):
 
     return app
 ```
-Extensions are created unbound and initialized in the factory; blueprints are imported inside it to avoid circular imports.
+```python
+# src/myapp/main/__init__.py
+from flask import Blueprint
+
+bp = Blueprint("main", __name__)
+
+@bp.get("/health")
+def health():
+    return {"status": "ok"}
+```
+Extensions are created unbound and initialized in the factory; blueprints are imported inside it to avoid circular imports. The JSON 404 handler suits APIs; for server-rendered sites, render a template instead.
 
 ## 3. Configuration and secrets
 
@@ -83,7 +93,13 @@ Migrations: `flask db init` once, then `flask db migrate -m "msg"`, **review the
 
 ## 5. Auth and security
 
-Hash passwords with `werkzeug.security.generate_password_hash`/`check_password_hash` (or argon2); Flask-Login for sessions (`login_required`, `current_user`, a `user_loader`); CSRF protection for forms (Flask-WTF `CSRFProtect`); production cookie settings (`SESSION_COOKIE_SECURE=True`, `SESSION_COOKIE_HTTPONLY=True`, `SESSION_COOKIE_SAMESITE="Lax"`); Jinja autoescaping (never mark user input `|safe`); ORM or parameterized queries; rate-limit login (Flask-Limiter); security headers via Flask-Talisman or the reverse proxy. For APIs used by other clients, token auth instead of cookie sessions, and narrowly configured CORS.
+Hash passwords with `werkzeug.security.generate_password_hash`/`check_password_hash` (or argon2); Flask-Login for sessions (`login_required`, `current_user`) with a user loader:
+```python
+@login_manager.user_loader
+def load_user(user_id):
+    return db.session.get(User, int(user_id))
+```
+ CSRF protection for forms (Flask-WTF `CSRFProtect`); production cookie settings (`SESSION_COOKIE_SECURE=True`, `SESSION_COOKIE_HTTPONLY=True`, `SESSION_COOKIE_SAMESITE="Lax"`); Jinja autoescaping (never mark user input `|safe`); ORM or parameterized queries; rate-limit login (Flask-Limiter); security headers via Flask-Talisman or the reverse proxy. For APIs used by other clients, token auth instead of cookie sessions, and narrowly configured CORS.
 
 ## 6. APIs
 
@@ -118,7 +134,7 @@ Flask supports `async def` views (install `flask[async]`), but each request stil
 
 ## 9. Deployment
 
-Never use the development server in production. Run Gunicorn (`gunicorn -w 4 -b 0.0.0.0:8000 "myapp:create_app()"`) behind Nginx or a platform load balancer; add Werkzeug's `ProxyFix` middleware when behind a proxy so scheme and client IPs are correct; serve static files via the proxy or a CDN; configure via environment variables; add a health route; log to stdout; containerize with a slim Python image.
+Never use the development server in production. Run Gunicorn (`gunicorn -w 4 -b 0.0.0.0:8000 "myapp:create_app()"`) behind Nginx or a platform load balancer; add Werkzeug's `ProxyFix` middleware when behind a proxy so scheme and client IPs are correct (`app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1)`, matching the number of proxies); serve static files via the proxy or a CDN; configure via environment variables; add a health route; log to stdout; containerize with a slim Python image.
 
 ## 10. Common errors
 

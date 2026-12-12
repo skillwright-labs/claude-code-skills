@@ -7,7 +7,7 @@ description: Write, debug and speed up MATLAB code for engineering, science and 
 
 ## 1. Context
 
-MATLAB release (e.g. R2024b, R2025a), toolboxes available (Signal Processing, Optimization, Statistics and Machine Learning, Simulink, etc.), whether GNU Octave compatibility matters, data sizes, and the exact error message with its line.
+MATLAB release (e.g. R2025b, R2026b), toolboxes available (Signal Processing, Optimization, Statistics and Machine Learning, Simulink, etc.), whether GNU Octave compatibility matters, data sizes, and the exact error message with its line.
 
 ## 2. Core concepts
 
@@ -56,15 +56,15 @@ xlabel("Time"); ylabel("Temperature (°C)"); title("Hourly mean temperature");
 grid on;
 exportgraphics(gcf, "temperature.png", "Resolution", 300);
 ```
-`tiledlayout`/`nexttile` for multiple plots, `hold on` to overlay, `legend`, and `exportgraphics` (vector PDF for papers).
+`tiledlayout`/`nexttile` for multiple plots, `hold on` to overlay, `legend`, and `exportgraphics` (for papers, vector output: `exportgraphics(gcf, "fig.pdf", "ContentType", "vector")`).
 
 ## 6. Numerical methods
 
 - Linear systems: `x = A \ b` (never `inv(A)*b`: slower and less accurate); check `cond(A)`.
 - ODEs: `[t, y] = ode45(@(t,y) [y(2); -9.81/L*sin(y(1))], [0 10], [pi/4; 0]);` (define `L` first); `ode15s` for stiff problems; tolerances via `odeset`.
-- Roots/optimization: `fzero`, `fminsearch`, `fmincon` (Optimization Toolbox), `lsqcurvefit`.
+- Roots/optimization: `fzero`, `fminsearch`, `fmincon` (Optimization Toolbox), `lsqcurvefit` (Optimization Toolbox).
 - Interpolation and fitting: `interp1(x, y, xq, "spline")`, `polyfit`/`polyval`, `fit` (Curve Fitting Toolbox).
-- Signals: `fft` (scale by length and build the frequency axis `f = (0:n-1)*(fs/n)`), `filter`, `designfilt`, `filtfilt` (zero-phase).
+- Signals: `fft` (scale by length and build the frequency axis `f = (0:n-1)*(fs/n)`), `filter`, `designfilt`, `filtfilt` (zero-phase; both Signal Processing Toolbox).
 
 ## 7. Performance
 
@@ -76,15 +76,16 @@ Breakpoints (click a line number), `dbstop if error`, step through, inspect work
 
 ## 9. Common errors
 
-- "Arrays have incompatible sizes for this operation": mixing row and column vectors or using `*` where `.*` was meant; check `size()`.
-- "Index exceeds the number of array elements": off-by-one or wrong loop bounds.
+- "Arrays have incompatible sizes for this operation": element-wise operands whose sizes can't broadcast (e.g. vectors of different lengths); check `size()`.
+- "Incorrect dimensions for matrix multiplication": `*` with mismatched inner dimensions, often where `.*` was meant.
+- "Index exceeds the number of array elements" / "Index in position 1 exceeds array bounds": off-by-one or wrong loop bounds.
 - "Unrecognized function or variable": not on the path, a typo, or a variable shadowing a function (`which name -all`).
 - "Undefined function for input arguments of type …": wrong type (e.g. cell instead of numeric: `cell2mat`, `str2double`).
 - "Array indices must be positive integers or logical values": index of 0 or a non-integer.
 
 ## 10. Porting to Python / Octave
 
-NumPy: 0-based indexing, `@` for matrix multiply and `*` element-wise, slices exclude the end (`a[0:3]` = MATLAB `a(1:3)`), row-major memory (MATLAB is column-major: use `order="F"` when reshaping to match), `scipy.integrate.solve_ivp` for ode45, `numpy.linalg.solve` for backslash, pandas for tables, matplotlib for plots. Octave runs much MATLAB code but lacks some newer features and most toolboxes.
+NumPy: 0-based indexing, `@` for matrix multiply and `*` element-wise, slices exclude the end (`a[0:3]` = MATLAB `a(1:3)`), row-major memory (MATLAB is column-major: use `order="F"` when reshaping to match), `scipy.integrate.solve_ivp` for ode45, `numpy.linalg.solve` for backslash, pandas for tables, matplotlib for plots. Octave runs much MATLAB code but lacks some newer features and most toolboxes (it doesn't enforce `arguments` blocks, and `"..."` creates char arrays rather than strings).
 
 ## Output
 

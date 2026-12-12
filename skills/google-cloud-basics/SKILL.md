@@ -29,7 +29,7 @@ Organization (with a Google Workspace or Cloud Identity domain) → folders → 
 - **GKE Autopilot**: managed Kubernetes billed per pod resources; use when you need Kubernetes.
 - **Compute Engine**: VMs for lift-and-shift or special needs (e2-micro in certain US regions is part of the free tier).
 
-Deploy a container: `gcloud run deploy myapp --source . --region us-central1` (builds with Cloud Build) or with a prebuilt image from Artifact Registry.
+Deploy a container: `gcloud run deploy myapp --source . --region us-central1` (builds with Cloud Build; failures often mean the build service account lacks roles; pass secrets with `--set-secrets=DB_PASS=db-pass:latest`) or with a prebuilt image from Artifact Registry.
 
 ## 5. Storage and databases
 
@@ -37,7 +37,7 @@ Cloud Storage buckets (Standard, Nearline, Coldline, Archive classes; lifecycle 
 
 ## 6. Networking
 
-VPC networks are global with regional subnets; firewall rules (deny by default ingress; avoid 0.0.0.0/0 on SSH/RDP: use IAP TCP forwarding or OS Login), Cloud NAT for private egress, Serverless VPC Access or Direct VPC egress for Cloud Run to reach private resources, external Application Load Balancer with Cloud Armor (WAF) and managed certificates.
+VPC networks are global with regional subnets; firewall rules (deny by default ingress; avoid 0.0.0.0/0 on SSH/RDP: use IAP TCP forwarding or OS Login), Cloud NAT for private egress, Direct VPC egress (preferred for new setups) or Serverless VPC Access for Cloud Run to reach private resources, external Application Load Balancer with Cloud Armor (WAF) and managed certificates.
 
 ## 7. Infrastructure as code
 
@@ -46,7 +46,7 @@ Terraform with the Google provider (state in a Cloud Storage bucket with version
 ## 8. Cost control (day one)
 
 - **Budgets and alerts** on the billing account (budgets alert; they don't stop spending by themselves; automated capping needs Pub/Sub + a function and is disruptive).
-- Free tier: always-free usage limits for some products (e.g. Cloud Run, Cloud Functions, e2-micro, Cloud Storage in certain regions) plus a trial credit for new accounts; check current limits.
+- Free tier: always-free usage limits for some products (e.g. Cloud Run including Cloud Run functions, e2-micro, Cloud Storage in certain regions) plus a trial credit for new accounts; check current limits.
 - Scale to zero (Cloud Run min instances 0 for non-latency-critical services), delete idle resources (unattached disks, static IPs, old snapshots), committed use discounts for steady workloads, Spot VMs for interruptible jobs.
 - BigQuery: on-demand queries bill per bytes scanned: partition, cluster and set maximum bytes billed.
 - Logging: excessive log volume costs money; exclusions and retention settings.
@@ -66,6 +66,7 @@ Organization policies (restrict public IPs, disable service account key creation
 - Cloud Run "container failed to start and listen on the port": app must listen on `$PORT` (default 8080) on `0.0.0.0`.
 - Quota exceeded: request increases or choose another region.
 - Billing account not linked: link billing to the project.
+- Can't create service account keys: organizations created since May 2024 enforce `iam.disableServiceAccountKeyCreation` by default; use attached service accounts or Workload Identity Federation instead.
 - `gcloud` using the wrong project: `gcloud config set project PROJECT_ID`.
 
 ## Output
