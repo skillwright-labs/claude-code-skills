@@ -13,19 +13,19 @@ Legal, tax and compliance specifics must be verified with the relevant authority
 
 ## 2. Should you start a new nonprofit?
 
-Alternatives: join or partner with an existing organization doing similar work, start as a project under a **fiscal sponsor** (they provide tax-exempt status and administration for a fee), or run informally first to test the idea. Starting a nonprofit means ongoing compliance, governance and fundraising work.
+Alternatives: join or partner with an existing organization doing similar work, start as a project under a **fiscal sponsor** (donations go to the sponsor's 501(c)(3), which keeps legal control of the funds and handles administration for a fee), or run informally first to test the idea. Starting a nonprofit means ongoing compliance, governance and fundraising work.
 
 ## 3. Formation basics (US example; verify)
 
-Incorporate as a nonprofit corporation in your state (articles of incorporation with required purpose and dissolution clauses), adopt bylaws, appoint a board, get an EIN, then apply for 501(c)(3) status with IRS Form 1023 (or the shorter 1023-EZ if eligible based on projected and actual gross receipts and assets thresholds); register with the state for charitable solicitation where required before fundraising. Other countries have their own processes (e.g. registering as a charity in England and Wales above an income threshold, or as a CIO).
+Incorporate as a nonprofit corporation in your state (articles of incorporation with required purpose and dissolution clauses), adopt bylaws, appoint a board, get an EIN, then apply for 501(c)(3) status with IRS Form 1023 (or the shorter 1023-EZ if projected and actual gross receipts are $50,000 or less a year, for the past and next 3 years, and assets $250,000 or less; file within 27 months of formation for retroactive exemption; some states don't accept 1023-EZ determinations); register with the state for charitable solicitation where required before fundraising. Other countries have their own processes (England and Wales: register with the Charity Commission if income exceeds £5,000, and a CIO must register at any income; Scotland: every charity registers with OSCR regardless of income; Canada: CRA registration and an annual T3010 return).
 
 ## 4. Governance
 
-The board holds legal and fiduciary responsibility (duties of care, loyalty, obedience): sets strategy, oversees finances, hires and evaluates the executive director, and fundraises. Good practice: 5–9+ members with diverse skills, term limits, conflict of interest policy (annual disclosure), regular meetings with agendas and minutes, financial reports each meeting, an annual budget approved by the board, and separation of board governance from staff management.
+The board holds legal and fiduciary responsibility (duties of care, loyalty, obedience): sets strategy, oversees finances, hires and evaluates the executive director, and fundraises. Good practice: 5–9+ members with diverse skills, term limits, conflict of interest policy (annual disclosure), regular meetings with agendas and minutes, financial reports each meeting, an annual budget approved by the board, and separation of board governance from staff management. 501(c)(3) organizations may never participate in political campaigns for or against candidates, lobbying must stay limited, and insiders may not receive excess benefits (private inurement).
 
 ## 5. Compliance calendar
 
-US: annual Form 990, 990-EZ or 990-N depending on gross receipts and assets (failure to file for three consecutive years revokes exemption automatically); state charitable registration renewals; payroll filings; keep records of donations. Donor acknowledgments: written acknowledgment required for single contributions of $250 or more (with the statement of whether goods or services were provided); quid pro quo disclosures for payments over $75 that are partly for goods or services. Other countries: annual returns and accounts to the regulator. Build a calendar with deadlines.
+US: annual Form 990, 990-EZ or 990-N depending on gross receipts and assets (990-N if gross receipts are normally $50,000 or less; 990-EZ if receipts are under $200,000 and assets under $500,000; private foundations file 990-PF) (failure to file for three consecutive years revokes exemption automatically); state charitable registration renewals; payroll filings; keep records of donations. Donor acknowledgments: written acknowledgment required for single contributions of $250 or more (with the statement of whether goods or services were provided); quid pro quo disclosures for payments over $75 that are partly for goods or services. Other countries: annual returns and accounts to the regulator. Build a calendar with deadlines.
 
 ## 6. Finance
 

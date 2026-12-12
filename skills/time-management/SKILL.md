@@ -47,7 +47,9 @@ Identify the cause:
 - **Aversive/boring**: pair with something pleasant, use a timer ("just 10 minutes"), body doubling (work alongside someone, in person or online).
 - **Perfectionism / fear of judgment**: aim for a rough first draft, set "good enough" criteria, share early.
 - **Unclear why it matters**: connect to the goal or let it go.
-Self-compassion reduces procrastination more than self-criticism.
+Research suggests self-compassion reduces procrastination more than self-criticism.
+
+**Deadline already at risk**: triage (what's the minimum that must be true by the deadline?), cut scope, ask for help, and renegotiate early with whoever set the deadline, with a new date you can meet.
 
 ## 8. Commitments and saying no
 

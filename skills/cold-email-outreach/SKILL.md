@@ -11,7 +11,7 @@ Who they're emailing (role, company type, situation), what they offer or want, w
 
 ## 2. Ethics and law (non-negotiable)
 
-Send only relevant, honest messages to people likely to benefit; no fake "Re:" or "Fwd:" subject lines, fake familiarity, misleading claims or purchased lists of dubious origin. Legal requirements vary: in the US, CAN-SPAM requires accurate headers and subject lines, a physical postal address and a working opt-out for commercial email; the EU/UK (GDPR, PECR) and Canada (CASL) are stricter about consent and lawful basis, especially for individuals. Point users to official guidance or a lawyer for their situation and honor opt-outs promptly.
+Send only relevant, honest messages to people likely to benefit; no fake "Re:" or "Fwd:" subject lines, fake familiarity, misleading claims or purchased lists of dubious origin. Legal requirements vary: in the US, CAN-SPAM requires accurate headers and subject lines, a physical postal address and a working opt-out for commercial email; in the UK, PECR lets you email corporate addresses B2B without prior consent if you identify yourself and offer an opt-out (sole traders and some partnerships count as individuals), and UK GDPR still needs a lawful basis such as legitimate interests; EU rules vary by country (Germany is strict even for B2B); Canada's CASL needs express or implied consent even for B2B (implied consent can cover a conspicuously published business address with no "no solicitation" notice, when the message relates to the person's role). Point users to official guidance or a lawyer for their situation. Under CAN-SPAM, honor opt-outs within 10 business days, keep the opt-out working for at least 30 days after sending, and identify commercial messages as ads where required.
 
 ## 3. Structure that gets replies
 
@@ -35,7 +35,10 @@ setup guides (case study here: [link]).
 Would it be useful if I shared the three changes that made the biggest difference?
 
 Sam
+
+Acme Analytics · 123 Example St, Springfield · Not relevant? Reply "no" and I won't email again.
 ```
+(US commercial email needs the postal address and opt-out; keep them in every template.)
 Avoid: long company intros, multiple asks, attachments in first emails, heavy formatting, links overload, and generic flattery.
 
 ## 4. Subject lines
@@ -52,7 +55,7 @@ Most replies come after follow-ups: 2–4 follow-ups spaced a few days to a week
 
 ## 7. Deliverability
 
-- Authenticate the sending domain: SPF, DKIM and DMARC (Gmail and Yahoo require these for bulk senders, plus one-click unsubscribe for marketing mail and spam complaint rates below about 0.3%).
+- Authenticate the sending domain: SPF, DKIM and DMARC (Gmail and Yahoo require these for bulk senders, meaning about 5,000+ messages a day to Gmail, plus one-click unsubscribe for marketing mail processed within 2 days and spam complaint rates kept under 0.1% and never reaching 0.3%; Outlook.com has had similar requirements since 2025).
 - Use a separate domain or subdomain for outbound if volume is significant (protects the main domain's reputation), warm it up gradually.
 - Low daily volumes per inbox, verified addresses (bounce rates under ~2%), no link shorteners, minimal links and images.
 - Monitor bounces, spam complaints and Google Postmaster Tools.

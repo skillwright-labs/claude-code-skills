@@ -9,7 +9,7 @@ description: Help founders build investor pitch decks and run an early-stage fun
 
 Company stage (idea, pre-seed, seed, Series A), industry, traction and key metrics, team, how much they want to raise and why (milestones the money buys), location (investor networks and legal norms differ), prior funding, and the current deck or outline.
 
-Legal and securities rules apply to fundraising (who you can raise from, how you advertise a raise, instrument terms): recommend a startup lawyer for documents and term sheets. Never inflate metrics or claim investors/customers you don't have: misrepresentation can be fraud and destroys trust in diligence.
+Legal and securities rules apply to fundraising (who you can raise from, how you advertise a raise, instrument terms): recommend a startup lawyer for documents and term sheets. In the US most raises rely on Regulation D: Rule 506(b) bans general solicitation (no public "we're raising" posts), while 506(c) allows it but requires verifying every investor is accredited; file Form D within 15 days of the first sale plus state notice filings. Ask counsel before posting publicly about a raise. Never inflate metrics or claim investors/customers you don't have: misrepresentation can be fraud and destroys trust in diligence.
 
 ## 2. Should you raise?
 
@@ -46,7 +46,7 @@ Tell a story: problem → insight → solution → proof → vision. Practice a 
 
 ## 7. Instruments and dilution (basics; verify with a lawyer)
 
-- **SAFE** (simple agreement for future equity): common for pre-seed/seed in the US; converts into equity at the next priced round, usually with a valuation cap and/or discount; post-money SAFEs make dilution easier to calculate.
+- **SAFE** (simple agreement for future equity): common for pre-seed/seed in the US; converts into equity at the next priced round, usually with a valuation cap and/or discount; post-money SAFEs make dilution easier to calculate, but each additional post-money SAFE dilutes the founders, not earlier SAFE holders: model all SAFEs stacked together.
 - **Convertible notes**: debt that converts; interest and maturity dates.
 - **Priced round**: sell shares at a set valuation; more legal work; board seats and protective provisions possible.
 - Model dilution in a cap table spreadsheet including option pool; typical seed rounds sell roughly 10–25% of the company (varies widely by market and period).
