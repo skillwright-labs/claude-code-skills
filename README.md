@@ -103,6 +103,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [regex-patterns](skills/regex-patterns) | Regex: write/explain across engines, ReDoS, replacements |
 | [nginx-configuration](skills/nginx-configuration) | nginx: proxy + HTTPS templates, location rules, 502 fixes |
 | [ansible-automation](skills/ansible-automation) | Ansible: idempotent playbooks, roles, Vault, debugging |
+| [figma-design](skills/figma-design) | Figma: Auto Layout, variants, variables, dev handoff |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -146,6 +147,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [youtube-channel-growth](skills/youtube-channel-growth) | YouTube: packaging, retention scripts, reading analytics |
 | [email-newsletter-marketing](skills/email-newsletter-marketing) | Newsletters: growth, welcome sequence, deliverability, monetization |
 | [obsidian-notes](skills/obsidian-notes) | Obsidian: vault design, templates, queries, sync |
+| [agile-scrum-jira](skills/agile-scrum-jira) | Agile/Jira: stories, sprint plans, JQL, retros |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -161,6 +163,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [academic-writing](skills/academic-writing) | Essays, theses, lit reviews, citation styles; never fabricated sources |
 | [guitar-learning](skills/guitar-learning) | Guitar: chord changes, strumming, barre chords, practice plans |
 | [chess-improvement](skills/chess-improvement) | Chess: thinking process, tactics, endgames, study plans (no live-game help) |
+| [poetry-writing](skills/poetry-writing) | Poetry: forms, scansion, revision, prompts |
+| [songwriting](skills/songwriting) | Songwriting: hooks, lyrics, chords, song rights |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |

@@ -1545,6 +1545,42 @@
       ],
       "description": "Obsidian PKM: vault structure, links/properties, templates, Bases/Dataview, plugins, sync.",
       "category": "productivity"
+    },
+    {
+      "name": "figma-design",
+      "source": "./skills/figma-design",
+      "skills": [
+        "."
+      ],
+      "description": "Figma: Auto Layout fixes, components and variants, variables and modes, prototyping, accessible handoff.",
+      "category": "design"
+    },
+    {
+      "name": "agile-scrum-jira",
+      "source": "./skills/agile-scrum-jira",
+      "skills": [
+        "."
+      ],
+      "description": "Scrum/Kanban and Jira: user stories, splitting, estimation, flow metrics, JQL, automation, retros.",
+      "category": "productivity"
+    },
+    {
+      "name": "poetry-writing",
+      "source": "./skills/poetry-writing",
+      "skills": [
+        "."
+      ],
+      "description": "Poetry: craft, line breaks, meter and scansion, forms (sonnet, villanelle, ghazal), revision, prompts.",
+      "category": "writing"
+    },
+    {
+      "name": "songwriting",
+      "source": "./skills/songwriting",
+      "skills": [
+        "."
+      ],
+      "description": "Original songwriting: structure, lyrics and prosody, melody, chord progressions, rights and splits.",
+      "category": "writing"
     }
   ]
 }
