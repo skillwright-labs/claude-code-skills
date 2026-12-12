@@ -168,6 +168,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [power-bi-dax](skills/power-bi-dax) | Power BI/DAX: models, measures, wrong totals |
 | [excel-vba-macros](skills/excel-vba-macros) | Excel VBA: macros written and debugged safely |
 | [tableau-dashboards](skills/tableau-dashboards) | Tableau: LODs, table calcs, fast dashboards |
+| [okr-goal-setting](skills/okr-goal-setting) | OKRs: write and run them well |
+| [meeting-facilitation](skills/meeting-facilitation) | Meetings: agendas, facilitation, fewer meetings |
+| [employee-onboarding](skills/employee-onboarding) | Onboarding: 30-60-90 plans and checklists |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -244,6 +247,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [golf-improvement](skills/golf-improvement) | Golf: fix your miss, practice plan, strategy |
 | [yoga-practice](skills/yoga-practice) | Yoga: sequences, modifications, safe practice |
 | [swimming-technique](skills/swimming-technique) | Swimming: breathing, freestyle, workouts |
+| [tennis-improvement](skills/tennis-improvement) | Tennis: stroke fixes, drills, tactics |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

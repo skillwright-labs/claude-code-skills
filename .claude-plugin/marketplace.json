@@ -1905,6 +1905,42 @@
       ],
       "description": "Swimming: water confidence, breathing, freestyle drills, other strokes, workouts, open water and triathlon.",
       "category": "sports"
+    },
+    {
+      "name": "okr-goal-setting",
+      "source": "./skills/okr-goal-setting",
+      "skills": [
+        "."
+      ],
+      "description": "OKRs: outcome key results with baselines, balancing, alignment, weekly check-ins, scoring, pitfalls, alternatives.",
+      "category": "productivity"
+    },
+    {
+      "name": "meeting-facilitation",
+      "source": "./skills/meeting-facilitation",
+      "skills": [
+        "."
+      ],
+      "description": "Meetings: async-or-not test, agendas with time boxes, facilitation techniques, decisions, dynamics, recurring types.",
+      "category": "productivity"
+    },
+    {
+      "name": "employee-onboarding",
+      "source": "./skills/employee-onboarding",
+      "skills": [
+        "."
+      ],
+      "description": "Onboarding: preboarding, day one, 30-60-90 plans, buddies, remote onboarding, role-specific tips, metrics.",
+      "category": "hr"
+    },
+    {
+      "name": "tennis-improvement",
+      "source": "./skills/tennis-improvement",
+      "skills": [
+        "."
+      ],
+      "description": "Tennis: grips, groundstrokes, serve and second serve, volleys, singles/doubles tactics, drills, tennis elbow.",
+      "category": "sports"
     }
   ]
 }
