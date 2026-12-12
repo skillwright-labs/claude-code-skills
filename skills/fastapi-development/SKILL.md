@@ -15,8 +15,15 @@ Python, FastAPI and Pydantic versions (v2 assumed), database and ORM (SQLAlchemy
 from typing import Annotated
 from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel, Field
-from sqlalchemy import select
 from sqlalchemy.orm import Session
+
+# assumes: Item (SQLAlchemy model) and SessionLocal (sessionmaker) defined elsewhere
+def get_db():
+    db = SessionLocal()
+    try:
+        yield db
+    finally:
+        db.close()
 
 router = APIRouter(prefix="/items", tags=["items"])
 
@@ -55,7 +62,7 @@ SQLAlchemy 2.0 style (`select()`, `Session.execute`, `Mapped[...]` typed models)
 
 ## 5. Auth and security
 
-OAuth2 password flow + JWT or session cookies, or API keys via a dependency; hash passwords with a modern algorithm (argon2/bcrypt via a maintained library such as pwdlib or passlib alternatives), short-lived access tokens, verify token signature/expiry/audience, authorization checks per resource. CORS configured with explicit origins (not `*` with credentials). Rate limiting at the proxy or with a library. Secrets from environment via `pydantic-settings`.
+OAuth2 password flow + JWT or session cookies, or API keys via a dependency; hash passwords with Argon2 via pwdlib (the FastAPI docs' current recommendation; avoid passlib, which is unmaintained), short-lived access tokens, verify token signature/expiry/audience, authorization checks per resource. CORS configured with explicit origins (not `*` with credentials). Rate limiting at the proxy or with a library. Secrets from environment via `pydantic-settings`.
 
 ## 6. Errors and responses
 
@@ -71,7 +78,7 @@ OAuth2 password flow + JWT or session cookies, or API keys via a dependency; has
 
 ## 9. Deployment
 
-`uvicorn app.main:app --host 0.0.0.0 --port 8000` behind a reverse proxy, or `fastapi run`; multiple workers via Uvicorn's `--workers` or Gunicorn with Uvicorn workers; health endpoint; structured logging; run migrations as a release step.
+`uvicorn app.main:app --host 0.0.0.0 --port 8000` behind a reverse proxy, or `fastapi run`; multiple workers via `fastapi run --workers N` or Gunicorn with the `uvicorn-worker` package; health endpoint; structured logging; run migrations as a release step.
 
 ## Output
 

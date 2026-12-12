@@ -7,7 +7,7 @@ description: Build and debug Laravel PHP applications, covering routing and cont
 
 ## 1. Context
 
-Laravel and PHP versions (`composer.json`, `php artisan --version`), front-end stack (Blade, Livewire, Inertia with Vue/React), auth setup (starter kit, Sanctum, Fortify), database, queue driver, and testing framework (Pest or PHPUnit). Follow the project's conventions and directory structure.
+Laravel and PHP versions (`composer.json`, `php artisan --version`), front-end stack (Blade, Livewire, Inertia with Vue/React), auth setup (Laravel 12+ React/Vue/Livewire starter kits; Breeze/Jetstream on older apps; Sanctum, Fortify), database, queue driver, and testing framework (Pest or PHPUnit). Follow the project's conventions and directory structure.
 
 ## 2. Routes, controllers, validation
 
@@ -18,6 +18,11 @@ Route::middleware('auth')->group(function () {
 });
 
 // app/Http/Requests/StoreProjectRequest.php
+public function authorize(): bool
+{
+    return true; // make:request generates false (403); use a policy check if needed
+}
+
 public function rules(): array
 {
     return [
@@ -44,7 +49,7 @@ Use Form Requests for validation and `$request->validated()` (never `$request->a
 
 ## 4. Authorization
 
-Policies per model (`php artisan make:policy ProjectPolicy --model=Project`), `$this->authorize('update', $project)` or `Gate::authorize`, `@can` in Blade; always scope queries to the current user/tenant. Never trust IDs from the request without an authorization check.
+Policies per model (`php artisan make:policy ProjectPolicy --model=Project`), `Gate::authorize('update', $project)` (Laravel 11+ base controllers lack the `AuthorizesRequests` trait; add it to use `$this->authorize`), `@can` in Blade; always scope queries to the current user/tenant. Never trust IDs from the request without an authorization check.
 
 ## 5. Front end
 

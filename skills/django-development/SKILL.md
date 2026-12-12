@@ -7,7 +7,7 @@ description: Build and debug Django web apps and APIs, covering project structur
 
 ## 1. Context
 
-Django and Python versions, DRF or Django Ninja if any, database (PostgreSQL recommended for production), settings structure, how the app is run and deployed. Follow existing app boundaries and code style.
+Django and Python versions (Django 6.0 requires Python 3.12+; 5.2 is the current LTS), DRF or Django Ninja if any, database (PostgreSQL recommended for production), settings structure, how the app is run and deployed. Follow existing app boundaries and code style.
 
 ## 2. Models and migrations
 
@@ -26,7 +26,7 @@ class Order(models.Model):
         ordering = ["-created_at"]
         constraints = [models.CheckConstraint(condition=models.Q(total__gte=0), name="order_total_non_negative")]
 ```
-(`CheckConstraint(condition=...)` is the Django 5.1+ spelling; older versions use `check=`.) Use `DecimalField` for money, explicit `on_delete`, `related_name`s, constraints in the database. Migrations: `makemigrations`, review the generated file, `migrate`; data migrations with `RunPython` (use `apps.get_model`, not direct imports); for large tables plan zero-downtime changes (add nullable column → backfill → add constraint). Don't edit migrations that have been applied elsewhere.
+(`condition=` is required from Django 6.0; 5.1–5.2 also accept the deprecated `check=`; before 5.1 only `check=`.) Use `DecimalField` for money, explicit `on_delete`, `related_name`s, constraints in the database. Migrations: `makemigrations`, review the generated file, `migrate`; data migrations with `RunPython` (use `apps.get_model`, not direct imports); for large tables plan zero-downtime changes (add nullable column → backfill → add constraint). Don't edit migrations that have been applied elsewhere.
 
 ## 3. ORM performance
 
@@ -52,7 +52,7 @@ Settings per environment from environment variables (django-environ or plain `os
 
 ## 8. Deployment
 
-Gunicorn/uvicorn (ASGI for async), static files with WhiteNoise or a CDN (`collectstatic`), media files in object storage, migrations run as a release step, background jobs with Celery/RQ/Django's tasks framework where available, logging and error tracking (Sentry).
+Gunicorn/uvicorn (ASGI for async), static files with WhiteNoise or a CDN (`collectstatic`), media files in object storage, migrations run as a release step, background jobs with Celery/RQ, or the Django 6.0+ `django.tasks` API (it ships no worker: needs a third-party backend such as django-tasks' database backend), logging and error tracking (Sentry).
 
 ## Output
 
