@@ -16,7 +16,7 @@ Default to written, asynchronous communication for updates, proposals and decisi
 - Proposals as short docs with comments (e.g. "RFC" or "one-pager") instead of meetings.
 - A decision log (what was decided, why, by whom, date) so people in other time zones aren't left behind.
 - Documentation as the source of truth (handbook, how-tos, project pages); "If it isn't written down, it didn't happen."
-- Record important meetings and summarize them.
+- Record important meetings (announce it and get consent; some US states require all-party consent) and summarize them.
 
 ## 3. Channel norms
 
@@ -24,7 +24,7 @@ Agree what goes where: chat for quick, low-stakes coordination; project tools fo
 
 ## 4. Working agreements
 
-Core overlap hours (if time zones allow), availability visible in calendars and status, focus time protected, meeting-free blocks, how to signal urgency, how vacations and coverage work. Write them down and review quarterly.
+Core overlap hours (if time zones allow), availability visible in calendars and status, focus time protected, meeting-free blocks, how to signal urgency, how vacations and coverage work. Write them down and review quarterly. Remote employees generally fall under their own state or country's employment law, and some (e.g. California Labor Code 2802) require reimbursing necessary remote work expenses.
 
 ## 5. Meetings across time zones
 
@@ -36,7 +36,7 @@ Regular one-on-ones (even more important remotely), team rituals (weekly demos, 
 
 ## 7. Outcomes over activity
 
-Set clear goals and expectations (what does good work look like?), measure results, not online status or hours; avoid surveillance software (keystroke loggers, screenshots), which damages trust and often doesn't measure real performance (and can raise legal/privacy issues). Make work visible through demos and written updates.
+Set clear goals and expectations (what does good work look like?), measure results, not online status or hours; avoid surveillance software (keystroke loggers, screenshots), which damages trust and often doesn't measure real performance (and can trigger legal duties: e.g. New York's electronic monitoring law requires written notice at hire, acknowledgment and posting; Connecticut and Delaware have notice laws; GDPR requires proportionality and often a DPIA; CCPA rights apply in California). Make work visible through demos and written updates.
 
 ## 8. Hybrid fairness
 
@@ -48,7 +48,7 @@ Equipment ready before day one, structured first week with scheduled introductio
 
 ## 10. Wellbeing
 
-Encourage boundaries (no expectation of replies outside working hours; schedule-send messages), notice signs of isolation or burnout (withdrawal, slower responses, cameras always off where they used to be on, irritability) and ask kindly, model taking vacation, support ergonomic home setups, and share mental health resources the company offers.
+Encourage boundaries (no expectation of replies outside working hours; schedule-send messages; off-hours work by non-exempt US staff can be paid time under the FLSA, and right-to-disconnect laws exist in places such as Australia and Ontario), notice signs of isolation or burnout (withdrawal, slower responses, cameras always off where they used to be on, irritability) and ask kindly, model taking vacation, support ergonomic home setups, and share mental health resources the company offers.
 
 ## 11. Conflict and performance
 

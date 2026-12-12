@@ -11,7 +11,7 @@ Role (manager, employee, peer), the situation (annual review, promotion case, un
 
 Performance management actions that affect employment (PIPs, warnings, terminations) should follow company policy and involve HR; employment law varies by location.
 
-## 2. Giving feedback (SBI)
+## 2. Giving feedback (SBI, from the Center for Creative Leadership)
 
 **Situation** (when/where), **Behavior** (observable, not personality), **Impact** (on work, team, customers), then a question or request.
 - Redirecting: "In Tuesday's client call (S), you interrupted the client twice while they were explaining the issue (B). They seemed frustrated and we didn't learn the full problem (I). What was going on for you? Next time, could you let them finish before responding?"
@@ -41,7 +41,7 @@ Show sustained performance at the next level's expectations (map evidence to the
 
 ## 7. Underperformance
 
-Clarify expectations in writing first, explore causes (skills, unclear priorities, workload, personal issues, fit), offer support and resources, set measurable goals with timelines, and follow up regularly. If a formal performance improvement plan (PIP) is used, make goals specific and achievable, provide real support, document honestly, and involve HR. Treat people with dignity throughout; sometimes the right outcome is a different role or an exit handled respectfully.
+Clarify expectations in writing first, explore work-related causes (skills, unclear priorities, workload, fit); if health or personal matters come up, don't probe: refer to HR for accommodation or leave options, offer support and resources, set measurable goals with timelines, and follow up regularly. Have HR review any PIP, especially if the employee recently complained, took leave or asked for an accommodation (retaliation risk). If a formal performance improvement plan (PIP) is used (often 30–90 days), make goals specific and achievable, provide real support, document honestly, and involve HR. Treat people with dignity throughout; sometimes the right outcome is a different role or an exit handled respectfully.
 
 ## 8. Receiving feedback
 

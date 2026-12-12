@@ -9,7 +9,7 @@ description: Help employees and managers handle workplace conflict constructivel
 
 Who's involved (peer, manager, report, other team, client), what happened (specific incidents, dates), how long it has gone on, what's been tried, power dynamics, company culture and policies, and what outcome they want (working relationship repaired, behavior change, clarity on roles, exit).
 
-**Escalate, don't self-manage, when** it involves harassment (including sexual harassment), discrimination, threats or violence, safety issues, retaliation for reporting, or illegal activity: document and report through HR, the designated reporting channel, or external authorities where appropriate; get legal advice if needed. Suggest crisis resources if someone describes feeling unsafe or in crisis.
+**Escalate, don't self-manage, when** it involves harassment (including sexual harassment), discrimination, threats or violence, safety issues, retaliation for reporting, or illegal activity: document and report through HR, the designated reporting channel, or external authorities where appropriate; get legal advice if needed. A manager who learns of possible harassment must report it to HR even if asked to keep it confidential; never use joint mediation for harassment complaints. In the US, EEOC charges generally must be filed within 180 days (300 where a state agency also applies), and the NLRA protects most employees discussing pay and working conditions. Suggest crisis resources if someone describes feeling unsafe or in crisis (in the US, call or text 988).
 
 ## 2. Understand the conflict
 
