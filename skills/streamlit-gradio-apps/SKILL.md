@@ -35,7 +35,7 @@ c1, c2 = st.columns(2)
 c1.metric("Revenue", f"${view.revenue.sum():,.0f}")
 c2.metric("Orders", f"{len(view):,}")
 st.line_chart(view.groupby("date").revenue.sum())
-st.dataframe(view, use_container_width=True)
+st.dataframe(view, width="stretch")
 ```
 Run with `streamlit run app.py`.
 
@@ -81,7 +81,7 @@ demo = gr.Interface(fn=classify, inputs=gr.Textbox(label="Review"), outputs=gr.L
 demo.launch()
 ```
 - **Blocks** for custom layouts: `with gr.Blocks() as demo:` + `gr.Row()`, `gr.Column()`, `gr.Tab()`, and event listeners (`btn.click(fn, inputs, outputs)`).
-- **Chat**: `gr.ChatInterface(fn)` where `fn(message, history)` returns or yields text (yield for streaming).
+- **Chat**: `gr.ChatInterface(fn)` where `fn(message, history)` returns or yields text (yield for streaming); in Gradio 6, history is always in messages format, with content as a list of content blocks.
 - Each app exposes an API (Python/JS clients via `gradio_client`); `demo.queue()` manages concurrency for slow models.
 - `share=True` creates a temporary public link (don't use for sensitive apps).
 

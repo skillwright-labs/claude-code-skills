@@ -7,7 +7,7 @@ description: Use SQLAlchemy 2.0 effectively in Python applications, covering eng
 
 ## 1. Context
 
-Database and driver (psycopg 3, asyncpg, mysqlclient/PyMySQL, sqlite), framework (FastAPI, Flask, scripts, Celery), sync or async, SQLAlchemy version (2.0 style strongly preferred), and existing models or legacy 1.x code.
+Database and driver (psycopg 3, asyncpg, mysqlclient/PyMySQL, sqlite), framework (FastAPI, Flask, scripts, Celery), sync or async, SQLAlchemy version (2.0/2.1 style strongly preferred), and existing models or legacy 1.x code.
 
 ## 2. Engine, models, session
 
@@ -98,7 +98,7 @@ Flask: Flask-SQLAlchemy 3.x supports 2.0-style queries (`db.session.execute(db.s
 
 ## 8. Async
 
-`create_async_engine("postgresql+asyncpg://...")`, `async_sessionmaker`, `AsyncSession`; `await session.execute(...)`, `await session.scalars(...)`; lazy loading doesn't work implicitly: use eager loading (`selectinload`), `AsyncAttrs` with `await obj.awaitable_attrs.posts`, or `raiseload` to catch mistakes. Use `expire_on_commit=False`.
+install `sqlalchemy[asyncio]` (2.1 no longer pulls in greenlet), then `create_async_engine("postgresql+asyncpg://...")`, `async_sessionmaker`, `AsyncSession`; `await session.execute(...)`, `await session.scalars(...)`; lazy loading doesn't work implicitly: use eager loading (`selectinload`), `AsyncAttrs` with `await obj.awaitable_attrs.posts`, or `raiseload` to catch mistakes. Use `expire_on_commit=False`.
 
 ## 9. Alembic migrations
 

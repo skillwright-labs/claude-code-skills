@@ -7,10 +7,10 @@ description: Model, query and migrate databases from TypeScript with Prisma ORM 
 
 ## 1. Context
 
-Database (PostgreSQL, MySQL, SQLite, SQL Server, MongoDB for Prisma), framework (Next.js, Remix/React Router, NestJS, Express, Hono), runtime (Node, Bun, serverless, edge), team SQL comfort, and existing schema.
+Database (PostgreSQL, MySQL, SQLite, SQL Server, MongoDB for Prisma 6 only; Prisma 7 has no MongoDB support), framework (Next.js, Remix/React Router, NestJS, Express, Hono), runtime (Node, Bun, serverless, edge), team SQL comfort, and existing schema.
 
 **Choosing**:
-- **Prisma**: declarative `schema.prisma`, generated fully-typed client, great DX and migrations, Prisma Studio; abstracts SQL more; Prisma 7 moved to a TypeScript-based query engine with driver adapters (check current docs, as setup changed across versions).
+- **Prisma**: declarative `schema.prisma`, generated fully-typed client, great DX and migrations, Prisma Studio; abstracts SQL more; Prisma 7 is Rust-free: every client needs a driver adapter (e.g. `@prisma/adapter-pg`), CLI config lives in `prisma.config.ts` (seed under `migrations.seed`), the generator is `provider = "prisma-client"` with a required `output` path, and `.env` isn't loaded automatically (check current docs; Prisma 8 is in release candidate).
 - **Drizzle**: schema in TypeScript, SQL-like query builder plus a relational query API, thin runtime, very edge/serverless friendly; you think in SQL.
 Both are solid; pick by team preference for abstraction vs. SQL closeness.
 
@@ -50,7 +50,7 @@ const posts = await prisma.post.findMany({
 
 ```ts
 import { pgTable, text, integer, boolean, timestamp, index, serial } from "drizzle-orm/pg-core";
-import { relations } from "drizzle-orm";
+import { relations } from "drizzle-orm";   // stable 0.x API; Drizzle 1.0 (RC) uses defineRelations and drizzle({ relations })
 
 export const users = pgTable("users", {
   id: text("id").primaryKey(),
@@ -83,7 +83,7 @@ const withAuthors = await db.query.posts.findMany({ with: { author: true }, limi
 
 ## 4. Migrations
 
-- **Prisma**: `prisma migrate dev --name add_posts` (creates SQL migration, applies locally, regenerates client); `prisma migrate deploy` in CI/production; never `migrate dev` or `db push` against production; review generated SQL; `prisma db pull` to introspect existing databases.
+- **Prisma**: `prisma migrate dev --name add_posts` (creates and applies the SQL migration; in Prisma 7 it no longer runs `prisma generate` or seeding, so run them yourself); `prisma migrate deploy` in CI/production; never `migrate dev` or `db push` against production; review generated SQL; `prisma db pull` to introspect existing databases.
 - **Drizzle**: `drizzle-kit generate` (SQL files from schema diff) + `drizzle-kit migrate`, or `drizzle-kit push` for quick prototyping only; `drizzle-kit pull` to introspect.
 - Both: commit migrations; for zero-downtime changes use expand/contract (add nullable column → backfill → enforce constraint → remove old column later); renames can be generated as drop+add: edit the migration to rename instead of losing data.
 

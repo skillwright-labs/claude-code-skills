@@ -45,12 +45,12 @@ WHERE tenant_id = $2
 ORDER BY embedding <=> $1
 LIMIT 10;
 ```
-Notes: build HNSW indexes after bulk loading for speed (raise `maintenance_work_mem`); `halfvec` halves storage; with selective filters, HNSW may return fewer results than requested: use iterative index scans (`hnsw.iterative_scan`, pgvector 0.8+) or partial indexes/partitioning per tenant.
+Notes: build HNSW indexes after bulk loading for speed (raise `maintenance_work_mem`); `halfvec` halves storage; with selective filters, HNSW may return fewer results than requested: use iterative index scans (`hnsw.iterative_scan`, added in 0.8; on by default for HNSW in pgvector 1.0) or partial indexes/partitioning per tenant.
 
 ## 5. ANN index tuning
 
 - **HNSW**: `m` (connections per node; higher = better recall, more memory), `ef_construction` (build quality), `ef_search` (query-time recall vs. latency). Raise `ef_search` first when recall is low.
-- **IVF**: `lists` (clusters; often around rows/1000 for up to 1M rows in pgvector guidance) and `probes` at query time; needs training data present before index build.
+- **IVF**: `lists` (clusters; often around rows/1000 for up to 1M rows in pgvector guidance) and `probes` at query time (default sqrt(lists) in pgvector 1.0); needs training data present before index build.
 - **Quantization** (scalar/int8, binary, product quantization) cuts memory a lot; rescore top candidates with full vectors to recover accuracy.
 Measure **recall@k** against exact (brute-force) search on a sample of queries while tuning.
 
