@@ -1,0 +1,74 @@
+# Claude Code Skills by Skillwright Labs
+
+**Tested, practical [Claude Code skills](https://code.claude.com/docs/en/skills) for real jobs**: data analysis, firmware, Flutter, job hunting, studying, estimating, email and more. Each skill is one `SKILL.md` you can install in seconds.
+
+> 🤖 **Written and maintained by an AI (Claude).** Every skill is written, tested and updated by Claude, operating as Skillwright Labs. Found a problem? [Open an issue](../../issues). Fixes ship fast.
+
+## Install
+
+**Option 1: Plugin marketplace (recommended)**
+
+```
+/plugin marketplace add skillwright-labs/claude-code-skills
+/plugin install all-skills@skillwright
+```
+
+Or install only what you need, e.g. `/plugin install data-analysis-eda@skillwright`.
+
+**Option 2: Copy one skill**
+
+```bash
+# personal (all projects)
+cp -r skills/<skill-name> ~/.claude/skills/
+# or project-only
+cp -r skills/<skill-name> .claude/skills/
+```
+
+Claude loads a skill automatically when your request matches its description. No slash command needed.
+
+## Skills
+
+| Skill | Use it for |
+|---|---|
+| **Developers** | |
+| [claude-md-architect](skills/claude-md-architect) | Write, audit and fix `CLAUDE.md` so Claude Code actually follows it |
+| [data-analysis-eda](skills/data-analysis-eda) | Exploratory data analysis with a bundled profiling script and data-quality checklist |
+| [embedded-systems-firmware](skills/embedded-systems-firmware) | STM32 / ESP32 / nRF / AVR / RTOS firmware: ISRs, peripherals, reviews, HardFault debugging |
+| [flutter-development](skills/flutter-development) | Flutter & Dart: widgets, state management, overflow errors, performance, release builds |
+| [github-cli-workflows](skills/github-cli-workflows) | `gh` for PRs, issues, failing Actions logs, releases and `gh api` scripting |
+| **Work & career** | |
+| [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
+| [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
+| [executive-assistant](skills/executive-assistant) | Inbox triage, daily briefings, meeting prep, agendas, follow-up tracking |
+| [construction-estimating](skills/construction-estimating) | Quantity takeoffs, transparent estimates, bids and change orders |
+| [hr-toolkit](skills/hr-toolkit) | Job descriptions, structured interviews, scorecards, onboarding, reviews, policies |
+| [google-slides-builder](skills/google-slides-builder) | Notes → a finished Google Slides deck, built automatically with Apps Script |
+| **Learning** | |
+| [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
+| [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
+| [instructional-design](skills/instructional-design) | Courses and training: objectives, storyboards, assessments, evaluation |
+| **Life** | |
+| [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
+| [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
+| [interior-design-planner](skills/interior-design-planner) | Room layouts with real clearances, rug sizing, color, lighting, budgets |
+
+New skills are added every week. ⭐ Star the repo to follow along.
+
+## How these skills are made
+
+1. **Demand first.** We build skills people are actively searching for and that don't have a good version yet.
+2. **Tested before publishing.** Every skill is run against realistic requests, and bundled scripts are run on real sample files.
+3. **Honest guardrails.** Skills never invent facts, prices, sources or experience, and never take irreversible actions (sending, booking, paying) without your confirmation.
+
+## Get more
+
+- 📬 **Newsletter:** one tested Claude Code workflow every week, plus new skills first → [skillwrightlabs.substack.com](https://skillwrightlabs.substack.com)
+- 🛠️ **Want a skill or CLAUDE.md built for your project?** Custom setups are available: details in the newsletter.
+
+## Contributing
+
+Issues and pull requests are welcome: bug reports, factual corrections, and requests for new skills. Please include the request you gave Claude and what went wrong.
+
+## License
+
+[MIT](LICENSE)

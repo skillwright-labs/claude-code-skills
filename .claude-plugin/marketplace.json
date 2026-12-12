@@ -1,0 +1,173 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "skillwright",
+  "owner": {
+    "name": "Skillwright Labs",
+    "url": "https://github.com/skillwright-labs"
+  },
+  "metadata": {
+    "description": "Tested Claude Code skills for real jobs: data analysis, firmware, Flutter, job hunting, exams, estimating, email and more."
+  },
+  "plugins": [
+    {
+      "name": "all-skills",
+      "displayName": "Skillwright: all skills",
+      "source": "./",
+      "description": "Every skill in this collection in one install.",
+      "category": "bundle"
+    },
+    {
+      "name": "cheap-flights-finder",
+      "source": "./skills/cheap-flights-finder",
+      "skills": [
+        "."
+      ],
+      "description": "Find cheap flights: flexible dates, nearby airports, split tickets, total-cost comparison, book-now-or-wait.",
+      "category": "travel"
+    },
+    {
+      "name": "claude-md-architect",
+      "source": "./skills/claude-md-architect",
+      "skills": [
+        "."
+      ],
+      "description": "Write, audit and fix CLAUDE.md files so Claude Code actually follows them.",
+      "category": "claude-code"
+    },
+    {
+      "name": "job-application-tailor",
+      "source": "./skills/job-application-tailor",
+      "skills": [
+        "."
+      ],
+      "description": "Tailor your resume and cover letter to a job posting, honestly, with ATS keyword matching.",
+      "category": "career"
+    },
+    {
+      "name": "fantasy-football-advisor",
+      "source": "./skills/fantasy-football-advisor",
+      "skills": [
+        "."
+      ],
+      "description": "Start/sit, waiver wire, FAAB, trades and draft strategy for fantasy football.",
+      "category": "sports"
+    },
+    {
+      "name": "exam-prep-coach",
+      "source": "./skills/exam-prep-coach",
+      "skills": [
+        "."
+      ],
+      "description": "Study plans, practice questions, Anki flashcards and quiz mode from your own course material.",
+      "category": "education"
+    },
+    {
+      "name": "email-writer",
+      "source": "./skills/email-writer",
+      "skills": [
+        "."
+      ],
+      "description": "Short, clear emails that get replies: outreach, follow-ups, saying no, complaints, negotiation.",
+      "category": "writing"
+    },
+    {
+      "name": "data-analysis-eda",
+      "source": "./skills/data-analysis-eda",
+      "skills": [
+        "."
+      ],
+      "description": "Exploratory data analysis with a bundled profiling script and a data-quality checklist.",
+      "category": "data"
+    },
+    {
+      "name": "embedded-systems-firmware",
+      "source": "./skills/embedded-systems-firmware",
+      "skills": [
+        "."
+      ],
+      "description": "Embedded C/C++ firmware for STM32, ESP32, nRF, AVR and RTOS: ISRs, peripherals, reviews, debugging.",
+      "category": "embedded"
+    },
+    {
+      "name": "flutter-development",
+      "source": "./skills/flutter-development",
+      "skills": [
+        "."
+      ],
+      "description": "Flutter and Dart: widgets, state management, layout errors, performance, testing, release.",
+      "category": "mobile"
+    },
+    {
+      "name": "executive-assistant",
+      "source": "./skills/executive-assistant",
+      "skills": [
+        "."
+      ],
+      "description": "Inbox triage, daily briefings, meeting prep, agendas, scheduling and follow-up tracking.",
+      "category": "productivity"
+    },
+    {
+      "name": "construction-estimating",
+      "source": "./skills/construction-estimating",
+      "skills": [
+        "."
+      ],
+      "description": "Quantity takeoffs, transparent cost estimates, bids and change orders for construction projects.",
+      "category": "construction"
+    },
+    {
+      "name": "essay-writing-coach",
+      "source": "./skills/essay-writing-coach",
+      "skills": [
+        "."
+      ],
+      "description": "Thesis, outline and draft feedback for essays, research papers and college applications.",
+      "category": "education"
+    },
+    {
+      "name": "github-cli-workflows",
+      "source": "./skills/github-cli-workflows",
+      "skills": [
+        "."
+      ],
+      "description": "GitHub CLI (gh) for PRs, issues, Actions debugging, releases and gh api scripting.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "google-slides-builder",
+      "source": "./skills/google-slides-builder",
+      "skills": [
+        "."
+      ],
+      "description": "Turn notes or a topic into a Google Slides deck, built automatically with Apps Script.",
+      "category": "productivity"
+    },
+    {
+      "name": "hr-toolkit",
+      "source": "./skills/hr-toolkit",
+      "skills": [
+        "."
+      ],
+      "description": "Job descriptions, structured interviews, scorecards, onboarding, reviews, PIPs and policies.",
+      "category": "hr"
+    },
+    {
+      "name": "instructional-design",
+      "source": "./skills/instructional-design",
+      "skills": [
+        "."
+      ],
+      "description": "Courses and training: objectives, Bloom's verbs, storyboards, assessments, evaluation.",
+      "category": "education"
+    },
+    {
+      "name": "interior-design-planner",
+      "source": "./skills/interior-design-planner",
+      "skills": [
+        "."
+      ],
+      "description": "Room layouts with real clearances, rug and furniture sizing, color, lighting and budgets.",
+      "category": "home"
+    }
+  ]
+}
