@@ -30,8 +30,8 @@ Work carefully and verify: substitute solutions back into the original equation,
 ## 4. Common topics and pitfalls
 
 - **Fractions**: common denominators for addition, multiply across, divide by multiplying by the reciprocal.
-- **Algebra**: do the same operation to both sides; distribute negatives; factor before cancelling; check for extraneous solutions with square roots and rational equations; inequalities flip when multiplying/dividing by a negative.
-- **Functions**: domain/range, composition order, inverse functions (swap and solve), transformations.
+- **Algebra**: do the same operation to both sides; distribute negatives; factor before cancelling; check for extraneous solutions with square roots, logarithms and rational equations; inequalities flip when multiplying/dividing by a negative.
+- **Functions**: domain/range, composition order, inverse functions (swap and solve; restrict the domain if the function isn't one-to-one), transformations.
 - **Geometry**: label diagrams, use known theorems (Pythagoras, similar triangles, angle rules), justify steps in proofs.
 - **Trigonometry**: SOH-CAH-TOA, unit circle, radians vs. degrees (check calculator mode), identities, all solutions in an interval.
 - **Calculus**: limits (direct substitution, factoring, L'Hôpital where appropriate), derivative rules (chain rule is the most common error), related rates (draw and label, differentiate before substituting), integrals (+C for indefinite integrals, u-substitution, check by differentiating), units of rates and areas.

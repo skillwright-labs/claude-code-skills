@@ -33,11 +33,11 @@ df = (
     df.rename(columns=str.lower)
       .assign(
           email=lambda d: d["email"].str.strip().str.lower(),
-          amount=lambda d: pd.to_numeric(d["amount"].str.replace(r"[$,]", "", regex=True), errors="coerce"),
-          ordered_at=lambda d: pd.to_datetime(d["ordered_at"], utc=True),
+          amount=lambda d: pd.to_numeric(d["amount"].astype("string").str.replace(r"[$,]", "", regex=True), errors="coerce"),
+          ordered_at=lambda d: pd.to_datetime(d["ordered_at"], utc=True),  # assumes naive times are UTC; else tz_localize first
       )
       .drop_duplicates(subset=["order_id"])
-      .query("amount >= 0")
+      .query("amount >= 0 or amount.isna()", engine="python")  # keep NaN amounts on purpose; decide below
 )
 ```
 Decide explicitly how to handle missing values (drop, fill with a meaningful value, or keep and flag); report how many rows each step removes; keep IDs and ZIP codes as strings (leading zeros); handle time zones explicitly (`tz_localize`, `tz_convert`).

@@ -43,7 +43,7 @@ Guide students to solve problems themselves on graded work (hints, questions, pa
 
 ## 4. Significant figures and units
 
-Multiplication/division: fewest significant figures; addition/subtraction: fewest decimal places; keep extra digits in intermediate steps and round at the end; dimensional analysis for conversions.
+Multiplication/division: fewest significant figures; addition/subtraction: fewest decimal places; exact/counted numbers and defined constants don't limit sig figs; keep extra digits in intermediate steps and round at the end; dimensional analysis for conversions.
 
 ## 5. Lab reports
 

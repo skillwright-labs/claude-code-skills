@@ -58,7 +58,7 @@ contract SimpleVault is ReentrancyGuard {
     }
 }
 ```
-Checks → effects → interactions, `SafeERC20` for non-standard tokens, custom errors, events for every state change, `immutable`/`constant` where possible.
+This vault does not support rebasing tokens (e.g. stETH-style). Checks → effects → interactions, `SafeERC20` for non-standard tokens, custom errors, events for every state change, `immutable`/`constant` where possible.
 
 ## 3. Vulnerability checklist
 
@@ -75,7 +75,7 @@ Checks → effects → interactions, `SafeERC20` for non-standard tokens, custom
 
 ## 4. Testing
 
-Foundry: unit tests in Solidity (`forge test`), fuzz tests (random inputs), invariant tests (e.g. total deposits equal token balance), fork tests against mainnet state, `vm.expectRevert`, `vm.prank`; Hardhat: TypeScript tests with ethers/viem. Aim for meaningful invariants, not just line coverage.
+Foundry: unit tests in Solidity (`forge test`), fuzz tests (random inputs), invariant tests (e.g. token balance ≥ sum of user balances; tokens can be sent directly to the contract), fork tests against mainnet state, `vm.expectRevert`, `vm.prank`; Hardhat: TypeScript tests with ethers/viem. Aim for meaningful invariants, not just line coverage.
 
 ## 5. Static analysis and review
 
