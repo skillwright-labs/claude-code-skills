@@ -258,6 +258,42 @@
       ],
       "description": "Learn any skill faster: roadmap, Feynman explanations, active recall, spaced practice.",
       "category": "education"
+    },
+    {
+      "name": "prompt-engineering",
+      "source": "./skills/prompt-engineering",
+      "skills": [
+        "."
+      ],
+      "description": "Write and debug prompts and system prompts, with a small eval set to prove changes help.",
+      "category": "claude-code"
+    },
+    {
+      "name": "jupyter-notebooks",
+      "source": "./skills/jupyter-notebooks",
+      "skills": [
+        "."
+      ],
+      "description": "Jupyter/.ipynb: reproducibility, kernel errors, headless runs, git hygiene, notebook to script.",
+      "category": "data"
+    },
+    {
+      "name": "meal-planning",
+      "source": "./skills/meal-planning",
+      "skills": [
+        "."
+      ],
+      "description": "Weekly meal plans with recipes, prep-ahead steps and a grocery list by store section.",
+      "category": "home"
+    },
+    {
+      "name": "book-writing",
+      "source": "./skills/book-writing",
+      "skills": [
+        "."
+      ],
+      "description": "Plan, draft and revise novels, memoir and nonfiction; query letters and self-publishing.",
+      "category": "writing"
     }
   ]
 }

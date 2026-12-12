@@ -40,6 +40,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [ui-polish](skills/ui-polish) | Make a UI look professional: spacing, type, color, hierarchy, states, accessibility |
 | [ios-swiftui-development](skills/ios-swiftui-development) | iOS + SwiftUI: state wrappers, navigation, async networking, Swift 6 errors, App Store release |
 | [java-spring-development](skills/java-spring-development) | Modern Java + Spring Boot: REST APIs, N+1 and lazy-loading fixes, stack traces, testing |
+| [prompt-engineering](skills/prompt-engineering) | Write and debug prompts and system prompts, tested against a small eval set |
+| [jupyter-notebooks](skills/jupyter-notebooks) | Jupyter notebooks: restart-and-run-all fixes, kernel errors, nbconvert/papermill, git |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -57,11 +59,12 @@ Claude loads a skill automatically when your request matches its description. No
 | [instructional-design](skills/instructional-design) | Courses and training: objectives, storyboards, assessments, evaluation |
 | [academic-research-writing](skills/academic-research-writing) | Research papers, theses and literature reviews, with no fabricated sources |
 | [learning-coach](skills/learning-coach) | Learn anything faster: a roadmap, active recall, spaced repetition, deliberate practice |
+| [book-writing](skills/book-writing) | Novels, memoir and nonfiction: outlines, scene structure, revision, query letters |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
 | [interior-design-planner](skills/interior-design-planner) | Room layouts with real clearances, rug sizing, color, lighting, budgets |
-
+| [meal-planning](skills/meal-planning) | Weekly meal plans, prep-ahead steps and a grocery list by store section |
 New skills are added every week. ⭐ Star the repo to follow along.
 
 ## How these skills are made

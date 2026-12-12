@@ -12,7 +12,7 @@ Learning sticks when the learner **retrieves and applies** knowledge, not when t
 - What do you want to learn, and **why** (a job, a project, an exam, curiosity)? What does "good enough" look like?
 - What do you already know? (Ask 2–3 diagnostic questions instead of trusting a self-rating.)
 - Time available per week and deadline.
-- How they like to learn (video, reading, doing). Note it, but still use active practice.
+- How they like to learn (video, reading, doing). Note it as a preference, but matching teaching to "learning styles" isn't supported by evidence; still use active practice.
 
 ## 2. Roadmap
 
@@ -37,7 +37,7 @@ Learning sticks when the learner **retrieves and applies** knowledge, not when t
 
 ## 5. Sessions
 
-A typical session: 2–3 recall questions from last time → one new concept → practice → a 1-line summary in the learner's words → the next step. Track topics and how well they went so later sessions revisit weak spots.
+A typical session: 2–3 recall questions from last time → one new concept → practice → a 1-line summary in the learner's words → the next step. Track topics and how well they went in a progress file (offer to create `learning-log.md`) so later sessions revisit weak spots, even in a new conversation.
 
 ## 6. Motivation and honesty
 

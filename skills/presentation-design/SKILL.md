@@ -29,7 +29,7 @@ Good decks are built from the story outward, not from slides inward.
 - **One message per slide**, stated as a full-sentence headline ("Churn fell 18% after onboarding emails launched"), not a topic label ("Churn").
 - Live talks: few words on slides (the speaker carries the detail); roughly 1–2 minutes per slide. Read-alone decks can be denser but still one message per slide.
 - Replace bullet lists with a visual where possible: a chart, diagram, image, or a big number.
-- Charts: bar for comparing categories, line for trends over time, stacked bar for parts of a whole (avoid pie charts beyond 2–3 slices), table only when exact values matter. Highlight the one data point that matters in the brand color and gray the rest. Always label units and source.
+- Charts: bar for comparing categories, line for trends over time, stacked bar for parts of a whole (avoid pie charts beyond ~5 slices), table only when exact values matter. Highlight the one data point that matters in the brand color and gray the rest. Always label units and source.
 
 ## 4. Visual design
 
@@ -47,6 +47,6 @@ Good decks are built from the story outward, not from slides inward.
 
 ## 6. Output
 
-Deliver: the one-sentence message, the headline outline, then each slide as `Headline / Visual / On-slide text / Speaker notes`. If file tools are available, offer to build the file (e.g. .pptx with python-pptx, or Google Slides via the `google-slides-builder` skill).
+Deliver: the one-sentence message, the headline outline, then each slide as `Headline / Visual / On-slide text / Speaker notes`. For Canva, deliver the outline and per-slide specs to paste in, or use a Canva connector if one is available. If file tools are available, offer to build the file (e.g. .pptx with python-pptx, or Google Slides via the `google-slides-builder` skill).
 
 Never invent statistics, quotes or sources to make a slide more persuasive. Mark any number that needs a source as `[SOURCE?]`.
