@@ -168,6 +168,60 @@
       ],
       "description": "Room layouts with real clearances, rug and furniture sizing, color, lighting and budgets.",
       "category": "home"
+    },
+    {
+      "name": "token-saver",
+      "source": "./skills/token-saver",
+      "skills": [
+        "."
+      ],
+      "description": "Cut Claude Code token usage: context audit, compacting, subagents, smaller tool output.",
+      "category": "claude-code"
+    },
+    {
+      "name": "ui-polish",
+      "source": "./skills/ui-polish",
+      "skills": [
+        "."
+      ],
+      "description": "Make an interface look professional: spacing, type, color, hierarchy, states, accessibility.",
+      "category": "design"
+    },
+    {
+      "name": "academic-research-writing",
+      "source": "./skills/academic-research-writing",
+      "skills": [
+        "."
+      ],
+      "description": "Papers, theses and literature reviews without fabricated sources: synthesis, IMRaD, citations.",
+      "category": "education"
+    },
+    {
+      "name": "construction-project-management",
+      "source": "./skills/construction-project-management",
+      "skills": [
+        "."
+      ],
+      "description": "Schedules, RFIs, submittals, daily reports, change orders, punch lists and closeout.",
+      "category": "construction"
+    },
+    {
+      "name": "social-media-marketing",
+      "source": "./skills/social-media-marketing",
+      "skills": [
+        "."
+      ],
+      "description": "Content pillars, 30-day calendar and platform-ready posts for small businesses and creators.",
+      "category": "marketing"
+    },
+    {
+      "name": "job-search-strategy",
+      "source": "./skills/job-search-strategy",
+      "skills": [
+        "."
+      ],
+      "description": "Organized job search: targets, tracker, referrals, LinkedIn, STAR interview prep, negotiation.",
+      "category": "career"
     }
   ]
 }

@@ -36,6 +36,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [embedded-systems-firmware](skills/embedded-systems-firmware) | STM32 / ESP32 / nRF / AVR / RTOS firmware: ISRs, peripherals, reviews, HardFault debugging |
 | [flutter-development](skills/flutter-development) | Flutter & Dart: widgets, state management, overflow errors, performance, release builds |
 | [github-cli-workflows](skills/github-cli-workflows) | `gh` for PRs, issues, failing Actions logs, releases and `gh api` scripting |
+| [token-saver](skills/token-saver) | Use fewer tokens and stretch usage limits: context audit, `/compact`, subagents, quieter tools |
+| [ui-polish](skills/ui-polish) | Make a UI look professional: spacing, type, color, hierarchy, states, accessibility |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -43,10 +45,14 @@ Claude loads a skill automatically when your request matches its description. No
 | [construction-estimating](skills/construction-estimating) | Quantity takeoffs, transparent estimates, bids and change orders |
 | [hr-toolkit](skills/hr-toolkit) | Job descriptions, structured interviews, scorecards, onboarding, reviews, policies |
 | [google-slides-builder](skills/google-slides-builder) | Notes → a finished Google Slides deck, built automatically with Apps Script |
+| [construction-project-management](skills/construction-project-management) | Schedules, RFIs, submittals, daily reports, change orders, punch lists |
+| [social-media-marketing](skills/social-media-marketing) | Content strategy, a 30-day calendar and ready-to-post copy for each platform |
+| [job-search-strategy](skills/job-search-strategy) | A job search pipeline: targets, tracker, referrals, interviews, offer negotiation |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
 | [instructional-design](skills/instructional-design) | Courses and training: objectives, storyboards, assessments, evaluation |
+| [academic-research-writing](skills/academic-research-writing) | Research papers, theses and literature reviews, with no fabricated sources |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
