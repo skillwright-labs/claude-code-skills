@@ -13,7 +13,7 @@ Location and climate (seasons drive everything), local rules (registration, setb
 
 - Join a local beekeeping association and find a mentor; take a beginner course (local timing matters more than general rules).
 - Register hives where required (many US states and countries require it).
-- Allergy safety: anyone with a history of severe reactions should consult a doctor; keep an epinephrine plan where prescribed; know the signs of anaphylaxis (hives spreading, swelling of face/throat, trouble breathing, dizziness) and call emergency services if they occur.
+- Allergy safety: anyone with a history of severe reactions should consult a doctor; keep an epinephrine plan where prescribed; know the signs of anaphylaxis (hives spreading, swelling of face/throat, trouble breathing, dizziness) and use a prescribed epinephrine auto-injector immediately if signs occur, then call emergency services.
 - Start with two hives if possible (compare colonies, share resources).
 
 ## 3. Siting
@@ -51,11 +51,11 @@ Keep notes for each hive.
 
 ## 8. Varroa mites (the #1 cause of colony loss in many regions)
 
-Monitor at least monthly in the season: **alcohol wash** or **sugar roll** with about 300 bees (half a cup) from brood frames, count mites per 100 bees. Common thresholds suggest treating at roughly 2–3 mites per 100 bees, lower in fall (check local guidance, e.g. the Honey Bee Health Coalition's tools). Integrated pest management: brood breaks, drone brood removal, screened bottom boards (limited effect), then approved treatments (e.g. oxalic acid, formic acid, thymol products, amitraz-based strips) used **exactly per the label**, with attention to temperature limits, honey super rules and protective equipment; rotate modes of action to slow resistance. Test after treatment to confirm it worked.
+Monitor at least monthly in the season: **alcohol wash** or **sugar roll** with about 300 bees (half a cup) from brood frames, count mites per 100 bees. Common thresholds suggest treating at roughly 2–3 mites per 100 bees, lower (about 1%) early in the season and in broodless or dormant periods; confirm with the Honey Bee Health Coalition's current Varroa guide. Integrated pest management: brood breaks, drone brood removal, screened bottom boards (limited effect), then approved treatments (e.g. oxalic acid, formic acid, thymol products, amitraz-based strips) used **exactly per the label** (many, e.g. amitraz strips and thymol products, can't be used with honey supers on; check each label), with attention to temperature limits, honey super rules and protective equipment; rotate modes of action to slow resistance. Test after treatment to confirm it worked.
 
 ## 9. Other pests and diseases
 
-- **American foulbrood**: sunken, perforated cappings, ropy brown larvae, foul smell; highly contagious; often legally reportable and may require burning equipment: contact your apiary inspector.
+- **American foulbrood**: sunken, perforated cappings, ropy brown larvae, foul smell; highly contagious; often legally reportable and may require burning equipment: contact your apiary inspector (antibiotics for foulbrood require a veterinarian's order in the US).
 - **European foulbrood**: twisted, discolored larvae; seek inspection advice.
 - **Chalkbrood**: chalky mummified larvae; often improves with strong colonies and ventilation.
 - **Nosema**: diagnosis by microscope.

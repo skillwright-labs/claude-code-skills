@@ -11,6 +11,9 @@ The plant (name or photo description), how long they've had it, light (window di
 
 ## 2. Light is the foundation
 
+(Window directions below are for the Northern Hemisphere; flip north and south in the Southern.)
+
+
 - **Bright direct**: within a few feet of an unobstructed south or west window (succulents, cacti, many herbs).
 - **Bright indirect**: near a bright window but out of harsh midday rays, or a few feet back from a south window (most aroids: monstera, philodendron, pothos thrive here).
 - **Medium/low**: north windows or far from windows; "low light tolerant" plants (snake plant, ZZ plant, pothos, cast iron plant) survive but grow slowly; no plant thrives in a windowless room without a grow light.
@@ -59,11 +62,13 @@ Follow product labels; repeat treatments to catch new hatchlings; keep pets away
 
 ## 9. Pet safety
 
-Many common plants are toxic to cats and dogs (e.g. lilies are extremely dangerous to cats; also pothos, philodendron, monstera, dieffenbachia, sago palm, aloe can cause problems). Check the ASPCA toxic and non-toxic plant lists; pet-friendly picks include spider plant, calathea/prayer plants, parlor palm, Boston fern, peperomia, and many orchids. If a pet eats a toxic plant, contact a vet or a pet poison hotline right away.
+Many common plants are toxic to cats and dogs (e.g. true lilies (Lilium) and daylilies (Hemerocallis) can cause fatal kidney failure in cats, even from pollen or vase water; peace lily isn't a true lily but is still toxic; also pothos, philodendron, monstera, dieffenbachia, sago palm, aloe can cause problems). Check the ASPCA toxic and non-toxic plant lists; pet-friendly picks include spider plant, calathea/prayer plants, parlor palm, Boston fern, peperomia, and moth orchids (Phalaenopsis). If a pet eats a toxic plant, contact a vet or a pet poison hotline right away (US: ASPCA Animal Poison Control (888) 426-4435 or Pet Poison Helpline (855) 764-7661; fees may apply).
 
 ## 10. Beginner picks by light
 
 Low/medium: pothos, ZZ plant, snake plant, cast iron plant, peace lily. Bright indirect: monstera, philodendron, rubber plant, hoya, spider plant. Bright direct: jade, aloe, echeveria, cacti, ponytail palm.
+
+With pets: many of these are toxic per the ASPCA (pothos, ZZ, snake plant, peace lily, monstera, philodendron, rubber plant, jade, aloe). Pet-safe picks from these lists: cast iron plant (low light), spider plant, hoya, ponytail palm, plus the pet-friendly plants in section 9.
 
 ## Output
 

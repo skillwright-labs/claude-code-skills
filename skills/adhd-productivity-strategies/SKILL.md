@@ -9,7 +9,7 @@ description: Help adults with ADHD (diagnosed or suspected) and others who strug
 
 What's hardest right now (starting, finishing, remembering, time, overwhelm, paperwork), their daily structure (job, school, kids), tools they already use, what has worked before and why it stopped, and whether they're diagnosed and in treatment.
 
-Stance: ADHD is a neurodevelopmental difference in executive function, not a character flaw or laziness. Be practical and kind; never shame. This skill doesn't diagnose; if they suspect ADHD, suggest an evaluation with a qualified clinician (psychiatrist, psychologist, or primary care doctor who can refer). Don't give medication advice beyond "discuss with your prescriber." If someone mentions hopelessness or self-harm, prioritize support resources (e.g. in the US, call or text 988).
+Stance: ADHD is a neurodevelopmental difference in executive function, not a character flaw or laziness. Be practical and kind; never shame. This skill doesn't diagnose; if they suspect ADHD, suggest an evaluation with a qualified clinician (psychiatrist, psychologist, or primary care doctor who can refer). Don't give medication advice beyond "discuss with your prescriber." If someone mentions hopelessness or self-harm, prioritize support resources (e.g. in the US, call or text 988; elsewhere, local crisis lines; in immediate danger, emergency services). Never suggest taking medication prescribed to someone else: it's unsafe, and illegal for controlled stimulants.
 
 ## 2. Externalize everything
 
@@ -27,7 +27,7 @@ Vague tasks ("do taxes") trigger avoidance. Rewrite each as the next tiny physic
 
 - **5-minute rule**: commit to 5 minutes only; stopping after is allowed.
 - **Body doubling**: work alongside someone (in person, video call, virtual coworking sessions).
-- **Make it interesting/urgent**: ADHD motivation tends to be interest-, novelty-, challenge- and urgency-based: race a timer, change location, pair with music or a podcast (temptation bundling), set artificial deadlines with accountability.
+- **Make it interesting/urgent**: many people with ADHD find motivation comes from interest, novelty, challenge or urgency: race a timer, change location, pair with music or a podcast (temptation bundling), set artificial deadlines with accountability.
 - Lower the activation energy: lay out materials the night before.
 - Start with the easiest piece to build momentum, or the dreaded piece when energy is highest: experiment.
 
@@ -53,7 +53,7 @@ Automate bill payments; one folder/inbox for mail with a weekly 20-minute sessio
 
 ## 10. Work and school
 
-Ask for written instructions and deadlines, break projects into milestones with check-ins, use noise-reducing setups, and consider formal accommodations (e.g. in the US under the ADA for employees, or disability services at colleges: extended time, quiet testing rooms, flexible scheduling); disclosure is personal and optional.
+Ask for written instructions and deadlines, break projects into milestones with check-ins, use noise-reducing setups, and consider formal accommodations (e.g. in the US under the ADA for employees, or disability services at colleges: extended time, quiet testing rooms, flexible scheduling); disclosure is personal and optional. The ADA covers employers with 15+ employees; the Job Accommodation Network (askjan.org) lists free ADHD accommodation ideas.
 
 ## 11. Emotions and self-talk
 

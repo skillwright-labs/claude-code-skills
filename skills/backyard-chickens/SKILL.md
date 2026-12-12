@@ -22,7 +22,7 @@ Chickens are social: keep at least 3. Buy sexed pullets (sexing isn't 100% accur
 
 ## 3. Chicks and the brooder
 
-Brooder: draft-free container, pine shavings (not cedar), chick feeder and waterer (add marbles or use nipple waterers to prevent drowning), heat source. A **radiant heat plate** is safer than a heat lamp (heat lamps are a common cause of barn and garage fires; if used, secure them with multiple fasteners, keep away from bedding). Temperature roughly 32–35 °C (90–95 °F) the first week near the heat source, decreasing about 3 °C (5 °F) per week; watch behavior (huddled = cold, panting and far away = hot). Chick starter feed (medicated or not; skip medicated if vaccinated for coccidiosis). Check vents for **pasty butt** and clean gently. Move outdoors when fully feathered (around 6–8 weeks, depending on weather).
+Brooder: draft-free container, pine shavings (not cedar), chick feeder and waterer (add marbles or use nipple waterers to prevent drowning), heat source. A **radiant heat plate** is safer than a heat lamp (heat lamps are a common cause of barn and garage fires; if used, secure them with multiple fasteners, keep away from bedding). Temperature roughly 32–35 °C (90–95 °F) the first week near the heat source, decreasing about 3 °C (5 °F) per week; watch behavior (huddled = cold, panting and far away = hot). Chick starter feed (medicated or not; skip medicated if vaccinated for coccidiosis). Check vents for **pasty butt** and clean gently. Give chicks room to move away from the heat (roughly 0.05–0.1 m² / 0.5–1 sq ft each at first, more as they grow); in garages, avoid extension cords and keep the heat source well away from bedding and walls. Move outdoors when fully feathered (around 6–8 weeks, depending on weather).
 
 ## 4. Coop and run
 
@@ -35,11 +35,11 @@ Brooder: draft-free container, pine shavings (not cedar), chick feeder and water
 
 ## 5. Feed and water
 
-Chick starter (0–8 weeks) → grower (8 weeks to first egg) → layer feed (around 16–20 weeks or at first egg) with ~16% protein and added calcium; offer oyster shell free-choice on the side. Treats and scraps under ~10% of the diet; avoid avocado, raw dried beans, moldy food, and salty or sugary food. Grit if they eat foods other than commercial feed. Clean water always (heated base in freezing climates; extra waterers and shade in heat).
+Chick starter (0–8 weeks) → grower (8 weeks to first egg) → layer feed (at about 18 weeks or at first egg, not earlier: excess calcium can damage pullets' kidneys) with ~16% protein and added calcium; offer oyster shell free-choice on the side. Treats and scraps under ~10% of the diet; avoid avocado, raw dried beans, moldy food, and salty or sugary food. Grit if they eat foods other than commercial feed. Clean water always (heated base in freezing climates; extra waterers and shade in heat).
 
 ## 6. Eggs
 
-Most hens start laying around 18–24 weeks; production drops with shorter days (supplemental light is optional and debated), during molt, with stress, and with age (declines after 2–3 years). Collect daily; don't wash eggs you plan to store on the counter (washing removes the bloom); refrigerate washed eggs. Discard cracked or very dirty eggs. Egg eating: more nest boxes, enough calcium, collect often, ceramic decoy eggs.
+Most hens start laying around 18–24 weeks; production drops with shorter days (supplemental light is optional and debated), during molt, with stress, and with age (declines after 2–3 years). Collect daily; don't wash eggs you plan to store on the counter (washing removes the bloom); refrigerate washed eggs. In the US, USDA/FDA recommend refrigerating all eggs at 4 °C (40 °F) or below; if washing, use water warmer than the egg, never soak, and never return refrigerated eggs to the counter. Discard cracked or very dirty eggs. Egg eating: more nest boxes, enough calcium, collect often, ceramic decoy eggs.
 
 ## 7. Health and biosecurity
 
@@ -49,7 +49,7 @@ Daily check: alert, eating, normal droppings, bright comb. Common issues:
 - **Respiratory illness** (sneezing, bubbly eyes, rattling): isolate, contact a poultry-savvy vet; some diseases are lifelong carriers.
 - **Egg binding** (straining, penguin stance): warm bath, calcium, vet care.
 - **Bumblefoot** (swollen foot pad, black scab): often needs treatment; lower roosts, soft landing.
-- **Avian influenza**: report sudden deaths or several sick birds to your vet or agricultural authority (in the US, the USDA hotline 1-866-536-7593 or your state veterinarian); keep wild birds away from feed and water, use dedicated coop shoes, quarantine new birds 30 days.
+- **Avian influenza**: report sudden deaths or several sick birds to your vet or agricultural authority (in the US, the USDA hotline 1-866-536-7593 or your state veterinarian); keep wild birds away from feed and water, use dedicated coop shoes, quarantine new birds 30 days; never handle sick or dead birds bare-handed (wear gloves and a mask).
 Find a vet who treats poultry before you need one.
 
 ## 8. Seasons
@@ -58,7 +58,7 @@ Molt (usually late summer/fall): feathers drop, laying stops; feed higher protei
 
 ## 9. Human health
 
-Live poultry can carry Salmonella even when they look healthy: wash hands after touching chickens, eggs or equipment; supervise children (no kissing or snuggling chicks near faces); keep chickens out of kitchens; children under 5 are at higher risk.
+Live poultry can carry Salmonella even when they look healthy: wash hands after touching chickens, eggs or equipment; don't kiss or snuggle chicks, and don't eat or drink around poultry; keep chickens out of kitchens. CDC advises that children under 5, adults 65+ and people with weakened immune systems shouldn't touch chicks or poultry.
 
 ## 10. Costs
 
