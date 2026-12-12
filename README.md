@@ -98,6 +98,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [firebase-development](skills/firebase-development) | Firebase: Security Rules, Firestore modelling, cost control |
 | [php-development](skills/php-development) | PHP 8: PDO, escaping, password_hash, legacy upgrades |
 | [elixir-phoenix](skills/elixir-phoenix) | Elixir/Phoenix: OTP, Ecto, LiveView, ExUnit |
+| [csharp-programming](skills/csharp-programming) | C#: nullable, async pitfalls, LINQ, modern syntax |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -192,6 +193,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [rental-lease-review](skills/rental-lease-review) | Lease review: key terms, red-flag clauses, move-in checklist |
 | [knitting-crochet](skills/knitting-crochet) | Knit/crochet: decode patterns, fix mistakes, resize, swap yarn |
 | [aquarium-fishkeeping](skills/aquarium-fishkeeping) | Aquariums: cycling, stocking, water tests, sick fish |
+| [home-coffee-brewing](skills/home-coffee-brewing) | Coffee: brew recipes, fix sour/bitter, dial in espresso |
+| [sewing-basics](skills/sewing-basics) | Sewing: machine fixes, patterns, alterations, mending |
+| [plant-based-cooking](skills/plant-based-cooking) | Plant-based cooking: nutrients, tofu/legumes, veganize recipes |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

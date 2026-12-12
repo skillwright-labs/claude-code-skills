@@ -1437,6 +1437,42 @@
       ],
       "description": "Freshwater aquariums: nitrogen cycle, testing, stocking, quarantine, maintenance, troubleshooting.",
       "category": "lifestyle"
+    },
+    {
+      "name": "csharp-programming",
+      "source": "./skills/csharp-programming",
+      "skills": [
+        "."
+      ],
+      "description": "Modern C# 12-14: records, pattern matching, nullable, async correctness, LINQ, testing, performance.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "home-coffee-brewing",
+      "source": "./skills/home-coffee-brewing",
+      "skills": [
+        "."
+      ],
+      "description": "Coffee at home: ratios, grind, recipes per method, espresso dialing-in, milk, gear on a budget.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "sewing-basics",
+      "source": "./skills/sewing-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Sewing: machine troubleshooting, patterns and sizing, seams, zippers, knits, alterations, mending.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "plant-based-cooking",
+      "source": "./skills/plant-based-cooking",
+      "skills": [
+        "."
+      ],
+      "description": "Vegetarian and vegan cooking: protein, B12 and key nutrients, tofu/legumes, substitutions, meal plans.",
+      "category": "health"
     }
   ]
 }
