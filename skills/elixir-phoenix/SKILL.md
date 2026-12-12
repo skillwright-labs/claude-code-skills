@@ -49,7 +49,7 @@ Schemas with changesets for validation (`cast`, `validate_required`, `validate_l
 
 ## 5. Phoenix
 
-Contexts (`Accounts`, `Catalog`) as the boundary for business logic; controllers and LiveViews call contexts, not Repo directly. Generators (`mix phx.gen.live`, `phx.gen.context`, `phx.gen.json`, `phx.gen.auth` for session-based auth) as starting points. Verified routes (`~p"/products/#{product}"`), function components with `attr`/`slot`, Tailwind and esbuild by default.
+Contexts (`Accounts`, `Catalog`) as the boundary for business logic; controllers and LiveViews call contexts, not Repo directly. Generators (`mix phx.gen.live`, `phx.gen.context`, `phx.gen.json`, `phx.gen.auth`; in 1.8 it generates magic-link login plus `Scope` structs, so use `@current_scope` and pass the scope into context functions) as starting points. Verified routes (`~p"/products/#{product}"`), function components with `attr`/`slot`, Tailwind v4 + daisyUI and esbuild by default; 1.8 LiveViews wrap content in `<Layouts.app flash={@flash} current_scope={@current_scope}>`.
 
 ## 6. LiveView
 

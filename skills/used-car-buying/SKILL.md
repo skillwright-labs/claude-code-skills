@@ -11,7 +11,7 @@ Total cost of ownership: purchase price + taxes/fees + insurance (get quotes for
 
 ## 2. Choosing models
 
-Shortlist 2–3 models that fit needs (size, fuel economy, safety ratings, cargo, reliability records), check reliability data (consumer reliability surveys, owner forums for known issues, e.g. specific transmission or engine problems in certain years), safety ratings (IIHS, NHTSA, Euro NCAP), and recalls. For EVs/hybrids: battery health report and warranty coverage remaining.
+Shortlist 2–3 models that fit needs (size, fuel economy, safety ratings, cargo, reliability records), check reliability data (consumer reliability surveys, owner forums for known issues, e.g. specific transmission or engine problems in certain years), safety ratings (IIHS, NHTSA, Euro NCAP), and recalls. For EVs/hybrids: battery health report and warranty coverage remaining (the US used clean-vehicle tax credit ended for vehicles acquired after 30 Sept 2025).
 
 ## 3. Pricing research
 
@@ -19,7 +19,7 @@ Compare local listings for the same model/year/trim/mileage, use pricing guides 
 
 ## 4. Vehicle history and checks
 
-Run the **VIN** through a history report (accidents, title brands like salvage/flood/rebuilt, odometer readings, ownership count, service records where available), the government recall lookup (NHTSA in the US), and stolen-vehicle checks where available. Make sure the VIN on the dashboard, door jamb and title all match. Flood damage signs: musty smell, silt under carpets, corrosion in odd places.
+Run the **VIN** through a history report (accidents, title brands like salvage/flood/rebuilt, odometer readings, ownership count, service records where available), the government recall lookup (NHTSA in the US), and theft/total-loss checks (free NICB VINCheck; an NMVTIS report in the US). US dealers aren't federally required to fix open recalls on used cars before selling. Make sure the VIN on the dashboard, door jamb and title all match. Flood damage signs: musty smell, silt under carpets, corrosion in odd places.
 
 ## 5. Inspection and test drive
 
@@ -32,11 +32,11 @@ Walk-around (panel gaps, mismatched paint, tyre wear patterns, rust, leaks), int
 
 ## 7. Negotiating
 
-Negotiate the **out-the-door price** (car + taxes + all fees) in writing; discuss the trade-in separately (know its value from instant offers elsewhere); decline or negotiate add-ons (extended warranties, VIN etching, paint protection, nitrogen tyres, GAP insurance can be bought cheaper elsewhere); question vague "doc fees" or "market adjustments" (some places cap doc fees); be prepared to walk away. Use inspection findings to negotiate repairs or price.
+Negotiate the **out-the-door price** (car + taxes + all fees) in writing; discuss the trade-in separately (know its value from instant offers elsewhere); decline or negotiate add-ons (extended warranties, VIN etching, paint protection, nitrogen tyres); GAP insurance is worth it with a small down payment or long loan, but is usually cheaper from your insurer or credit union; question vague "doc fees" or "market adjustments" (some places cap doc fees); be prepared to walk away. Use inspection findings to negotiate repairs or price.
 
 ## 8. Scams and red flags
 
-Sellers who won't meet in person or let you see the title, prices far below market, requests for wire transfers, gift cards or "escrow" services the seller chooses, curbstoning (unlicensed dealers posing as private sellers), odometer discrepancies, title washing (out-of-state salvage titles), and pressure to sign immediately or take the car home before financing is final ("spot delivery"/yo-yo financing).
+Sellers who won't meet in person or let you see the title, prices far below market, requests for wire transfers, Zelle/Venmo/crypto deposits, gift cards or "escrow" services the seller chooses, curbstoning (unlicensed dealers posing as private sellers), odometer discrepancies, title washing (out-of-state salvage titles), and pressure to sign immediately or take the car home before financing is final ("spot delivery"/yo-yo financing).
 
 ## 9. Paperwork (verify locally)
 

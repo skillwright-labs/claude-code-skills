@@ -15,7 +15,7 @@ Location and dates, group size and experience, fitness and health conditions, tr
 
 ## 2. Choosing a route and time estimate
 
-Use guidebooks, park websites and recent trip reports. Estimate time: Naismith-style rule of thumb of ~1 hour per 5 km (3 mi) plus 1 hour per 600 m (2,000 ft) of ascent, then adjust for fitness, pack weight, terrain and breaks. Set a turnaround time and stick to it. Start early in summer heat or thunderstorm-prone mountains (storms often build in the afternoon).
+Use guidebooks, park websites and recent trip reports. Estimate time: Naismith-style rule of thumb of ~1 hour per 5 km (3 mi) plus 1 hour per 600 m (2,000 ft) of ascent (add ~10 min per 300 m of steep descent), then adjust for fitness, pack weight, terrain and breaks. Set a turnaround time and stick to it. Start early in summer heat or thunderstorm-prone mountains (storms often build in the afternoon).
 
 ## 3. Leave a trip plan
 
@@ -47,7 +47,7 @@ Store food and scented items per local rules (bear canisters, bear lockers or ha
 
 ## 10. Environmental risks
 
-Heat illness (hydrate, rest in shade, cool down; heat stroke with confusion is an emergency), hypothermia (wet + wind + cold; get dry and warm early), lightning (descend from peaks and ridges, avoid isolated trees), altitude sickness above ~2,500 m/8,000 ft (ascend gradually; descend if symptoms worsen), and river crossings (unbuckle hip belt, cross at wide shallow spots, don't cross high, fast water).
+Heat illness (hydrate, rest in shade, cool down; heat stroke with confusion is an emergency), hypothermia (wet + wind + cold; get dry and warm early), lightning (descend from peaks and ridges, avoid isolated trees), altitude sickness above ~2,500 m/8,000 ft (ascend gradually; don't go higher with symptoms; descend immediately for worsening symptoms, confusion, loss of coordination or breathlessness at rest, which suggest HACE/HAPE), and river crossings (unbuckle the hip belt and loosen shoulder straps, face upstream, use poles, cross at wide shallow spots, avoid swift water above knee depth).
 
 ## 11. If lost or injured
 

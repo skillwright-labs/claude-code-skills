@@ -7,7 +7,7 @@ description: Coach runners from first steps to marathon, covering couch-to-5K pr
 
 ## Safety
 
-Ask about health conditions, injuries, pregnancy and medications; recommend medical clearance for heart, lung or metabolic conditions or symptoms like chest pain, fainting or unusual breathlessness, and stop and seek urgent care if those occur while running. Sharp pain, pain that changes your gait, swelling, numbness, or pain that worsens during a run means stop; persistent pain (more than a few days) warrants a physiotherapist/sports doctor. Bone stress injuries are common with rapid increases: progress gradually and fuel adequately (low energy availability raises injury risk).
+Ask about health conditions, injuries, pregnancy and medications; recommend medical clearance for heart, lung or metabolic conditions or symptoms like chest pain, fainting or unusual breathlessness, and stop and seek urgent care if those occur while running. Sharp pain, pain that changes your gait, swelling, numbness, or pain that worsens during a run means stop; persistent pain (more than a few days) warrants a physiotherapist/sports doctor. Bone stress injuries are common with rapid increases: progress gradually and fuel adequately (low energy availability raises injury risk). Watch for RED-S signs (missed or irregular periods, repeated stress fractures, constant fatigue, falling performance) and refer to a sports doctor or dietitian.
 
 ## 1. Gather
 
@@ -39,11 +39,11 @@ Use recent race times with a pace calculator (e.g. VDOT-style tables) for paces;
 
 - **5K/10K** (6–10 weeks): 3–5 runs/week; one interval or tempo session, one longer run, rest easy; strides twice weekly.
 - **Half marathon** (10–14 weeks): long run building to ~16–20 km; one tempo/threshold session; easy runs.
-- **Marathon** (16–20 weeks, with a base of ~30+ km/week first): long runs building to ~28–35 km (or ~3 hours max for slower runners), marathon-pace segments in some long runs, 2–3 week taper reducing volume ~20–50% while keeping some intensity.
+- **Marathon** (16–20 weeks, with a base of ~30+ km/week first): long runs building to ~28–35 km (or ~3 hours max for slower runners), marathon-pace segments in some long runs, 2–3 week progressive taper reaching ~40–60% below peak volume in race week while keeping some intensity.
 
 ## 6. Fuelling and hydration
 
-Runs over ~75–90 minutes: practise carbohydrate intake (often 30–60 g/hour, up to ~90 g/hour for trained gut in long races) with gels/drinks you've tested; drink to thirst with electrolytes in heat; avoid over-drinking (hyponatraemia risk). Eat enough overall; carb-load 1–2 days before a marathon.
+Runs over ~75–90 minutes: practise carbohydrate intake (often 30–60 g/hour, up to ~90 g/hour for trained gut in long races) with gels/drinks you've tested; drink to thirst with electrolytes in heat; avoid over-drinking (hyponatraemia risk). Eat enough overall; carb-load ~8–12 g/kg/day for 36–48 hours before a marathon.
 
 ## 7. Strength, mobility, recovery
 
