@@ -1977,6 +1977,42 @@
       ],
       "description": "Time: capture, prioritize, weekly review, time blocking, focus, procrastination fixes, saying no, ADHD-style supports.",
       "category": "productivity"
+    },
+    {
+      "name": "piano-learning",
+      "source": "./skills/piano-learning",
+      "skills": [
+        "."
+      ],
+      "description": "Piano: instrument choice, posture, reading music, practice routine, fixing hard passages, chords for songs.",
+      "category": "education"
+    },
+    {
+      "name": "drawing-basics",
+      "source": "./skills/drawing-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Drawing: line confidence, observation and sighting, form, perspective, shading, gesture, faces, practice plan.",
+      "category": "creative"
+    },
+    {
+      "name": "credit-and-debt",
+      "source": "./skills/credit-and-debt",
+      "skills": [
+        "."
+      ],
+      "description": "Credit and debt: score factors, free reports and disputes, building credit, avalanche vs snowball, collectors, scams.",
+      "category": "finance"
+    },
+    {
+      "name": "newborn-baby-care",
+      "source": "./skills/newborn-baby-care",
+      "skills": [
+        "."
+      ],
+      "description": "Newborns: safe sleep, feeding, crying and soothing, red flags for the doctor, car seats, parent mental health.",
+      "category": "health"
     }
   ]
 }

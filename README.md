@@ -196,6 +196,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [physics-chemistry-tutoring](skills/physics-chemistry-tutoring) | Physics/chem: guided problems, units, sig figs, lab reports |
 | [college-applications](skills/college-applications) | College apps: list, deadlines, essay feedback, aid comparison |
 | [amateur-astronomy](skills/amateur-astronomy) | Astronomy: first telescope, observing lists, solar safety |
+| [piano-learning](skills/piano-learning) | Piano: practice plans and playing from chords |
+| [drawing-basics](skills/drawing-basics) | Drawing: perspective, shading, practice plan |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -252,6 +254,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [yoga-practice](skills/yoga-practice) | Yoga: sequences, modifications, safe practice |
 | [swimming-technique](skills/swimming-technique) | Swimming: breathing, freestyle, workouts |
 | [tennis-improvement](skills/tennis-improvement) | Tennis: stroke fixes, drills, tactics |
+| [credit-and-debt](skills/credit-and-debt) | Credit scores and debt payoff plans |
+| [newborn-baby-care](skills/newborn-baby-care) | Newborn care: sleep, feeding, red flags |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
