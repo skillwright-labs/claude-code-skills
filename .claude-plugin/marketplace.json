@@ -1581,6 +1581,42 @@
       ],
       "description": "Original songwriting: structure, lyrics and prosody, melody, chord progressions, rights and splits.",
       "category": "writing"
+    },
+    {
+      "name": "math-tutoring",
+      "source": "./skills/math-tutoring",
+      "skills": [
+        "."
+      ],
+      "description": "Socratic math tutoring from fractions to calculus and stats: diagnose misconceptions, verify answers, practice.",
+      "category": "education"
+    },
+    {
+      "name": "physics-chemistry-tutoring",
+      "source": "./skills/physics-chemistry-tutoring",
+      "skills": [
+        "."
+      ],
+      "description": "Physics and chemistry tutoring: problem-solving method, mechanics, circuits, stoichiometry, pH, lab reports.",
+      "category": "education"
+    },
+    {
+      "name": "pandas-data-analysis",
+      "source": "./skills/pandas-data-analysis",
+      "skills": [
+        "."
+      ],
+      "description": "pandas: load, clean, groupby, validated merges, pivots, Copy-on-Write, vectorization, common errors.",
+      "category": "data"
+    },
+    {
+      "name": "solidity-smart-contracts",
+      "source": "./skills/solidity-smart-contracts",
+      "skills": [
+        "."
+      ],
+      "description": "Solidity security-first: OpenZeppelin, CEI, vulnerability checklist, Foundry fuzz/invariant tests.",
+      "category": "developer-tools"
     }
   ]
 }

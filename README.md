@@ -104,6 +104,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [nginx-configuration](skills/nginx-configuration) | nginx: proxy + HTTPS templates, location rules, 502 fixes |
 | [ansible-automation](skills/ansible-automation) | Ansible: idempotent playbooks, roles, Vault, debugging |
 | [figma-design](skills/figma-design) | Figma: Auto Layout, variants, variables, dev handoff |
+| [pandas-data-analysis](skills/pandas-data-analysis) | pandas: cleaning, groupby, safe merges, speedups |
+| [solidity-smart-contracts](skills/solidity-smart-contracts) | Solidity: secure patterns, vuln checklist, Foundry tests |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -165,6 +167,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [chess-improvement](skills/chess-improvement) | Chess: thinking process, tactics, endgames, study plans (no live-game help) |
 | [poetry-writing](skills/poetry-writing) | Poetry: forms, scansion, revision, prompts |
 | [songwriting](skills/songwriting) | Songwriting: hooks, lyrics, chords, song rights |
+| [math-tutoring](skills/math-tutoring) | Math tutoring: hints first, verified steps, practice sets |
+| [physics-chemistry-tutoring](skills/physics-chemistry-tutoring) | Physics/chem: guided problems, units, sig figs, lab reports |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
