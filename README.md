@@ -295,6 +295,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [insurance-basics](skills/insurance-basics) | Choose and right-size insurance, appeal claims |
 | [scam-fraud-protection](skills/scam-fraud-protection) | Spot scams and recover from fraud |
 | [after-a-death-checklist](skills/after-a-death-checklist) | What to do after someone dies |
+| [doctor-visit-prep](skills/doctor-visit-prep) | Prepare for appointments, understand results |
+| [first-aid-basics](skills/first-aid-basics) | First aid steps and kit checklist |
+| [pregnancy-guide](skills/pregnancy-guide) | Pregnancy week by week, safely |
+| [diabetes-self-management](skills/diabetes-self-management) | Type 2 diabetes day-to-day self-care |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

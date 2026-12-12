@@ -2364,6 +2364,42 @@
       ],
       "description": "AI agents: workflow vs agent, the loop and stopping rules, tool design, context, permissions and injection defenses, evals.",
       "category": "developer-tools"
+    },
+    {
+      "name": "doctor-visit-prep",
+      "source": "./skills/doctor-visit-prep",
+      "skills": [
+        "."
+      ],
+      "description": "Doctor visits: prep sheet, describing symptoms, questions to ask, understanding results and jargon, records, when not to wait.",
+      "category": "health"
+    },
+    {
+      "name": "first-aid-basics",
+      "source": "./skills/first-aid-basics",
+      "skills": [
+        "."
+      ],
+      "description": "First aid: call for help first, CPR and AED, choking, severe bleeding, burns, fractures, anaphylaxis, seizures, heat and cold.",
+      "category": "health"
+    },
+    {
+      "name": "pregnancy-guide",
+      "source": "./skills/pregnancy-guide",
+      "skills": [
+        "."
+      ],
+      "description": "Pregnancy: early steps, trimesters, prenatal tests, food safety, exercise, discomforts, warning signs, birth and postpartum.",
+      "category": "health"
+    },
+    {
+      "name": "diabetes-self-management",
+      "source": "./skills/diabetes-self-management",
+      "skills": [
+        "."
+      ],
+      "description": "Type 2 diabetes: A1c and glucose targets, plate method, activity, monitoring, medication classes, lows and sick days.",
+      "category": "health"
     }
   ]
 }
