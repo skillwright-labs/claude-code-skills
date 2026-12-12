@@ -7,7 +7,7 @@ description: Help homeowners plan renovation and repair projects such as kitchen
 
 ## Safety and scope
 
-Electrical, gas, structural changes (load-bearing walls), major plumbing, roofing at height, asbestos (common in older homes' flooring, insulation and textured ceilings) and lead paint (pre-1978 homes in the US) need licensed professionals and/or testing. Permits and codes are local: tell users to check with their building department. Never advise removing a wall without a structural assessment.
+Electrical, gas, structural changes (load-bearing walls), major plumbing, roofing at height, asbestos (common in older homes' flooring, insulation and textured ceilings) and lead paint (pre-1978 homes in the US) need licensed professionals and/or testing. In the US, contractors disturbing paint in pre-1978 homes must be EPA RRP lead-safe certified; never dry-sand, dry-scrape or torch paint that may contain lead. Permits and codes are local: tell users to check with their building department. Never advise removing a wall without a structural assessment.
 
 ## 1. Define the project
 
@@ -25,7 +25,7 @@ Goals (function, resale, accessibility, energy efficiency), must-haves vs. nice-
 - Get 3 detailed quotes for the **same written scope** (materials, quantities, brands, who buys what, cleanup, permits).
 - Check: licence and insurance (liability and workers' comp where applicable) with the issuing authority, reviews and references for similar recent jobs, how they handle change orders, subcontractors, timeline and crew availability.
 - Red flags: large cash deposits up front, no written contract, pressure to skip permits, door-to-door offers after storms, prices far below others without explanation.
-- Contract essentials: detailed scope, materials, start and completion dates, payment schedule tied to completed milestones (deposits are often limited by state law), change-order process in writing, warranty, permits responsibility, cleanup, lien waivers from subcontractors and suppliers (US) before final payment.
+- Contract essentials: detailed scope, materials, start and completion dates, payment schedule tied to completed milestones (deposits are often limited by state law), change-order process in writing, warranty, permits responsibility, cleanup, conditional lien waivers with each progress payment and unconditional waivers once funds clear, from the contractor, subcontractors and suppliers (US; forms vary by state).
 
 ## 4. Permits and inspections
 
@@ -33,7 +33,7 @@ Typically required for structural, electrical, plumbing, HVAC, additions, and of
 
 ## 5. Sequencing (typical order)
 
-Plan/design and order long-lead items → demolition → structural → rough plumbing/electrical/HVAC → inspections → insulation → drywall → primer/paint (first coat) → cabinets and built-ins → countertops (templated after cabinets) → tile, flooring (order varies by type) → fixtures and trim → final paint touch-ups → final inspection → punch list. Order items with long lead times (cabinets, windows, special-order tile, appliances) early.
+Plan/design and order long-lead items → demolition → structural/framing → windows and exterior doors (weather-tight) → rough HVAC → plumbing → electrical → rough inspections → insulation (inspected where required) → drywall hang/tape/finish → primer and first paint coat → flooring (tile/hardwood usually before cabinets; floating floors after) → cabinets and built-ins → countertops (templated after cabinets) → backsplash tile → fixtures, trim and appliances → final paint → final inspection → punch list. Order items with long lead times (cabinets, windows, special-order tile, appliances) early.
 
 ## 6. DIY vs. hire
 

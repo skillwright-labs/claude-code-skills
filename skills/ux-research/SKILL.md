@@ -14,7 +14,7 @@ What decision will this research inform, by when, and what do we already know (a
 | Need | Method |
 |---|---|
 | Understand needs, behaviours, context | 1:1 interviews, contextual inquiry, diary study |
-| Find usability problems | Moderated/unmoderated usability tests (5–8 participants per round finds most major issues) |
+| Find usability problems | Moderated/unmoderated usability tests (about 5 per distinct user group per round finds most major issues: test, fix, retest; benchmarking metrics like time-on-task or SUS needs larger samples, roughly 20+) |
 | Measure how many / how much | Surveys, analytics, A/B tests |
 | Information architecture | Card sorting, tree testing |
 | Prioritize | Kano survey, MaxDiff, top-task analysis |
@@ -42,7 +42,7 @@ One goal; short; neutral wording; one idea per question; balanced scales; avoid 
 
 ## 8. Synthesis
 
-Clean notes into observations (one per sticky/row with participant ID) → cluster into themes (affinity mapping) → write insights: what's happening + why + implication ("Owners chase invoices by relationship, not amount, because they fear losing repeat clients → sort by client history, not just overdue amount"). Note frequency and severity; separate observed behaviour from opinions. Usability issues: severity rating and recommended fix.
+Clean notes into observations (one per sticky/row with participant ID) → cluster into themes (affinity mapping) → write insights: what's happening + why + implication ("Owners chase invoices by relationship, not amount, because they fear losing repeat clients → sort by client history, not just overdue amount"). Note frequency and severity; separate observed behaviour from opinions. Usability issues: severity rating (e.g. Nielsen's 0–4 scale) and recommended fix.
 
 ## 9. Share so it's used
 

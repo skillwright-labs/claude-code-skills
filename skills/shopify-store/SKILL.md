@@ -11,7 +11,7 @@ Plan, theme (an Online Store 2.0 theme like Dawn/Horizon, or a paid theme), what
 
 ## 2. Setup checklist
 
-Store name and domain, legal pages (refund, privacy, terms, shipping; Shopify's templates are a starting point, not legal advice), payment providers, tax settings for the regions sold to (tax obligations depend on location and thresholds; confirm with an accountant), shipping zones and rates (flat, free-over-threshold, calculated), checkout settings, notification emails branded, staff accounts with least privilege and 2FA, test orders with test mode or the Bogus Gateway before launch.
+Store name and domain, legal pages (refund, privacy, terms, shipping; Shopify's templates are a starting point, not legal advice), payment providers, tax settings for the regions sold to (tax obligations depend on location and thresholds; confirm with an accountant), shipping zones and rates (flat, free-over-threshold, calculated), checkout settings, notification emails branded, staff accounts with least privilege and 2FA, test orders before launch with Shopify Payments test mode, or the Bogus Gateway (Shopify Payments must be deactivated first).
 
 ## 3. Products and collections
 
@@ -22,12 +22,13 @@ Store name and domain, legal pages (refund, privacy, terms, shipping; Shopify's 
 ## 4. Theme customization
 
 - Theme editor first (sections and blocks on every page in OS 2.0 themes).
-- Code edits in Liquid: `sections/`, `snippets/`, `templates/*.json`, `assets/`, `config/settings_schema.json`, `locales/`. Example: show a metafield:
+- Code edits in Liquid: `layout/theme.liquid`, `sections/`, `blocks/` (theme blocks in Horizon-era themes), `snippets/`, `templates/*.json`, `assets/`, `config/settings_schema.json`, `locales/`. Example: show a metafield:
 ```liquid
 {% if product.metafields.custom.care_instructions != blank %}
   <div class="care">{{ product.metafields.custom.care_instructions | metafield_tag }}</div>
 {% endif %}
 ```
+- Metaobject references (e.g. a size chart): `{{ product.metafields.custom.size_chart.value.title }}` and loop over list fields from `.value`.
 - Use Shopify CLI (`shopify theme dev` for local preview, `shopify theme push --unpublished`) and git for version control. Keep customizations in new sections/snippets where possible so theme updates are easier.
 - Apps should add storefront features through **theme app extensions/app blocks**, not by injecting code into theme files; when uninstalling apps, check for leftover code.
 
@@ -45,7 +46,7 @@ Shopify Analytics for sessions, conversion rate, AOV, returning customer rate, t
 
 ## 8. Troubleshooting
 
-Broken layout after an edit: compare with the last working theme version (theme code editor has file history) or the duplicated backup. Liquid errors appear in the storefront; check object names and blank checks. Checkout customization is limited to Checkout Extensibility (checkout.liquid is deprecated). Payment holds, payouts and account reviews go to Shopify Support.
+Broken layout after an edit: compare with the last working theme version (theme code editor has file history) or the duplicated backup. Liquid errors appear in the storefront; check object names and blank checks. checkout.liquid and Additional Scripts are retired: customize checkout with the checkout editor (branding), Checkout UI extensions (information/shipping/payment steps are Plus-only; Thank you and Order status pages work on all plans), Shopify Functions for discount, shipping and payment logic (replacing Shopify Scripts), and web pixels (Customer events) for tracking. Payment holds, payouts and account reviews go to Shopify Support.
 
 ## Output
 

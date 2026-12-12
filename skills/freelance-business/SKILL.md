@@ -11,7 +11,7 @@ Who you serve (industry/role), the problem you solve, and the outcome you delive
 
 ## 2. Pricing
 
-- **Floor**: target annual income + business expenses + taxes + benefits you must self-fund, divided by realistic billable hours (often 50–70% of working hours, since admin and sales are unpaid).
+- **Floor**: target annual income + business expenses + taxes + benefits you must self-fund, divided by realistic billable hours (often 50–70% of working hours, since admin and sales are unpaid). Example: 46 weeks × 40 h = 1,840 h × 60% ≈ 1,100 billable h; ($80k income + $10k expenses + $25k tax/benefits) ÷ 1,100 ≈ $105/h.
 - **Models**: hourly/daily (simple, punishes efficiency), fixed project (needs tight scope), value-based (priced against the client's outcome), retainers (recurring capacity or outcomes).
 - Offer three options (good/better/best) with clear differences; anchor with the full-value option.
 - Raise rates for new clients first; give existing clients notice.
