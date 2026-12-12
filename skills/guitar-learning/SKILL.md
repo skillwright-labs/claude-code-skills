@@ -27,7 +27,7 @@ Strum from the wrist with a loose pick grip; keep the hand moving down-up contin
 
 ## 5. Reading tabs and charts
 
-Tab lines are strings (top line = high E), numbers are frets, 0 is open; techniques: h (hammer-on), p (pull-off), / \ slides, b bend. Chord charts show chord names over lyrics or bars with a rhythm pattern. Use a capo to play in other keys with easy shapes (capo 2 + G shapes sounds in A).
+Tab lines are strings (top line = high E), numbers are frets, 0 is open; techniques: h (hammer-on), p (pull-off), / \ slides, b bend, x muted note, ~ vibrato, PM palm mute. Chord charts show chord names over lyrics or bars with a rhythm pattern. Use a capo to play in other keys with easy shapes (capo 2 + G shapes sounds in A).
 
 ## 6. Barre and power chords
 
@@ -51,4 +51,4 @@ A playable instrument matters more than brand: buy from a store that does a setu
 
 ## Output
 
-A level-appropriate practice plan with weekly goals, chord diagrams described clearly (string-by-string fret numbers), strumming patterns written as D/U with counts, simplified song arrangements as chord progressions, technique troubleshooting, and progress metrics.
+A level-appropriate practice plan with weekly goals, chord diagrams written low E to high E with x = don't play and 0 = open (e.g. C = x32010, G = 320003), strumming patterns written as D/U with counts, simplified song arrangements as chord progressions, technique troubleshooting, and progress metrics.

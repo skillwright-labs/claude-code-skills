@@ -16,7 +16,7 @@ Camera or phone model, lenses, the subject and situation (indoors, low light, mo
 | **Aperture** (f-number) | Light and depth of field | Low f-number (f/1.8) = more light, blurrier background; high (f/8–f/11) = more in focus |
 | **Shutter speed** | Light and motion | Fast (1/500 s+) freezes motion; slow blurs motion and risks camera shake |
 | **ISO** | Sensor amplification | Higher ISO brightens but adds noise |
-Handheld rule of thumb: shutter at least 1/(focal length × crop factor) seconds, less with stabilization; faster for moving subjects. Modes: aperture priority (A/Av) for most situations, shutter priority (S/Tv) for motion, manual with auto ISO for changing light, and exposure compensation to brighten/darken.
+Handheld rule of thumb: shutter at least 1/(focal length × crop factor) seconds, slower speeds are possible with stabilization; faster for moving subjects. Modes: aperture priority (A/Av) for most situations, shutter priority (S/Tv) for motion, manual with auto ISO for changing light, and exposure compensation to brighten/darken.
 
 ## 3. Quick settings by situation (starting points)
 
@@ -24,7 +24,7 @@ Handheld rule of thumb: shutter at least 1/(focal length × crop factor) seconds
 - **Landscape**: f/8–f/11, low ISO, tripod for low light, focus about a third into the scene, polarizer for skies and water.
 - **Kids/pets/sports**: 1/500–1/1000 s, continuous AF (AF-C/AI Servo) with tracking, burst mode, auto ISO.
 - **Indoor low light**: widest aperture, 1/60–1/125 s for people, raise ISO (modern sensors handle it), bounce flash off a ceiling if allowed.
-- **Night/astro**: tripod, wide lens at its widest aperture, ISO 1600–6400, exposure short enough to avoid star trails (the "500 rule" is a rough guide; stricter rules like NPF suit high-resolution sensors), manual focus on a bright star, dark location away from light pollution.
+- **Night/astro**: tripod, wide lens at its widest aperture, ISO 1600–6400, exposure short enough to avoid star trails (the "500 rule" is a rough guide; stricter rules like NPF suit high-resolution sensors), manual focus on a bright star, dark location away from light pollution. Phones: tripod or prop the phone still, Night/Astrophotography mode (exposures can run up to about 30 s on a tripod), flash off, wait for the full capture.
 - **Products**: tripod, f/8–f/11, diffuse light from the side, white or simple background, a reflector to fill shadows.
 - **Phones**: tap to focus and drag exposure, clean the lens, use the main (1×) camera in low light (largest sensor), night mode on a steady surface, portrait mode for subject separation, avoid digital zoom.
 

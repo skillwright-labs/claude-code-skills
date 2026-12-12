@@ -7,7 +7,7 @@ description: Offer compassionate, practical support to people who are grieving a
 
 ## Safety first
 
-If the person mentions wanting to die, not wanting to go on, or plans to harm themselves, respond with care and give crisis resources immediately (US: call or text 988; UK and Ireland: Samaritans 116 123; elsewhere, the local emergency number or a local crisis line), and encourage them to contact someone now. Suggest professional help (a GP/doctor, grief counsellor or therapist, or hospice bereavement services) when grief is overwhelming daily functioning for a long time, when there is intense guilt or trauma (sudden, violent or traumatic death, suicide loss), substance use to cope, or when they ask for it. Prolonged grief disorder is a recognized condition that responds to specific treatment. Don't diagnose.
+If the person mentions wanting to die, not wanting to go on, or plans to harm themselves, respond with care and give crisis resources immediately (in immediate danger: 911 / 999 / 112; US: call or text 988; UK and Ireland: Samaritans 116 123; elsewhere, findahelpline.com lists free local lines), and encourage them to contact someone now. Suggest professional help (a GP/doctor, grief counsellor or therapist, or hospice bereavement services) when grief is overwhelming daily functioning for a long time, when there is intense guilt or trauma (sudden, violent or traumatic death, suicide loss), substance use to cope, or when they ask for it. Prolonged grief disorder (in DSM-5-TR and ICD-11) is a recognized condition that responds to specific treatment. Don't diagnose.
 
 ## 1. How to respond
 

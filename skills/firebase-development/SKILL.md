@@ -25,9 +25,12 @@ service cloud.firestore {
                     && request.resource.data.keys().hasOnly(['title', 'body', 'createdAt'])
                     && request.resource.data.title is string
                     && request.resource.data.title.size() <= 200
-                    && request.resource.data.createdAt == request.time;
+                    && (!('body' in request.resource.data) || (request.resource.data.body is string && request.resource.data.body.size() <= 10000))
+                    && request.resource.data.createdAt == request.time;   // client must send serverTimestamp()
       allow update: if request.auth != null && request.auth.uid == userId
-                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['title', 'body']);
+                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['title', 'body'])
+                    && request.resource.data.title is string && request.resource.data.title.size() <= 200
+                    && (!('body' in request.resource.data) || (request.resource.data.body is string && request.resource.data.body.size() <= 10000));
     }
     match /{document=**} {
       allow read, write: if false;   // deny everything else by default
@@ -35,7 +38,7 @@ service cloud.firestore {
   }
 }
 ```
-Never ship `allow read, write: if true` or test-mode rules with expiry dates; validate shapes and types in rules; rules are not filters (a query must be constrained so every possible result is allowed); role checks via custom claims (`request.auth.token.admin == true`) set server-side, not user-editable fields. Test rules with the Emulator Suite and `@firebase/rules-unit-testing`. Storage has separate rules: restrict by `request.auth.uid`, content type and size.
+Clients must write `createdAt: serverTimestamp()` for the create rule above (a client `new Date()` is denied). Never ship `allow read, write: if true` or test-mode rules with expiry dates; validate shapes and types in rules; rules are not filters (a query must be constrained so every possible result is allowed); role checks via custom claims (`request.auth.token.admin == true`) set server-side, not user-editable fields. Test rules with the Emulator Suite and `@firebase/rules-unit-testing`. Storage has separate rules: restrict by `request.auth.uid`, content type and size.
 
 ## 4. Auth
 
@@ -55,7 +58,7 @@ Firestore bills per document read/write/delete plus storage and network: avoid r
 
 ## 8. Local development and deployment
 
-`firebase init`, the **Local Emulator Suite** (`firebase emulators:start`) for Auth, Firestore, Functions, Storage and Hosting; deploy with `firebase deploy --only firestore:rules,functions` etc.; separate projects for dev/staging/prod (`firebase use`). Hosting for static/SPA sites, App Hosting for SSR frameworks such as Next.js and Angular.
+`firebase init`, the **Local Emulator Suite** (`firebase emulators:start`) for Auth, Firestore, Functions, Storage and Hosting; deploy with `firebase deploy --only firestore:rules,functions` etc.; separate projects for dev/staging/prod (`firebase use`). Hosting for static/SPA sites, App Hosting (also requires Blaze) for SSR frameworks such as Next.js and Angular.
 
 ## Output
 
