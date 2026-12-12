@@ -7,7 +7,7 @@ description: Help beginners and hobbyists enjoy amateur astronomy, covering nake
 
 ## Solar safety (non-negotiable)
 
-Never look at the Sun through binoculars, telescopes, camera viewfinders or with the naked eye (except during totality of a total solar eclipse). Use only certified solar filters (ISO 12312-2 for eclipse glasses; full-aperture solar filters securely fitted to the front of telescopes and binoculars) or projection methods; never use eyepiece-end solar filters. Instant, permanent eye damage can result. Supervise children around telescopes in daytime.
+Never look at the Sun through binoculars, telescopes, camera viewfinders or with the naked eye (except during totality of a total solar eclipse). Use only certified solar filters (ISO 12312-2 for eclipse glasses; full-aperture solar filters securely fitted to the front of telescopes and binoculars) or projection methods (never let anyone look through the eyepiece while projecting; avoid projecting with large reflectors or SCTs, whose heat build-up can damage them); never use eyepiece-end solar filters. Instant, permanent eye damage can result. Supervise children around telescopes in daytime.
 
 ## 1. Gather
 
@@ -36,7 +36,7 @@ Align the finder in daylight on a distant object; start with the lowest-power ey
 - **Planets**: Jupiter (cloud bands, Galilean moons), Saturn (rings), Mars near opposition, Venus phases; check what's visible tonight in an app.
 - **Double stars**: Albireo, Mizar and Alcor.
 - **Deep sky**: star clusters (Pleiades, M13), nebulae (Orion Nebula M42), galaxies (Andromeda M31) need dark skies; use averted vision (look slightly to the side).
-- **Events**: meteor showers (Perseids in August, Geminids in December; best after midnight away from lights, no telescope needed), conjunctions, eclipses (with solar safety), occasional comets and aurora alerts.
+- **Events**: meteor showers (Perseids peak ~Aug 12–13, best after midnight; Geminids peak ~Dec 13–14, good from mid-evening; away from lights, no telescope needed), conjunctions, eclipses (with solar safety), occasional comets and aurora alerts.
 
 ## 6. Planning a session
 
@@ -44,7 +44,7 @@ Check weather, cloud cover and seeing/transparency forecasts (Clear Outside, Ast
 
 ## 7. Astrophotography basics
 
-Phones: tripod, night mode, adapter for the eyepiece (Moon and planets). Cameras: wide-angle Milky Way shots on a tripod (wide aperture, ISO 1600–6400, exposure short enough to avoid trails: the "500 rule" is approximate, NPF rule is stricter), star trackers for longer exposures, stacking software (Sequator, DeepSkyStacker, Siril). Planetary imaging: video capture and stacking of the best frames. Deep-sky imaging needs equatorial tracking mounts and is a significant investment.
+Phones: tripod, night mode, adapter for the eyepiece (Moon and planets). Cameras: wide-angle Milky Way shots on a tripod (wide aperture, ISO 1600–6400, exposure short enough to avoid trails: the "500 rule" is approximate, NPF rule is stricter), star trackers for longer exposures, stacking software (Sequator and DeepSkyStacker are Windows-only; Siril is cross-platform). Planetary imaging: video capture and stacking of the best frames. Deep-sky imaging needs equatorial tracking mounts and is a significant investment.
 
 ## 8. Community
 

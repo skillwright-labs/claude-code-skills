@@ -21,14 +21,14 @@ Aim for a balanced list of about 8–15 US schools (fewer for UCAS, which allows
 
 - Junior spring/summer: list research, visits (virtual too), testing decisions, essay brainstorming, ask teachers for recommendations before summer.
 - Aug–Oct: Common App opens (Aug 1), draft the personal statement, supplements, activities list.
-- Oct 1: FAFSA usually opens (it opened late in recent cycles: check); CSS Profile for schools that require it.
+- Late Sept–Oct 1: FAFSA opens (legally due by Oct 1; the 2026-27 and 2027-28 forms opened in late September); CSS Profile usually opens Oct 1 for schools that require it.
 - Nov 1/15: Early Decision (binding) and Early Action deadlines; ED II and regular deadlines often Jan 1–15.
 - Dec–Apr: decisions; May 1 national response deadline for many US schools.
-Early Decision is binding: apply ED only if it's the clear first choice and the family has run the net price calculator (aid comparison isn't possible).
+Early Decision is binding: apply ED only if it's the clear first choice and the family has run the net price calculator (you can't compare offers; you may be released only if the aid offered makes attendance unaffordable, and you must withdraw other applications once admitted).
 
 ## 4. Personal statement
 
-Brainstorm with prompts (a moment of change, a small everyday ritual, a problem you obsess over, a value you hold and where it came from); choose a story that only this student could tell and that shows reflection and growth. Structure: vivid opening scene → context → insight and change → what it says about who they are now. Show through specific details; keep the student's natural voice (teen voice is fine); avoid summarizing the résumé. Common App limit: 650 words (verify current prompts); UCAS personal statement now uses three structured questions with a 4,000-character total (introduced for 2026 entry onward: verify).
+Brainstorm with prompts (a moment of change, a small everyday ritual, a problem you obsess over, a value you hold and where it came from); choose a story that only this student could tell and that shows reflection and growth. Structure: vivid opening scene → context → insight and change → what it says about who they are now. Show through specific details; keep the student's natural voice (teen voice is fine); avoid summarizing the résumé. UCAS deadlines: 15 October for Oxford/Cambridge and medicine, dentistry and veterinary courses (max 4 choices in those subjects); the main equal-consideration deadline is mid/late January (verify). Common App limit: 650 words (verify current prompts); UCAS personal statement now uses three structured questions with a 4,000-character total (introduced for 2026 entry onward: verify).
 
 ## 5. Supplements
 

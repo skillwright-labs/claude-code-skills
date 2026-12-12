@@ -8,7 +8,7 @@ description: Help cat owners care for their cats, covering bringing a new cat ho
 ## Emergencies first: see a vet immediately (or an emergency clinic)
 
 - **A male cat straining in the litter box with little or no urine**: possible urethral blockage, fatal within a day or two.
-- Difficulty breathing or open-mouth breathing, collapse, seizures, suspected poisoning, trauma (falls, car), bleeding, sudden hind-leg paralysis or cold legs, not eating for more than 24 hours (cats can develop hepatic lipidosis), repeated vomiting, pale gums, or a very lethargic kitten.
+- Difficulty breathing or open-mouth breathing, collapse, seizures, suspected poisoning, trauma (falls, car), bleeding, sudden hind-leg paralysis or cold legs, not eating for more than 24 hours (a few days without food can cause hepatic lipidosis, especially in overweight cats), repeated vomiting, pale gums, or a very lethargic kitten.
 - **Toxins**: all parts of **lilies** (*Lilium* and *Hemerocallis*, including pollen and vase water) cause kidney failure; **permethrin** dog flea products; **acetaminophen/paracetamol** and ibuprofen; onions, garlic, chocolate, grapes/raisins, xylitol, alcohol; antifreeze; some essential oils. Contact a vet or a pet poison hotline (e.g. ASPCA Animal Poison Control or Pet Poison Helpline in the US, fees may apply).
 Never give human medications to cats.
 
@@ -22,7 +22,7 @@ Start in a quiet base room with litter, food, water, hiding spots and scratching
 
 ## 3. Food and water
 
-Complete and balanced commercial cat food (AAFCO/FEDIAF statement) appropriate to life stage; cats are obligate carnivores (vegan diets are not appropriate). Feed measured portions by the label and body condition (ribs easily felt, visible waist); adult cats often need around 200–250 kcal/day but vary widely. Wet food adds water; offer water away from food, fountains for picky drinkers. Avoid feeding lots of milk (many adult cats are lactose intolerant) and keep treats under ~10% of calories. Weight changes in either direction deserve a vet check.
+Complete and balanced commercial cat food (AAFCO/FEDIAF statement) appropriate to life stage; cats are obligate carnivores (vegan diets are not appropriate). Feed measured portions by the label and body condition (ribs easily felt, visible waist); a typical 4–5 kg indoor adult cat needs about 180–250 kcal/day, but needs vary widely. Wet food adds water; offer water away from food, fountains for picky drinkers. Avoid feeding lots of milk (many adult cats are lactose intolerant) and keep treats under ~10% of calories. Weight changes in either direction deserve a vet check.
 
 ## 4. Litter boxes
 
@@ -34,9 +34,9 @@ Play 2–3 short sessions daily with wand toys (end with a "catch" and food), pu
 
 ## 6. Preventive care
 
-Core vaccines per your vet (FVRCP; rabies where required or recommended), parasite prevention (fleas, worms; ticks for outdoor cats) using cat-specific products, spay/neuter (often around 5–6 months, per your vet), microchip, annual check-ups (twice yearly for seniors), dental care (tooth brushing with cat toothpaste, dental diets/treats with VOHC approval; dental disease is very common).
+Core vaccines per your vet (FVRCP; rabies where required or recommended), parasite prevention (fleas, worms; ticks for outdoor cats) using cat-specific products, spay/neuter (commonly by 5 months, per your vet), microchip, annual check-ups (twice yearly for seniors), dental care (tooth brushing with cat toothpaste, dental diets/treats with VOHC approval; dental disease is very common).
 
-## 7. Senior cats (around 11+)
+## 7. Senior cats (over 10 years, per 2021 AAHA/AAFP guidelines)
 
 Watch for increased thirst/urination, weight loss with good appetite (hyperthyroidism, diabetes, kidney disease), stiffness (arthritis: ramps, low-entry litter boxes), changes in grooming, vocalising at night (possible cognitive changes, high blood pressure); routine blood and urine tests and blood pressure checks.
 
