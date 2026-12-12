@@ -18,7 +18,7 @@ Put every important dimension in named variables at the top so the user can adju
 ```openscad
 // Wall-mount bracket, all units mm
 width = 40; depth = 30; height = 25; wall = 3;
-hole_d = 4.5;            // clearance for an M4 screw
+hole_d = 4.5;            // M4 clearance; add printer hole compensation only if test prints come out tight
 $fn = 64;
 
 difference() {
@@ -30,7 +30,17 @@ difference() {
         translate([x, depth * 0.6, -1]) cylinder(d = hole_d, h = wall + 2);
 }
 ```
-Use OpenSCAD for simple CSG parts; CadQuery or build123d (Python) when fillets, chamfers, STEP export or complex sketches are needed.
+Use OpenSCAD for simple CSG parts; CadQuery or build123d (Python) when fillets, chamfers, STEP export or complex sketches are needed:
+
+```python
+import cadquery as cq
+from cadquery import exporters
+
+part = (cq.Workplane("XY").box(40, 30, 3)
+        .faces(">Z").workplane().pushPoints([(-10, 0), (10, 0)]).hole(4.5)
+        .edges("|Z").fillet(2))
+exporters.export(part, "part.step")   # or "part.stl"
+```
 
 ## 3. Design for 3D printing (FDM rules of thumb)
 

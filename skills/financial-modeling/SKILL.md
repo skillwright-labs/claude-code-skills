@@ -27,9 +27,9 @@ description: Build clear, auditable financial models in Excel or Google Sheets, 
 
 **Three-statement model**: income statement → balance sheet → cash flow statement, linked: net income flows to retained earnings and to cash flow from operations; capex and depreciation link PP&E; working capital from days receivable/payable/inventory; debt schedule for interest and repayments; cash is the balancing output from the cash flow statement.
 
-**Unit economics / SaaS**: CAC, LTV (gross-margin-based), LTV:CAC, payback period in months, gross and net revenue retention, burn multiple. Define each formula explicitly; definitions vary between companies.
+**Unit economics / SaaS**: CAC, LTV (gross-margin-based), LTV:CAC, payback period in months, gross and net revenue retention, burn multiple. Define each formula explicitly, since definitions vary between companies. Common versions: LTV = ARPA × gross margin % ÷ monthly churn rate; CAC payback (months) = CAC ÷ (ARPA × gross margin %); burn multiple = net burn ÷ net new ARR (lower is better).
 
-**DCF**: forecast unlevered free cash flow (EBIT × (1 − tax) + D&A − capex − Δ working capital), discount at WACC, terminal value by perpetuity growth (growth below long-run nominal GDP) and/or exit multiple, then enterprise value → equity value (minus net debt) → per share. Show the WACC build and the share of value in the terminal value.
+**DCF**: forecast unlevered free cash flow (EBIT × (1 − tax) + D&A − capex − Δ working capital), discount at WACC, terminal value by perpetuity growth (growth below long-run nominal GDP) and/or exit multiple, then enterprise value → equity value (minus net debt, preferred stock and minority interest; plus non-operating assets) → per share on diluted shares (treasury stock method). Terminal growth must be below WACC; state whether you use end-year or mid-year discounting. Show the WACC build and the share of value in the terminal value.
 
 **Budget vs. actual**: monthly budget, actuals, variance (amount and %), and a short explanation column for material variances.
 
@@ -45,4 +45,4 @@ Check, in order: the checks cells; hard-codes inside formulas; inconsistent form
 
 ## Output
 
-When file tools are available, build the workbook (e.g. openpyxl) with formulas, not pasted values, so the user can audit it. Otherwise give the sheet layout and exact formulas per row. Always list the key assumptions and the checks.
+When file tools are available, build the workbook (e.g. openpyxl) with formulas, not pasted values, so the user can audit it. openpyxl writes formulas but doesn't calculate them: recalculate (e.g. LibreOffice headless) and read the check cells before saying the model balances. Otherwise give the sheet layout and exact formulas per row. Always list the key assumptions and the checks.

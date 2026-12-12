@@ -45,6 +45,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [dotnet-development](skills/dotnet-development) | C#/.NET: ASP.NET Core, EF Core, DI lifetimes, async pitfalls, Framework upgrades |
 | [network-engineering](skills/network-engineering) | Subnetting, VLANs, OSPF/BGP, ACLs, and bottom-up troubleshooting with safe rollbacks |
 | [machine-learning-projects](skills/machine-learning-projects) | ML projects: leak-free splits, pipelines, right metrics, error analysis |
+| [computer-vision](skills/computer-vision) | Detection, segmentation and OCR: data, YOLO fine-tuning, mAP, deployment |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -60,6 +61,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [landing-page-design](skills/landing-page-design) | Landing pages that convert: structure, copy, mobile design, speed, analytics |
 | [financial-modeling](skills/financial-modeling) | Three-statement, SaaS, DCF and budget models with checks and scenarios |
 | [video-production](skills/video-production) | Video titles, hooks, scripts, editing and FFmpeg recipes |
+| [report-writing](skills/report-writing) | Turn documents and notes into sourced reports and executive summaries |
+| [job-interview-prep](skills/job-interview-prep) | STAR story bank, mock interviews with feedback, salary talk |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -67,6 +70,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [academic-research-writing](skills/academic-research-writing) | Research papers, theses and literature reviews, with no fabricated sources |
 | [learning-coach](skills/learning-coach) | Learn anything faster: a roadmap, active recall, spaced repetition, deliberate practice |
 | [book-writing](skills/book-writing) | Novels, memoir and nonfiction: outlines, scene structure, revision, query letters |
+| [medical-school-study](skills/medical-school-study) | USMLE/COMLEX study: mechanisms, original vignettes, Anki cards, schedules |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |

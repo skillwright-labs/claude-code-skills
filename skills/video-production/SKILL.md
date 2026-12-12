@@ -18,7 +18,7 @@ description: Plan and produce videos for YouTube, short-form (Shorts, Reels, Tik
 - Body: a clear sequence (steps, story beats, or problem → attempts → solution), each segment with a reason to keep watching (open loops, re-hooks every 30–60 s in long videos).
 - Payoff and a single call to action.
 - Write for speaking: short sentences, contractions, read it aloud. Mark B-roll/visual cues in brackets: `[B-ROLL: close-up of the error message]`.
-- Short-form: 15–60 s, one idea, captions on screen, loop the ending into the beginning when it fits.
+- Short-form: 15–60 s usually performs best (YouTube Shorts can run up to 3 minutes), one idea, captions on screen, loop the ending into the beginning when it fits.
 
 ## 3. Shoot
 
@@ -37,12 +37,12 @@ Audio quality matters more than video quality: a lavalier or dynamic mic close t
 ```bash
 ffmpeg -ss 00:01:05 -to 00:02:30 -i in.mp4 -c copy clip.mp4                 # fast trim (cuts on keyframes)
 ffmpeg -i in.mp4 -c:v libx264 -crf 23 -preset medium -c:a aac -b:a 160k out.mp4   # compress / re-encode
-ffmpeg -i in.mp4 -vf "crop=ih*9/16:ih,scale=1080:1920" -c:a copy vertical.mp4      # 16:9 → 9:16 center crop
+ffmpeg -i in.mp4 -vf "crop=trunc(ih*9/16/2)*2:ih,scale=1080:1920,setsar=1" -c:a copy vertical.mp4  # 16:9 → 9:16 center crop
 ffmpeg -i in.mp4 -vf subtitles=subs.srt -c:a copy captioned.mp4              # burn in subtitles
 ffmpeg -i in.mp4 -vn -c:a libmp3lame -q:a 2 audio.mp3                        # extract audio
-ffmpeg -i in.mp4 -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:v copy normalized.mp4  # loudness normalize
+ffmpeg -i in.mp4 -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:v copy normalized.mp4  # loudness normalize (single pass)
 ```
-For frame-accurate trims, re-encode instead of `-c copy`.
+For frame-accurate trims, re-encode instead of `-c copy`. For precise loudness, run loudnorm twice (first pass with `print_format=json`, then feed the measured values). On Windows, absolute paths in the subtitles filter need the colon escaped: `subtitles='C\:/path/subs.srt'` (or run from the file's folder).
 
 ## 6. Publish
 

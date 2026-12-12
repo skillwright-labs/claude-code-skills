@@ -36,7 +36,7 @@ pre = ColumnTransformer([
                       ("oh", OneHotEncoder(handle_unknown="ignore"))]), cat_cols),
 ])
 model = Pipeline([("pre", pre), ("clf", LogisticRegression(max_iter=1000))])
-print(cross_val_score(model, X_train, y_train, cv=5, scoring="roc_auc").mean())
+print(cross_val_score(model, X_train, y_train, cv=5, scoring="roc_auc").mean())  # binary target; multiclass: "roc_auc_ovr"
 ```
 - Tabular data: gradient-boosted trees (XGBoost, LightGBM, CatBoost) are usually the strongest starting point after a linear baseline.
 - Text/images/audio: start from a pretrained model (Hugging Face) and fine-tune, rather than training from scratch.
@@ -54,7 +54,7 @@ print(cross_val_score(model, X_train, y_train, cv=5, scoring="roc_auc").mean())
 - Train score ≫ validation score → overfitting: more data, regularization, simpler model, fewer features, early stopping.
 - Both low → underfitting or weak features: better features, more capacity.
 - **Error analysis**: look at the worst predictions by segment. Most gains come from data fixes and features, not model swaps.
-- Class imbalance: class weights, threshold tuning, or resampling **inside** CV folds only.
+- Class imbalance: class weights, threshold tuning, or resampling **inside** CV folds only: put SMOTE/RandomUnderSampler in an `imblearn.pipeline.Pipeline` (sklearn's `Pipeline` doesn't accept samplers) so resampling touches training folds only.
 - Check fairness across relevant groups when predictions affect people (hiring, credit, health) and flag legal/ethical review needs.
 
 ## 6. Ship

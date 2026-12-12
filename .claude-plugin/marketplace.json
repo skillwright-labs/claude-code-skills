@@ -366,6 +366,42 @@
       ],
       "description": "YouTube and short-form: titles, hooks, scripts, shot lists, editing, captions, FFmpeg recipes.",
       "category": "content"
+    },
+    {
+      "name": "report-writing",
+      "source": "./skills/report-writing",
+      "skills": [
+        "."
+      ],
+      "description": "Extract facts from documents and write sourced reports, briefs and executive summaries.",
+      "category": "writing"
+    },
+    {
+      "name": "medical-school-study",
+      "source": "./skills/medical-school-study",
+      "skills": [
+        "."
+      ],
+      "description": "Boards and med school: mechanism-first teaching, original vignettes, Anki cards, study plans.",
+      "category": "education"
+    },
+    {
+      "name": "job-interview-prep",
+      "source": "./skills/job-interview-prep",
+      "skills": [
+        "."
+      ],
+      "description": "Company research, STAR story bank, mock interviews with feedback, questions to ask.",
+      "category": "career"
+    },
+    {
+      "name": "computer-vision",
+      "source": "./skills/computer-vision",
+      "skills": [
+        "."
+      ],
+      "description": "Detection, segmentation, OCR and classification: data, fine-tuning, evaluation, deployment.",
+      "category": "data"
     }
   ]
 }
