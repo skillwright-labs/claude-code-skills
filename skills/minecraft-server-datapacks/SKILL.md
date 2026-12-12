@@ -20,7 +20,7 @@ Edition (Java or Bedrock) and exact game version (e.g. 1.21.x; commands and data
 
 ## 3. Setup basics
 
-Install the Java version the game version requires (recent versions need Java 21). Start script example:
+Install the Java version the game version requires (1.20.5–1.21.x need Java 21; newer year-numbered releases such as 26.1 need a newer Java, so check the release notes). Start script example:
 ```bash
 java -Xms4G -Xmx4G -jar paper.jar --nogui
 ```
@@ -42,8 +42,8 @@ Lower `simulation-distance` (e.g. 6–8) and `view-distance` (e.g. 8–10); pre-
 - **Selectors**: `@p` nearest, `@a` all players, `@r` random, `@e` entities, `@s` self, `@n` nearest entity (1.21+); arguments like `@e[type=zombie,distance=..10,limit=1,sort=nearest]`, `@a[tag=red,scores={kills=5..}]`.
 - **execute**: `execute as @a at @s if block ~ ~-1 ~ minecraft:gold_block run effect give @s minecraft:speed 1 1 true`.
 - **Scoreboards**: `scoreboard objectives add kills playerKillCount`, `scoreboard players add @s points 1`, display with `scoreboard objectives setdisplay sidebar kills`.
-- **Text**: `tellraw @a {"text":"Round starts!","color":"gold","bold":true}` (newer versions also accept SNBT-style text components; check your version).
-- **Items**: since 1.20.5, item NBT was replaced by **data components**: `give @p minecraft:diamond_sword[minecraft:enchantments={levels:{"minecraft:sharpness":5}}]` (exact syntax varies by version: check the wiki page for your version).
+- **Text**: `tellraw @a {"text":"Round starts!","color":"gold","bold":true}` (since 1.21.5, text components use SNBT and `clickEvent`/`hoverEvent` became `click_event`/`hover_event` with new fields; check your version).
+- **Items**: since 1.20.5, item NBT was replaced by **data components**: `give @p minecraft:diamond_sword[minecraft:enchantments={"minecraft:sharpness":5}]` on 1.21.5+ (1.20.5–1.21.4 used `enchantments={levels:{...}}`); syntax keeps changing, so check the wiki for your version.
 
 ## 7. Datapacks
 
@@ -66,7 +66,7 @@ mypack/
 ```json
 { "pack": { "pack_format": 48, "description": "My pack" } }
 ```
-The `pack_format` number must match the game version (e.g. 48 was 1.21–1.21.1; check the wiki table for your version). In 1.21+, folder names are singular (`function`, not `functions`). `load.json`: `{"values": ["mypack:load"]}`; `tick.json` runs every tick: keep tick functions light (use scheduled functions or score timers). Put the pack in `world/datapacks/`, then `/reload` and check `/datapack list`.
+The `pack_format` number must match the game version (e.g. 48 was 1.21–1.21.1; check the wiki table for your version; 1.21.9+ uses `min_format`/`max_format` in pack.mcmeta instead). In 1.21+, folder names are singular (`function`, not `functions`). `load.json`: `{"values": ["mypack:load"]}`; `tick.json` runs every tick: keep tick functions light (use scheduled functions or score timers). Put the pack in `world/datapacks/`, then `/reload` and check `/datapack list`.
 
 Example `load.mcfunction`:
 ```

@@ -13,6 +13,7 @@ What they're building (obby, tycoon, simulator, combat, roleplay), where the scr
 
 - **Script** (server): runs on Roblox servers; authoritative for game state, data, damage, currency. Put in ServerScriptService.
 - **LocalScript** (client): runs on each player's device; input, camera, UI, local effects. Runs in StarterPlayerScripts, StarterCharacterScripts, StarterGui, or a player's Backpack/character.
+- A Script with `RunContext` set to Client runs on the client wherever it's placed (e.g. in Workspace or ReplicatedStorage).
 - **ModuleScript**: reusable code `require`d by either; put shared modules in ReplicatedStorage, server-only modules in ServerScriptService or ServerStorage.
 - Changes made by a LocalScript to the world mostly don't replicate to the server (FilteringEnabled is always on). **Never trust the client.**
 
@@ -60,9 +61,12 @@ local function load(player)
     return data or { Coins = 0 }
 end
 
-local function save(player, data)
+local function save(player, data, loadedOk)
+    if not loadedOk then return end   -- never overwrite a save that failed to load
     local ok, err = pcall(function()
         store:UpdateAsync("user_" .. player.UserId, function(old)
+            -- 'old' is the stored value: compare versions or merge here;
+            -- return nil to cancel the write
             return data
         end)
     end)
@@ -92,12 +96,31 @@ end)
 - Touch parts: `part.Touched:Connect(function(hit) local humanoid = hit.Parent:FindFirstChildOfClass("Humanoid") ... end)` with a debounce table per player.
 - Tweens: `TweenService:Create(part, TweenInfo.new(1), {Position = target}):Play()`.
 - Waiting: use `task.wait()`, `task.spawn()`, `task.delay()` (not the deprecated `wait`, `spawn`, `delay`).
-- Per-frame: `RunService.Heartbeat` (server/client) or `RenderStepped`/`BindToRenderStep` (client camera); keep work light.
+- Per-frame: `RunService.Heartbeat` (server/client) or `RunService.PreRender` (newer name for RenderStepped) or `BindToRenderStep` (client camera); keep work light.
 - UI: ScreenGui in StarterGui, update from LocalScripts; scale with `UDim2` scale values and UIAspectRatioConstraint for different screens.
 
 ## 7. Monetization
 
-Game passes (one-time perks: `MarketplaceService:UserOwnsGamePassAsync`), developer products (repeatable purchases: implement `MarketplaceService.ProcessReceipt` on the server, grant the item, persist it, and only return `PurchaseGranted` after it's saved; return `NotProcessedYet` on failure so Roblox retries). Follow Roblox's community standards and rules for monetization (e.g. paid random items require disclosing odds and have regional restrictions).
+Game passes (one-time perks: `MarketplaceService:UserOwnsGamePassAsync`), developer products (repeatable purchases: implement `MarketplaceService.ProcessReceipt` on the server, grant the item, persist it, and only return `PurchaseGranted` after it's saved; return `NotProcessedYet` on failure so Roblox retries). ```lua
+-- Server: set ProcessReceipt once, in a single Script
+local MarketplaceService = game:GetService("MarketplaceService")
+local DOUBLE_COINS = 123456789   -- your developer product ID
+
+MarketplaceService.ProcessReceipt = function(receiptInfo)
+    local player = Players:GetPlayerByUserId(receiptInfo.PlayerId)
+    if not player then
+        return Enum.ProductPurchaseDecision.NotProcessedYet   -- retried when they rejoin
+    end
+    -- look up receiptInfo.PurchaseId in saved data; if already granted, return PurchaseGranted
+    if receiptInfo.ProductId == DOUBLE_COINS then
+        -- grant the perk, record PurchaseId in the player's data, and save
+        local saved = true   -- replace with your save result
+        if not saved then return Enum.ProductPurchaseDecision.NotProcessedYet end
+    end
+    return Enum.ProductPurchaseDecision.PurchaseGranted
+end
+```
+Follow Roblox's community standards and rules for monetization (e.g. paid random items require disclosing odds and have regional restrictions).
 
 ## 8. Luau tips
 

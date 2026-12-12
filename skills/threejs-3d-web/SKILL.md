@@ -7,7 +7,7 @@ description: Build 3D graphics for the web with Three.js, covering the core setu
 
 ## 1. Context
 
-Three.js version (`three` package, e.g. r16x/r17x; APIs change between releases), plain JS vs. React Three Fiber, bundler (Vite recommended), what they're building, target devices (mobile performance matters), asset formats, and the console error.
+Three.js version (`three` package, e.g. r18x; APIs change between releases), plain JS vs. React Three Fiber, bundler (Vite recommended), what they're building, target devices (mobile performance matters), asset formats, and the console error.
 
 ## 2. Minimal setup (ES modules, Vite)
 
@@ -44,9 +44,10 @@ addEventListener('resize', () => {
   renderer.setSize(innerWidth, innerHeight);
 });
 
-const clock = new THREE.Clock();
+const timer = new THREE.Timer();   // THREE.Clock is deprecated in recent releases
 renderer.setAnimationLoop(() => {
-  const dt = clock.getDelta();
+  timer.update();
+  const dt = timer.getDelta();
   box.rotation.y += dt;
   controls.update();
   renderer.render(scene, camera);
@@ -66,7 +67,7 @@ loader.load('/models/chair.glb', (gltf) => {
   scene.add(gltf.scene);
 }, undefined, (err) => console.error(err));
 ```
-Prefer glTF/GLB; compress with gltf-transform or gltfpack (Draco or Meshopt geometry, KTX2 textures via KTX2Loader); keep textures power-of-two-ish and sized for the screen (1–2K, not 8K). Environment lighting: `RoomEnvironment` with `PMREMGenerator`, or an HDR via `RGBELoader`/`HDRLoader` set as `scene.environment` for realistic PBR.
+Prefer glTF/GLB; compress with gltf-transform or gltfpack (Draco or Meshopt geometry, KTX2 textures via KTX2Loader); keep textures power-of-two-ish and sized for the screen (1–2K, not 8K). Environment lighting: `RoomEnvironment` with `PMREMGenerator`, or an HDR via `HDRLoader` (`three/addons/loaders/HDRLoader.js`; formerly RGBELoader) set as `scene.environment` for realistic PBR.
 
 ## 4. Color and textures
 
@@ -120,7 +121,7 @@ Measure with stats.js or r3f-perf and `renderer.info` (draw calls, triangles). R
 
 ## 9. Post-processing and WebGPU
 
-EffectComposer with RenderPass and passes (bloom via UnrealBloomPass, SMAA/FXAA, OutputPass last), or the `postprocessing` library / `@react-three/postprocessing`. Three.js also ships a `WebGPURenderer` (with WebGL 2 fallback) and the TSL node material system; check current docs before mixing WebGPU with classic `ShaderMaterial` code.
+EffectComposer with RenderPass and passes (bloom via UnrealBloomPass, SMAA/FXAA, OutputPass last), or the `postprocessing` library / `@react-three/postprocessing`. Three.js also ships a `WebGPURenderer` (import from `three/webgpu`; call `await renderer.init()` before rendering, or use `setAnimationLoop`; WebGL 2 fallback) and the TSL node material system; check current docs before mixing WebGPU with classic `ShaderMaterial` code.
 
 ## 10. Common problems
 

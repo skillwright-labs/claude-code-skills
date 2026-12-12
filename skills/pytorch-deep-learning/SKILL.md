@@ -36,6 +36,8 @@ class CsvDataset(Dataset):
     def __getitem__(self, i):
         return self.x[i], self.y[i]
 
+train_ds = CsvDataset(X_train, y_train)
+val_ds = CsvDataset(X_val, y_val)
 train_loader = DataLoader(train_ds, batch_size=64, shuffle=True, num_workers=4, pin_memory=True)
 val_loader = DataLoader(val_ds, batch_size=128, shuffle=False, num_workers=4)
 ```
@@ -73,7 +75,7 @@ for epoch in range(epochs):
     for xb, yb in train_loader:
         xb, yb = xb.to(device, non_blocking=True), yb.to(device, non_blocking=True)
         optimizer.zero_grad(set_to_none=True)
-        with torch.autocast(device_type="cuda", dtype=torch.float16, enabled=use_amp):
+        with torch.autocast(device_type=device, dtype=torch.float16, enabled=use_amp):
             loss = loss_fn(model(xb), yb)
         scaler.scale(loss).backward()
         scaler.unscale_(optimizer)
@@ -106,10 +108,12 @@ On GPUs that support it, `torch.bfloat16` autocast needs no GradScaler. `model.e
 import torchvision
 weights = torchvision.models.ResNet50_Weights.DEFAULT
 model = torchvision.models.resnet50(weights=weights)
-model.fc = nn.Linear(model.fc.in_features, n_classes)
+model.requires_grad_(False)                # freeze the backbone first
+model.fc = nn.Linear(model.fc.in_features, n_classes)   # new head is trainable
+optimizer = torch.optim.AdamW((p for p in model.parameters() if p.requires_grad), lr=1e-3)
 preprocess = weights.transforms()          # use the matching preprocessing
 ```
-Freeze the backbone first (`requires_grad_(False)`), train the head, then unfreeze with a lower learning rate. For text/vision transformers, Hugging Face `transformers` (`AutoModelFor...`) with its Trainer or a custom loop; check model licenses.
+Train the head first, then unfreeze with a lower learning rate. For text/vision transformers, Hugging Face `transformers` (`AutoModelFor...`) with its Trainer or a custom loop; check model licenses.
 
 ## 8. Checkpoints and reproducibility
 
@@ -118,6 +122,9 @@ torch.save({"model": model.state_dict(), "optimizer": optimizer.state_dict(),
             "scheduler": scheduler.state_dict(), "epoch": epoch}, "ckpt.pt")
 ckpt = torch.load("ckpt.pt", map_location=device)   # weights_only=True is the default in recent versions
 model.load_state_dict(ckpt["model"])
+optimizer.load_state_dict(ckpt["optimizer"])
+scheduler.load_state_dict(ckpt["scheduler"])
+start_epoch = ckpt["epoch"] + 1          # then: for epoch in range(start_epoch, epochs)
 ```
 Save the best model by validation metric. Seeds: `torch.manual_seed`, `random.seed`, `numpy.random.seed`; full determinism needs `torch.use_deterministic_algorithms(True)` and can be slower. Only load checkpoints from trusted sources (pickle-based files can execute code; prefer `weights_only=True` or safetensors).
 
