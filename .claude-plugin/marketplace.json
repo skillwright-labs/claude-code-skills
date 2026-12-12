@@ -1769,7 +1769,7 @@
         "."
       ],
       "description": "Helm: chart structure, templating with nindent/include/required, values schema, safe upgrades, testing, errors.",
-      "category": "devops"
+      "category": "developer-tools"
     },
     {
       "name": "pulumi-iac",
@@ -1778,7 +1778,7 @@
         "."
       ],
       "description": "Pulumi: stacks, config secrets, Output handling, components, aliases for safe refactors, state, testing.",
-      "category": "devops"
+      "category": "developer-tools"
     },
     {
       "name": "neovim-config",
