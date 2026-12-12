@@ -30,13 +30,14 @@ nbformat.write(nb, "analysis.ipynb")
 jupyter nbconvert --to notebook --execute analysis.ipynb --output analysis.out.ipynb
 jupyter nbconvert --to html analysis.out.ipynb          # shareable report
 jupyter nbconvert --to script analysis.ipynb             # .py file
-papermill input.ipynb output.ipynb -p start_date 2026-01-01   # parameterized runs (cell tagged "parameters")
+papermill input.ipynb output.ipynb -p start_date 2026-01-01   # parameterized runs
 ```
+For papermill, one cell holding the default values must carry the tag `parameters` (JupyterLab: property inspector → Cell tags; VS Code: "Add Cell Tag"; or `cell.metadata["tags"] = ["parameters"]` via nbformat). Pass `-k <kernel>` if the notebook's kernelspec doesn't exist on the machine running it (e.g. CI).
 Use `--ExecutePreprocessor.timeout=600` for slow cells.
 
 ## Common problems
 
-- **ModuleNotFoundError despite `pip install`**: the kernel uses a different Python. Install into the kernel with `%pip install pkg` inside the notebook, or register the venv as a kernel: `python -m ipykernel install --user --name myenv`.
+- **ModuleNotFoundError despite `pip install`**: the kernel uses a different Python. Install into the kernel with `%pip install pkg` inside the notebook, then restart the kernel. Or register the venv as a kernel: activate it, `pip install ipykernel`, then `python -m ipykernel install --user --name myenv --display-name "Python (myenv)"`.
 - **Kernel dies**: usually out of memory. Load fewer columns/rows (`usecols`, `nrows`, chunks), use smaller dtypes, delete large intermediates and `gc.collect()`.
 - **Plots don't show**: in classic Jupyter add `%matplotlib inline`; for interactive plots use `%matplotlib widget` (needs `ipympl`). In VS Code, check the selected kernel.
 - **Widgets show as text**: install/enable `ipywidgets` in the same environment as JupyterLab.
@@ -45,10 +46,10 @@ Use `--ExecutePreprocessor.timeout=600` for slow cells.
 
 ## Git and sharing
 
-- Clear outputs before committing (`jupyter nbconvert --clear-output --inplace nb.ipynb`, or the `nbstripout` git filter), unless outputs are the point.
-- Diff notebooks with `nbdime` (`nbdiff`) instead of raw JSON diffs.
+- Clear outputs before committing (`jupyter nbconvert --clear-output --inplace nb.ipynb`, or install the `nbstripout` git filter once per repo with `nbstripout --install`), unless outputs are the point.
+- Diff notebooks with `nbdime` (`nbdiff`; run `nbdime config-git --enable` to make `git diff` use it) instead of raw JSON diffs.
 - Never leave API keys or credentials in cells or outputs; load them from environment variables.
 
 ## From notebook to production
 
-Move stable code into `.py` modules with functions and tests; keep the notebook for exploration and the narrative. Use `jupytext` to pair a notebook with a `.py` file if the team prefers code review on scripts.
+Move stable code into `.py` modules with functions and tests; keep the notebook for exploration and the narrative. Use `jupytext --set-formats ipynb,py:percent nb.ipynb` to pair a notebook with a `.py` file if the team prefers code review on scripts.

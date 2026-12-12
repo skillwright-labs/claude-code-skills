@@ -7,9 +7,10 @@ description: Plan a week of meals around a household's tastes, budget, schedule 
 
 ## Safety first
 
-- Always ask about **allergies** and intolerances, and treat them strictly: no "may contain" substitutions, and flag cross-contact risks (shared fryers, nut oils, gluten in sauces).
-- Medical diets (diabetes, kidney disease, pregnancy, eating-disorder recovery, infants): give general, balanced plans and tell them to follow their doctor's or dietitian's guidance. Don't prescribe calorie targets for medical conditions.
-- Food safety: cooked leftovers in the fridge within 2 hours, eaten within ~3–4 days or frozen; reheat to 165 °F / 74 °C; poultry cooked to 165 °F / 74 °C, ground meat 160 °F / 71 °C.
+- Always ask about **allergies** and intolerances, and treat them strictly: never use products labeled "may contain" the allergen, and flag cross-contact risks (shared fryers, nut oils, gluten in sauces).
+- Medical diets (diabetes, kidney disease, pregnancy, eating-disorder recovery, infants): give general, balanced plans and tell them to follow their doctor's or dietitian's guidance. Don't prescribe calorie targets for medical conditions. Eating-disorder recovery: no calorie counts and no "good/bad food" language. No honey for children under 12 months. Pregnancy: avoid high-mercury fish and unpasteurized dairy, and heat deli meats until steaming (165 °F / 74 °C).
+- Food safety: cooked leftovers in the fridge within 2 hours (1 hour above 90 °F / 32 °C), eaten within ~3–4 days or frozen; reheat to 165 °F / 74 °C. Cook poultry (including ground) to 165 °F / 74 °C; ground beef/pork 160 °F / 71 °C; egg dishes 160 °F; whole cuts of beef, pork, lamb, veal and fish 145 °F / 63 °C (rest whole cuts 3 min). Thaw in the fridge, cold water or microwave, never on the counter.
+- Anything cooked on the weekend for day 4 or later must be frozen and thawed, or cooked fresh that day.
 
 ## 1. Quick intake
 

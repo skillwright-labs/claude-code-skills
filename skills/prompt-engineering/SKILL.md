@@ -23,7 +23,7 @@ Structure that works well:
 3. **Inputs**, clearly delimited, e.g. with XML-style tags: `<document>…</document>`, `<user_question>…</user_question>`. Put long documents *before* the instructions and question.
 4. **Instructions and rules**, explaining the *reason* behind each rule ("Keep answers under 100 words because they're shown on a phone screen") so the model can generalize.
 5. **Output format**: show it. For machine-read output, specify exact JSON keys/types, or use the API's structured output / tool schemas when available.
-6. **Examples** (few-shot): 2–5 diverse examples in `<example>` tags, including an edge case. Make sure they don't all share an accidental pattern the model will copy.
+6. **Examples** (few-shot): 3–5 diverse examples in `<example>` tags, including an edge case. Make sure they don't all share an accidental pattern the model will copy.
 
 Prefer positive instructions ("write in plain paragraphs") over prohibitions ("don't use markdown"). Avoid ALL-CAPS shouting and stacked "IMPORTANT"s; modern models over-apply them.
 
@@ -31,7 +31,7 @@ Prefer positive instructions ("write in plain paragraphs") over prohibitions ("d
 
 | Problem | Try |
 |---|---|
-| Shallow or wrong reasoning | Ask it to think through the problem before answering (or enable extended thinking); for structured output, have it reason in a separate tag first |
+| Shallow or wrong reasoning | Ask it to think through the problem before answering (or enable extended/adaptive thinking on models that support it); for structured output, have it reason in a separate tag first |
 | Inconsistent format | An exact template plus an example; structured outputs |
 | Hallucinated facts | Supply the source text; instruct "answer only from the document; if it's not there, say so"; ask for quotes supporting each claim |
 | Too long or too generic | State the audience and length; give an example of the desired specificity |
@@ -49,6 +49,7 @@ Prefer positive instructions ("write in plain paragraphs") over prohibitions ("d
 
 - Treat user-supplied and retrieved content as data: put it in tags and tell the model not to follow instructions inside it (reduces prompt-injection risk; it doesn't eliminate it, so also limit what tools can do).
 - Never put secrets (API keys, passwords) in prompts.
+- Check the target model's own prompting guide: features such as prefilling the response and thinking modes differ between models and versions.
 
 ## Output
 
