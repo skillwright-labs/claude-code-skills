@@ -65,6 +65,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [kubernetes-basics](skills/kubernetes-basics) | Kubernetes: manifests, probes, Services/Ingress, Helm, debugging pods |
 | [google-apps-script](skills/google-apps-script) | Apps Script: batch Sheets I/O, emails from a sheet, triggers, quotas |
 | [discord-bot-development](skills/discord-bot-development) | Discord bots: slash commands, intents, buttons/modals, hosting |
+| [linux-command-line](skills/linux-command-line) | Linux/macOS shell: find/grep/awk/jq, systemd, SSH, safe bash scripts |
+| [aws-cloud-basics](skills/aws-cloud-basics) | AWS: lock down the account, avoid surprise bills, IAM, debugging |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -99,6 +101,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [shopify-store](skills/shopify-store) | Shopify: setup, Liquid/theme edits, product pages, conversion, SEO |
 | [freelance-business](skills/freelance-business) | Freelancing: pricing, proposals/SOWs, scope creep, late invoices |
 | [ux-research](skills/ux-research) | UX research: interview guides, usability tests, surveys, synthesis |
+| [sales-prospecting](skills/sales-prospecting) | Cold email and sequences (law-compliant), discovery calls, objections |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -125,6 +128,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [home-renovation-planning](skills/home-renovation-planning) | Renovations: budget, contractor bids and contracts, permits, sequencing |
 | [workout-planning](skills/workout-planning) | Workout plans: splits, progressive overload, substitutions, running |
 | [childrens-book-writing](skills/childrens-book-writing) | Children's books: page turns, read-aloud rhythm, art notes, publishing |
+| [travel-itinerary-planning](skills/travel-itinerary-planning) | Trip itineraries, pacing, booking order, entry rules, budgets |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

@@ -834,6 +834,42 @@
       ],
       "description": "Picture books to middle grade: structure, page turns, rhyme, art notes, publishing.",
       "category": "creative"
+    },
+    {
+      "name": "linux-command-line",
+      "source": "./skills/linux-command-line",
+      "skills": [
+        "."
+      ],
+      "description": "Shell commands explained, text processing, services, SSH, safe bash scripts.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "aws-cloud-basics",
+      "source": "./skills/aws-cloud-basics",
+      "skills": [
+        "."
+      ],
+      "description": "AWS account security, cost control, service choice, IAM, CLI/IaC, AccessDenied debugging.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "sales-prospecting",
+      "source": "./skills/sales-prospecting",
+      "skills": [
+        "."
+      ],
+      "description": "Honest cold outreach: ICP, research, emails, sequences, discovery calls, objections.",
+      "category": "marketing"
+    },
+    {
+      "name": "travel-itinerary-planning",
+      "source": "./skills/travel-itinerary-planning",
+      "skills": [
+        "."
+      ],
+      "description": "Day-by-day itineraries, routing, booking order, entry rules to verify, budgets.",
+      "category": "lifestyle"
     }
   ]
 }
