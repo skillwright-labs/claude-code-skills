@@ -51,6 +51,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [backend-api-development](skills/backend-api-development) | APIs and backends: contracts, auth, migrations, idempotency, observability |
 | [game-ui-design](skills/game-ui-design) | Game HUDs and menus: controller nav, scaling, accessibility, Unity/Unreal/Godot |
 | [app-building-mvp](skills/app-building-mvp) | Idea to shipped MVP: scope, stack, vertical slices, launch checklist |
+| [skill-finder](skills/skill-finder) | Find, vet and install Claude skills/plugins; draft your own |
+| [sql-queries](skills/sql-queries) | SQL for Postgres/MySQL/BigQuery/Snowflake: correctness traps, patterns, plans |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -73,6 +75,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [graphic-design](skills/graphic-design) | Logos, posters and social graphics: hierarchy, type, colour, print specs |
 | [investment-banking-analyst](skills/investment-banking-analyst) | IB work: comps, DCF, LBO, accretion/dilution, pitch books, technicals |
 | [keynote-presentations](skills/keynote-presentations) | Apple Keynote: masters, Magic Move, builds, export, JXA automation |
+| [excel-power-user](skills/excel-power-user) | Excel/Sheets: XLOOKUP, dynamic arrays, error fixes, Power Query, macros |
+| [copywriting](skills/copywriting) | Headlines, sales pages, ads and emails with honest proof and A/B variants |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |

@@ -510,6 +510,42 @@
       ],
       "description": "Idea to shipped MVP: validation, scope, stack choice, vertical slices, launch checklist.",
       "category": "developer-tools"
+    },
+    {
+      "name": "skill-finder",
+      "source": "./skills/skill-finder",
+      "skills": [
+        "."
+      ],
+      "description": "Find, vet and install Claude skills and plugins, or draft your own.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "sql-queries",
+      "source": "./skills/sql-queries",
+      "skills": [
+        "."
+      ],
+      "description": "Write, debug and speed up SQL: joins, window functions, NULL traps, query plans.",
+      "category": "data"
+    },
+    {
+      "name": "excel-power-user",
+      "source": "./skills/excel-power-user",
+      "skills": [
+        "."
+      ],
+      "description": "Excel and Sheets formulas, error fixes, pivots, Power Query and automation.",
+      "category": "productivity"
+    },
+    {
+      "name": "copywriting",
+      "source": "./skills/copywriting",
+      "skills": [
+        "."
+      ],
+      "description": "Honest persuasive copy: headlines, sales pages, ads, emails, with test variants.",
+      "category": "marketing"
     }
   ]
 }
