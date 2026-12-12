@@ -38,6 +38,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [github-cli-workflows](skills/github-cli-workflows) | `gh` for PRs, issues, failing Actions logs, releases and `gh api` scripting |
 | [token-saver](skills/token-saver) | Use fewer tokens and stretch usage limits: context audit, `/compact`, subagents, quieter tools |
 | [ui-polish](skills/ui-polish) | Make a UI look professional: spacing, type, color, hierarchy, states, accessibility |
+| [ios-swiftui-development](skills/ios-swiftui-development) | iOS + SwiftUI: state wrappers, navigation, async networking, Swift 6 errors, App Store release |
+| [java-spring-development](skills/java-spring-development) | Modern Java + Spring Boot: REST APIs, N+1 and lazy-loading fixes, stack traces, testing |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -48,11 +50,13 @@ Claude loads a skill automatically when your request matches its description. No
 | [construction-project-management](skills/construction-project-management) | Schedules, RFIs, submittals, daily reports, change orders, punch lists |
 | [social-media-marketing](skills/social-media-marketing) | Content strategy, a 30-day calendar and ready-to-post copy for each platform |
 | [job-search-strategy](skills/job-search-strategy) | A job search pipeline: targets, tracker, referrals, interviews, offer negotiation |
+| [presentation-design](skills/presentation-design) | Story-first decks: headline outline, one message per slide, charts, speaker notes |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
 | [instructional-design](skills/instructional-design) | Courses and training: objectives, storyboards, assessments, evaluation |
 | [academic-research-writing](skills/academic-research-writing) | Research papers, theses and literature reviews, with no fabricated sources |
+| [learning-coach](skills/learning-coach) | Learn anything faster: a roadmap, active recall, spaced repetition, deliberate practice |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |

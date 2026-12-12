@@ -8,7 +8,7 @@ description: Plan and write social media marketing for a small business or creat
 ## Guardrails
 
 - No fake reviews, testimonials, follower counts, results or urgency ("only 2 left!" when untrue). No buying followers or engagement pods.
-- Disclose sponsored/affiliate content (#ad or the platform's paid-partnership label; FTC rules in the US).
+- Disclose material connections (sponsorships, affiliate links, free products) clearly in the post itself, near the start, and spoken/on-screen in videos ("Ad", "Sponsored", "I earn a commission"). Use the platform's paid-partnership label too, but don't rely on it or on buried hashtags alone. In the US, the FTC's 2024 rule also bans fake reviews and buying fake followers or engagement.
 - Don't make health, finance or legal claims the business can't substantiate.
 - Draft only: never post, schedule or send DMs for the user without explicit approval.
 

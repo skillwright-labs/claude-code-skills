@@ -10,14 +10,14 @@ Goal: the same work for fewer tokens. Every message re-sends the whole conversat
 ## 1. Measure before changing anything
 
 - Run `/context` to see what fills the window: system prompt, tools/MCP, memory files (CLAUDE.md), messages.
-- Run `/cost` (API users) or check usage in settings (subscription users) to get a baseline.
+- Run `/cost` (API users) or `/usage` (Pro/Max plan limits) to get a baseline.
 - Ask the user which pain they have: hitting limits, slow responses, Claude forgetting earlier instructions, or a bill. The fixes differ.
 
 ## 2. Biggest wins, in order
 
 **a. Trim always-loaded context**
-- CLAUDE.md is loaded on every message. Keep it under ~200 lines: commands, conventions Claude gets wrong, and pointers to docs (not the docs themselves). Move rarely needed detail into separate files and reference them with `@path` only where needed, or into skills, which load only when relevant.
-- Disconnect MCP servers not needed for this project (`/mcp`). Each server's tool definitions take context on every turn even when unused.
+- CLAUDE.md is loaded on every message. Keep it under ~200 lines: commands, conventions Claude gets wrong, and pointers to docs (not the docs themselves). Move rarely needed detail into separate files and point to them as plain paths in CLAUDE.md (e.g. "API conventions: see docs/api.md") so Claude reads them only when needed. `@path` imports inside CLAUDE.md load at startup and save nothing. Or move the detail into skills, which load only when relevant.
+- Disconnect MCP servers not needed for this project (`/mcp`). Unused servers can still add tool definitions to context (or load them on demand when tool search is active); check `/context` and disable what this project doesn't need.
 
 **b. Reset instead of dragging history along**
 - Use `/clear` between unrelated tasks. A new task rarely needs the old conversation.
@@ -27,7 +27,7 @@ Goal: the same work for fewer tokens. Every message re-sends the whole conversat
 **c. Read less**
 - Ask for targeted reads: a function, a line range, or a `grep` for the symbol, not whole files.
 - Never paste huge logs. Paste the error plus ~20 lines around it, or pipe through `tail -50` / `grep -n ERROR`.
-- Add generated files, lockfiles, build output and data dumps to ignore rules so searches don't pull them in.
+- Add generated files, lockfiles, build output and data dumps to `.gitignore`, or block reads of them with `permissions.deny` Read rules in `.claude/settings.json`, so searches don't pull them in.
 
 **d. Push bulky exploration into subagents**
 - "Use a subagent to find where X is handled and report back the file paths and a 5-line summary." The subagent's file reads stay in *its* context; only the summary comes back.

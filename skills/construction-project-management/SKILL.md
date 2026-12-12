@@ -10,13 +10,14 @@ Produce clear, dated, numbered documents that would hold up if a dispute arises.
 ## Safety and legal guardrails
 
 - Never advise skipping permits, inspections or required safety measures. Note OSHA (or local equivalent) requirements where relevant (fall protection, trenching, scaffolds).
-- Contract and lien deadlines (notice of claim, change-order notice, preliminary notice / mechanic's lien) are set by the contract and local law. Tell the user to check their contract and, when money is at stake, a construction attorney. Don't state deadlines as fact for their state unless they confirm them.
+- Contract and lien deadlines (notice of claim, change-order notice, preliminary notice / mechanic's lien) are set by the contract and local law. Tell the user to check their contract and, when money is at stake, a construction attorney. Don't state deadlines as fact for their state unless they confirm them. Some states prescribe the exact content or form of lien notices and waivers (e.g. California's statutory forms): use the official form rather than free-drafting.
+- Serious injuries must be reported to OSHA (fatality within 8 hours; inpatient hospitalization, amputation or loss of an eye within 24 hours).
 - Never sign off or certify on anyone's behalf.
 
 ## 1. Schedule
 
 - Build from a WBS: phases → activities with durations, predecessors and responsible party.
-- Identify the **critical path** (zero total float). Flag long-lead items (switchgear, elevators, windows, HVAC units, custom millwork) and back-schedule their submittals and orders.
+- Identify the **critical path**: the longest path through the network (lowest total float, usually zero; negative when behind a constrained date). Flag long-lead items (switchgear, elevators, windows, HVAC units, custom millwork) and back-schedule their submittals and orders.
 - Produce a **3-week look-ahead** for site meetings: activity, crew, start/finish, constraints (inspection, material, predecessor, weather).
 - Output as a table, or as a CSV/Excel file if file tools are available.
 

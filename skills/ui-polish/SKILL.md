@@ -26,7 +26,7 @@ Get a screenshot or run the app if you can. Read the CSS/components. Note the pl
 **Color**
 - One primary/brand color for actions, neutrals for everything else, plus semantic colors (success, warning, error) used only for meaning.
 - Use a neutral scale (gray-50 to gray-900) instead of pure black on pure white; very dark gray text reads softer.
-- Contrast: at least 4.5:1 for normal text, 3:1 for large text and UI components (WCAG 2.1 AA). Check it; don't eyeball it.
+- Contrast: at least 4.5:1 for normal text, 3:1 for large text and UI components (WCAG 2.2 AA, same thresholds as 2.1; large text = 24 px regular or ~18.7 px bold). Compute the ratio from relative luminance or use a contrast checker; don't eyeball it.
 
 **Hierarchy**
 - Each screen has one primary action, visually strongest. Secondary actions are outline or ghost buttons.

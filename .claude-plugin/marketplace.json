@@ -222,6 +222,42 @@
       ],
       "description": "Organized job search: targets, tracker, referrals, LinkedIn, STAR interview prep, negotiation.",
       "category": "career"
+    },
+    {
+      "name": "ios-swiftui-development",
+      "source": "./skills/ios-swiftui-development",
+      "skills": [
+        "."
+      ],
+      "description": "iOS apps with Swift and SwiftUI: state, navigation, networking, SwiftData, errors, App Store.",
+      "category": "mobile"
+    },
+    {
+      "name": "java-spring-development",
+      "source": "./skills/java-spring-development",
+      "skills": [
+        "."
+      ],
+      "description": "Modern Java and Spring Boot: REST, JPA pitfalls, stack traces, testing, builds.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "presentation-design",
+      "source": "./skills/presentation-design",
+      "skills": [
+        "."
+      ],
+      "description": "Story-first slide decks: audience, headline outline, chart choice, design rules, speaker notes.",
+      "category": "productivity"
+    },
+    {
+      "name": "learning-coach",
+      "source": "./skills/learning-coach",
+      "skills": [
+        "."
+      ],
+      "description": "Learn any skill faster: roadmap, Feynman explanations, active recall, spaced practice.",
+      "category": "education"
     }
   ]
 }

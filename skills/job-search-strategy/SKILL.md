@@ -34,13 +34,13 @@ Spreadsheet columns: company, role, link, date found, status (to apply / applied
 
 ## 5. LinkedIn profile
 
-Headline with target role and key skills (not "Seeking opportunities"), an About section with 3–4 specific accomplishments, experience bullets with results, skills that match target postings, "Open to work" set to recruiters-only if they're currently employed.
+Headline with target role and key skills (not "Seeking opportunities"), an About section with 3–4 specific accomplishments, experience bullets with results, skills that match target postings, "Open to work" set to recruiters-only if they're currently employed (LinkedIn tries to hide it from your own company's recruiters but can't guarantee it).
 
 ## 6. Interviews
 
 - Research the company (product, customers, recent news the user verifies) and the interviewers' roles.
 - Build 6–8 **STAR stories** (Situation, Task, Action, Result, with numbers) covering: a big win, a failure and what they learned, conflict, leadership/influence, a tight deadline, and a time they learned something fast. Map them to common questions.
-- Prepare: "Tell me about yourself" (90 seconds: present → past → why this role), why this company, salary expectations (give a researched range or ask for theirs), and 3–5 smart questions to ask.
+- Prepare: "Tell me about yourself" (90 seconds: present → past → why this role), why this company, salary expectations (give a researched range, with the bottom a number they'd truly accept, or ask for theirs; never disclose salary history where it's legally protected and not required), and 3–5 smart questions to ask.
 - Run a mock interview on request: ask one question at a time, then give specific feedback.
 - Thank-you note within 24 hours, referencing something specific from the conversation.
 
@@ -49,7 +49,7 @@ Headline with target role and key skills (not "Seeking opportunities"), an About
 - Research pay ranges (pay-transparency postings, Levels.fyi for tech, Glassdoor, BLS or government data, professional associations).
 - Negotiate politely, with data, and on the whole package: base, bonus, equity, sign-on, start date, title, remote days, PTO, learning budget.
 - Script: "Thank you, I'm excited about the role. Based on [market data / competing offer / scope], I was hoping for [specific number]. Is there flexibility there?" Then pause.
-- Get the final offer in writing before resigning from a current job.
+- Get the final offer in writing, with contingencies (background check, references, start date) cleared, before resigning from a current job.
 
 ## Weekly rhythm
 

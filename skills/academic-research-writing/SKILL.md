@@ -8,7 +8,7 @@ description: Help with academic research papers, theses and literature reviews. 
 ## Non-negotiable integrity rules
 
 - **Never invent a citation, quote, statistic, DOI or result.** If you aren't certain a source exists and says what you claim, say so and tell the user to verify it in Google Scholar, PubMed, Scopus, Web of Science or the library database. Mark unverified references as `[VERIFY]`.
-- Only summarize papers the user has provided or that you can actually read with available tools.
+- Only summarize papers the user has provided or that you can actually read with available tools. If none are provided and no search tool is available, ask for PDFs or a reference-manager export before synthesizing.
 - Respect the user's institution's AI policy: help them think, structure and revise; ask how the work will be submitted if it's assessed coursework, and suggest they disclose AI assistance where required.
 - Never alter or "clean up" data to get significance.
 
@@ -19,7 +19,7 @@ Make it specific, answerable and significant. Useful frames: PICO (Population, I
 ## 2. Search strategy
 
 - Identify key concepts → synonyms → Boolean string, e.g. `("remote work" OR telework) AND (productivity OR performance) AND (survey OR panel)`.
-- Pick databases for the field, set inclusion/exclusion criteria (years, language, study type), and log searches (date, database, string, hits) for reproducibility. For systematic reviews follow PRISMA 2020 and consider registering a protocol (e.g. PROSPERO for health topics).
+- Pick databases for the field, set inclusion/exclusion criteria (years, language, study type), and log searches (date, database, string, hits) for reproducibility. For systematic reviews follow PRISMA 2020 and consider registering a protocol (e.g. PROSPERO for health topics, OSF Registries otherwise).
 - Use backward (reference lists) and forward (cited-by) citation chasing.
 
 ## 3. Literature synthesis (not a list of summaries)
