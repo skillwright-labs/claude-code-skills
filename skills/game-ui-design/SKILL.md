@@ -35,7 +35,7 @@ Anchor elements to screen edges/corners with safe-zone margins (TV overscan and 
 
 ## 6. Accessibility options (high value, often cheap)
 
-Subtitles with size/background options and speaker names; text size and UI scale; colourblind-friendly design (don't rely on colour alone; add shapes/icons) and optional filters; remappable controls; hold-to-toggle alternatives; reduce camera shake/flashing; difficulty and assist options. The Game Accessibility Guidelines and Xbox Accessibility Guidelines are good checklists.
+Subtitles with size/background options and speaker names; text size and UI scale; colourblind-friendly design (don't rely on colour alone; add shapes/icons) and optional filters; remappable controls; toggle alternatives to hold inputs; reduce camera shake/flashing; difficulty and assist options. The Game Accessibility Guidelines and Xbox Accessibility Guidelines are good checklists.
 
 ## 7. Feedback and juice
 
@@ -46,6 +46,7 @@ Immediate response to every input (hover/focus scale, sound, subtle animation, h
 - **Unity**: UI Toolkit for menus/editor-like UI; uGUI still common for in-world UI. Split static and frequently changing elements into separate canvases to avoid rebuilding everything each frame.
 - **Unreal**: UMG widgets; Common UI plugin for cross-platform input routing and gamepad navigation; avoid heavy per-frame bindings (use events).
 - **Godot**: Control nodes with Containers for layout, Themes for consistent styling, `focus_neighbor_*` properties for gamepad navigation.
+- Focus and safe areas: Unity uGUI uses Selectable Navigation = Explicit and `EventSystem.SetSelectedGameObject`, with safe areas from `Screen.safeArea`; Unreal Common UI uses `GetDesiredFocusTarget`; Godot uses `grab_focus()` and `DisplayServer.get_display_safe_area()`.
 - Localization: leave room for ~30–40% longer text, avoid text baked into images, support different fonts/scripts.
 
 ## Output

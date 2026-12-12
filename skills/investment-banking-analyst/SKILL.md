@@ -14,7 +14,7 @@ description: Help investment banking analysts, associates and finance students w
 
 1. Pick peers: similar business model, end markets, size, growth and margins; explain inclusions/exclusions.
 2. Spread financials: calendarize to the same fiscal periods, use LTM and forward estimates consistently, and clean for non-recurring items.
-3. Enterprise value = equity value (diluted shares via treasury stock method × price) + debt + preferred + minority interest − cash (+/− other adjustments consistently applied, e.g. leases treated the same way in EV and EBITDA).
+3. Enterprise value = equity value (diluted shares via treasury stock method, counting only in-the-money options and warrants, with convertibles via if-converted, × price) + debt + preferred + minority interest − cash (− non-operating assets such as equity investments; other adjustments applied consistently, e.g. leases treated the same way in EV and EBITDA).
 4. Multiples: EV/Revenue, EV/EBITDA, EV/EBIT, P/E (and sector-specific ones: EV/ARR for SaaS, P/B for banks, EV/EBITDAR for airlines/retail). Show mean, median, high, low; apply ranges to the target.
 
 ## 2. Precedent transactions

@@ -27,7 +27,7 @@ description: Take an app idea from concept to a shipped MVP, covering problem va
 | Internal tool / prototype for a non-coder | No-code (Glide, Softr, Bubble) or a spreadsheet + forms |
 | Simple marketing + waitlist | A static landing page first |
 
-Use hosted auth (Supabase Auth, Clerk, Auth.js, Firebase Auth) and Stripe for payments rather than building your own. Check free-tier limits and commercial-use terms.
+Use managed auth (Supabase Auth, Clerk, Firebase Auth) or a well-maintained library (Better Auth, Auth.js) rather than building your own, and Stripe for web payments. Digital goods sold inside iOS and Android apps generally must use in-app purchase (15–30% commission; 15% for small businesses in Apple's and Google's programs), except where the platforms' rules allow external links. Check free-tier limits and commercial-use terms: Vercel's Hobby plan is non-commercial, Render's free services sleep and its free Postgres expires, Supabase free projects pause when inactive.
 
 ## 4. Data model and plan
 
@@ -49,7 +49,7 @@ Sketch entities and relationships (users, the core object, whatever links them),
 
 - Deploy early (Vercel/Netlify/Render/Fly.io/Railway for web; check free-tier and commercial terms). Set up a production database with backups.
 - Basics before real users: HTTPS, input validation, authorization checks on every data access, rate limiting on auth, error tracking (e.g. Sentry free tier), privacy policy and terms (required by app stores and payment providers).
-- **App stores**: Apple Developer Program (annual fee) and Google Play (one-time fee); review guidelines, privacy labels/data safety forms, screenshots, test accounts for reviewers. Expect review feedback; plan days, not hours.
+- **App stores**: Apple Developer Program (annual fee) and Google Play (one-time fee); review guidelines, privacy labels/data safety forms, (new personal Google Play developer accounts must run a closed test with 12 testers for 14 days before production), screenshots, test accounts for reviewers. Expect review feedback; plan days, not hours.
 
 ## 7. First users and iteration
 

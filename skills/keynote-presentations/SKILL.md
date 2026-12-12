@@ -12,7 +12,7 @@ Audience, goal (what they should think or do after), time slot. Outline as one s
 ## 2. Theme and master slides
 
 - Start from a clean built-in theme (Basic White/Black or a simple gradient one) or the organization's template.
-- Edit **master slides** (Edit Master Slides) for fonts, colours, placeholders and logos, so every slide stays consistent. Don't hand-format individual slides.
+- Edit **master slides** (View → Edit Master Slides) for fonts, colours, placeholders and logos, so every slide stays consistent. Don't hand-format individual slides.
 - 1–2 fonts, a restrained palette, high contrast. Large type: titles ~40–60 pt, body ≥ 24 pt for rooms.
 
 ## 3. Slide design
@@ -32,7 +32,7 @@ Audience, goal (what they should think or do after), time slot. Outline as one s
 
 - Presenter notes (View → Show Presenter Notes), Play → Rehearse Slideshow with the timer.
 - Presenter display shows current/next slide, notes and timer; use an iPhone/iPad as a remote via the Keynote app.
-- Embed fonts are not supported for export to all formats, so use system or embedded-safe fonts if sharing the file; check videos play from within the deck.
+- Keynote doesn't embed fonts in .key files: if a font is missing on another Mac, Keynote substitutes one and warns. PDF export embeds fonts. When sharing the .key file, use system fonts or send a PDF. Check that videos play from within the deck.
 
 ## 6. Export and share
 
@@ -40,7 +40,7 @@ File → Export To → PowerPoint (check fonts, Magic Move becomes a simpler tra
 
 ## 7. Automation (Mac)
 
-Keynote has an AppleScript dictionary (Script Editor → File → Open Dictionary → Keynote). Example in JXA (run with `osascript -l JavaScript script.js`):
+Automation needs a Mac (no Mac? produce a .pptx, e.g. with python-pptx, and open it in Keynote or Keynote for iCloud). Keynote has an AppleScript dictionary (Script Editor → File → Open Dictionary → Keynote). Example in JXA (run with `osascript -l JavaScript script.js`):
 
 ```javascript
 const Keynote = Application("Keynote");
@@ -55,7 +55,7 @@ slides.forEach(([title, body]) => {
   s.defaultBodyItem.objectText = body;
 });
 ```
-Master slide names vary by theme and language. List them first (`doc.masterSlides.name()`) and adjust. The first default slide may need deleting. Test on a copy before batch-editing important decks.
+Master slide names vary by theme and language. List them first (`doc.masterSlides.name()`) and adjust. The first default slide may need deleting. Test on a copy before batch-editing important decks. The first `osascript` run triggers a macOS Automation permission prompt. Export by script with `doc.export({ to: Path("/Users/me/Desktop/out.pdf"), as: "PDF" })`.
 
 ## Output
 
