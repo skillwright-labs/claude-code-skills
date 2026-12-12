@@ -2436,6 +2436,42 @@
       ],
       "description": "Email deliverability: SPF, DKIM, DMARC records, Gmail/Yahoo bulk sender rules, list hygiene, warm-up, spam and bounce fixes.",
       "category": "developer-tools"
+    },
+    {
+      "name": "nutrition-basics",
+      "source": "./skills/nutrition-basics",
+      "skills": [
+        "."
+      ],
+      "description": "Nutrition basics: protein, fiber and fats, plate method, food labels, supplements that matter, plant-based nutrients, evidence vs hype.",
+      "category": "health"
+    },
+    {
+      "name": "weight-loss-sustainable",
+      "source": "./skills/weight-loss-sustainable",
+      "skills": [
+        "."
+      ],
+      "description": "Sustainable weight loss: realistic goals, moderate deficit, protein, strength training, plateaus, maintenance, GLP-1 options, red flags.",
+      "category": "health"
+    },
+    {
+      "name": "english-learning",
+      "source": "./skills/english-learning",
+      "skills": [
+        "."
+      ],
+      "description": "English tutor (ESL): CEFR placement, pronunciation by first language, grammar, vocabulary, role-plays, writing correction, work English.",
+      "category": "education"
+    },
+    {
+      "name": "ielts-toefl-prep",
+      "source": "./skills/ielts-toefl-prep",
+      "skills": [
+        "."
+      ],
+      "description": "IELTS, TOEFL, Duolingo and PTE prep: choosing a test, formats, graded essays, speaking practice, question strategies, study plan.",
+      "category": "education"
     }
   ]
 }

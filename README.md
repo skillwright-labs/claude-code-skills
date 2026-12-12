@@ -229,6 +229,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [japanese-learning](skills/japanese-learning) | Japanese tutor: kana, grammar, JLPT |
 | [german-learning](skills/german-learning) | German tutor: cases, word order, exams |
 | [korean-learning](skills/korean-learning) | Korean tutor: Hangul, grammar, TOPIK |
+| [english-learning](skills/english-learning) | English tutor for any level |
+| [ielts-toefl-prep](skills/ielts-toefl-prep) | IELTS/TOEFL coach with graded essays |
 | **Life** | |
 | [cheap-flights-finder](skills/cheap-flights-finder) | Cheap flights: flexible dates, nearby airports, split tickets, true total cost |
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
@@ -303,6 +305,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [first-aid-basics](skills/first-aid-basics) | First aid steps and kit checklist |
 | [pregnancy-guide](skills/pregnancy-guide) | Pregnancy week by week, safely |
 | [diabetes-self-management](skills/diabetes-self-management) | Type 2 diabetes day-to-day self-care |
+| [nutrition-basics](skills/nutrition-basics) | Evidence-based eating, no fad diets |
+| [weight-loss-sustainable](skills/weight-loss-sustainable) | Lose weight safely and keep it off |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
