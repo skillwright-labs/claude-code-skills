@@ -15,7 +15,7 @@ Search Etsy for the product idea: number of results, best-seller badges, review 
 
 ## 2. Pricing (include every cost)
 
-Price = materials + labour (hours × a fair hourly rate) + packaging + overhead share + Etsy fees + desired profit. Etsy fees to include (verify current rates): listing fee per listing (renewed after 4 months or each sale), transaction fee on the item price plus shipping and gift wrap, payment processing fee (varies by country), currency conversion if applicable, offsite ads fee on attributed sales (optional for smaller shops, mandatory above a revenue threshold), and Etsy Ads spend. Build a simple spreadsheet to check margin per item; avoid competing on lowest price.
+Price = materials + labour (hours × a fair hourly rate) + packaging + overhead share + Etsy fees + desired profit. Etsy fees to include (verify current rates; US as of 2026 roughly $0.20 listing, 6.5% transaction, 3% + $0.25 processing, offsite ads 15%, or 12% once a shop passes $10k/year, capped at $100 per order; new shops may also pay a one-time setup fee): listing fee per listing (renewed after 4 months or each sale), transaction fee on the item price plus shipping and gift wrap, payment processing fee (varies by country), currency conversion if applicable, offsite ads fee on attributed sales (optional for smaller shops, mandatory above a revenue threshold), and Etsy Ads spend. Build a simple spreadsheet to check margin per item; avoid competing on lowest price.
 
 ## 3. Listings and Etsy search
 
@@ -44,7 +44,7 @@ Etsy Ads with a small daily budget on proven listings (measure ROAS: revenue ÷ 
 
 ## 8. Business admin (verify locally)
 
-Track income and expenses for taxes; Etsy collects and remits sales tax/VAT in many jurisdictions (marketplace facilitator rules) but sellers may still have obligations; register a business where required; income reporting thresholds (e.g. US 1099-K) change: verify.
+Track income and expenses for taxes; Etsy collects and remits sales tax/VAT in many jurisdictions (marketplace facilitator rules) but sellers may still have obligations; register a business where required; the US federal 1099-K threshold is $20,000 and 200 transactions (restored by the July 2025 tax law), while some states use $600: verify.
 
 ## Output
 

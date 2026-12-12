@@ -12,13 +12,13 @@ What questions users ask, which sources answer them, how fresh data must be, who
 ## 2. Ingestion
 
 - Extract clean text (PDF parsing quality matters: tables, headers/footers, OCR for scans), keep metadata (source, title, section, URL, date, access permissions).
-- **Chunking**: split on structure (headings, paragraphs) rather than fixed characters; typical chunks a few hundred tokens with some overlap; tune with evals. Prepend context (document title/section) to each chunk; consider contextual summaries per chunk.
+- **Chunking**: split on structure (headings, paragraphs) rather than fixed characters; start around 300–800 tokens with 10–15% overlap; tune with evals. Prepend context (document title/section) to each chunk; consider contextual summaries per chunk.
 - Re-ingest on change (track hashes) and delete removed documents from the index.
 
 ## 3. Retrieval
 
 - Embeddings from a current embedding model; store in pgvector (if already on Postgres) or a vector database; same model for queries and documents.
-- **Hybrid search** (vector + keyword/BM25) handles names, codes and exact terms that embeddings miss; then a **reranker** on the top ~20–50 candidates to pick the best few.
+- **Hybrid search** (vector + keyword/BM25) handles names, codes and exact terms that embeddings miss; then a **reranker** on the top ~20–50 candidates, putting the best 5–8 in the prompt.
 - Filter by metadata and **user permissions at query time** (never retrieve documents the user can't access).
 - Query rewriting for conversational follow-ups ("what about the second one?" → standalone question).
 
@@ -49,6 +49,7 @@ Trace each request (query, rewritten query, retrieved chunks with scores, final 
 ## 7. Security and privacy
 
 - **Prompt injection**: retrieved documents, web pages and user files can contain instructions; treat them as data, limit what tools the model can call, require confirmation for side effects, and never let retrieved text grant permissions.
+- Don't render model-output markdown images or links to arbitrary URLs: injected text can leak data through them.
 - Enforce document-level access control in retrieval; don't leak other users' data through shared caches or conversation memory.
 - PII handling, retention, and provider data-processing terms; redact secrets before indexing.
 

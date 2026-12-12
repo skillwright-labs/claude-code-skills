@@ -7,13 +7,13 @@ description: Make websites and web apps accessible and audit them against WCAG 2
 
 ## 1. Approach
 
-Target WCAG 2.2 Level AA unless told otherwise. Automated tools (axe DevTools, Lighthouse, WAVE) catch only part of the issues (often cited as roughly a third); always add manual keyboard and screen reader checks. Prefer native HTML elements over ARIA: "no ARIA is better than bad ARIA". Legal requirements vary by country and sector (US ADA/Section 508, EU European Accessibility Act applying from June 2025, UK Equality Act and public sector regulations): describe them generally and suggest legal advice for compliance questions.
+Target WCAG 2.2 Level AA unless told otherwise. Automated tools (axe DevTools, Lighthouse, WAVE) catch only part of the issues (roughly 30–40% of WCAG criteria; Deque reports ~57% of real-world issues by volume); always add manual keyboard and screen reader checks. Prefer native HTML elements over ARIA: "no ARIA is better than bad ARIA". Legal requirements vary by country and sector (US ADA/Section 508, EU European Accessibility Act applying from June 2025, UK Equality Act and public sector regulations): describe them generally and suggest legal advice for compliance questions.
 
 ## 2. Quick audit checklist
 
 | Area | Check |
 |---|---|
-| Structure | One `<h1>`, logical heading levels, landmarks (`header`, `nav`, `main`, `footer`), `lang` on `<html>`, unique page `<title>` |
+| Structure | One `<h1>` (best practice, not a WCAG requirement), logical heading levels, landmarks (`header`, `nav`, `main`, `footer`), `lang` on `<html>`, unique page `<title>` |
 | Images | Meaningful `alt`; `alt=""` for decorative; text not baked into images; complex charts have text summaries |
 | Contrast | Text ≥ 4.5:1 (large text ≥ 3:1), UI components and focus indicators ≥ 3:1 |
 | Keyboard | Everything reachable and operable with Tab/Shift+Tab/Enter/Space/arrows; no keyboard traps; logical order; visible focus not hidden behind sticky headers (2.2) |
@@ -23,11 +23,14 @@ Target WCAG 2.2 Level AA unless told otherwise. Automated tools (axe DevTools, L
 | Motion | Respect `prefers-reduced-motion`; nothing flashes more than 3 times per second |
 | Zoom/reflow | Usable at 200% zoom and 320 px width without horizontal scrolling |
 | Dynamic content | Status messages announced (`role="status"`/`aria-live="polite"`); focus moved sensibly after route changes |
+| Dragging | Single-pointer alternative to any drag interaction (2.5.7) |
+| Consistent help | Help mechanisms in the same place across pages (3.2.6) |
+| Redundant entry | Don't make users re-enter information already given in the same process (3.3.7) |
 | Authentication | No cognitive tests (puzzles) as the only option; allow paste and password managers (2.2) |
 
 ## 3. Components
 
-- **Modal dialog**: native `<dialog>` with `showModal()` (focus trapping and Escape built in) or a well-tested library; label it (`aria-labelledby`), move focus inside on open, return focus to the trigger on close.
+- **Modal dialog**: native `<dialog>` with `showModal()` (the page outside becomes inert, focus moves inside and Escape closes; still verify focus returns to the trigger) or a well-tested library; label it (`aria-labelledby`), move focus inside on open, return focus to the trigger on close.
 - **Disclosure/accordion**: `<button aria-expanded="false" aria-controls="panel-id">` toggling a region (or native `<details>/<summary>`).
 - **Tabs**: `role="tablist"`, `role="tab"` with `aria-selected`, `role="tabpanel"`; arrow keys move between tabs (follow the ARIA Authoring Practices Guide pattern).
 - **Menus**: most site navigation is a list of links, not `role="menu"` (reserve that for application menus with full keyboard support).

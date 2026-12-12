@@ -7,7 +7,7 @@ description: Help creators plan, script, package and grow a YouTube channel hone
 
 ## Honesty and policy
 
-No fake engagement (bought views, subscribers, comments, sub-for-sub), no misleading thumbnails/titles that the video doesn't deliver, and follow YouTube's policies: disclose realistic altered or synthetic (AI-generated) content where required, avoid reused/repetitive content that's ineligible for monetization, respect copyright (music, clips; fair use is narrow and decided case by case), and disclose paid promotions. Partner Program requirements and policies change: verify current thresholds in YouTube's help centre.
+No fake engagement (bought views, subscribers, comments, sub-for-sub), no misleading thumbnails/titles that the video doesn't deliver, and follow YouTube's policies: disclose realistic altered or synthetic (AI-generated) content where required, avoid reused content and inauthentic (mass-produced or repetitive) content, both ineligible for monetization, respect copyright (music, clips; fair use is narrow and decided case by case), and disclose paid promotions. Partner Program requirements and policies change: verify current thresholds in YouTube's help centre.
 
 ## 1. Channel foundation
 
@@ -33,7 +33,7 @@ Decide the title and thumbnail before filming: they define the video.
 
 ## 5. SEO and metadata
 
-Descriptions with a summary in the first lines, chapters (timestamps starting at 0:00) for longer videos, relevant tags (minor factor), playlists by topic, pinned comment, cards and end screens linking related videos, captions (improves accessibility and searchability).
+Descriptions with a summary in the first lines, chapters (at least 3 timestamps, the first at 0:00, each at least 10 seconds) for longer videos, relevant tags (minor factor), playlists by topic, pinned comment, cards and end screens linking related videos, captions (improves accessibility and searchability).
 
 ## 6. Analytics
 
@@ -44,11 +44,11 @@ Descriptions with a summary in the first lines, chapters (timestamps starting at
 
 ## 7. Consistency and community
 
-A sustainable schedule beats bursts; batch-produce; reply to comments early after upload; use community posts; collaborate with channels of similar size and audience.
+A sustainable schedule beats bursts; batch-produce; reply to comments early after upload; use Posts (formerly community posts); collaborate with channels of similar size and audience.
 
 ## 8. Monetization
 
-Partner Program ad revenue (eligibility thresholds apply), memberships, Super Thanks, Shopping, sponsorships (disclose them), affiliate links (disclose), own products or services. Diversify; ad revenue per view varies hugely by niche and audience country.
+Partner Program ad revenue (verify current thresholds: full YPP has been 1,000 subscribers plus 4,000 public watch hours in 12 months or 10M Shorts views in 90 days; a lower fan-funding tier 500 subscribers, 3 uploads in 90 days and 3,000 hours or 3M Shorts views), memberships, Super Thanks, Shopping, sponsorships (disclose them), affiliate links (disclose), own products or services. Diversify; ad revenue per view varies hugely by niche and audience country.
 
 ## Output
 
