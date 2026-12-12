@@ -148,6 +148,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [i18n-localization](skills/i18n-localization) | Ship your app in many languages |
 | [grpc-protobuf](skills/grpc-protobuf) | gRPC APIs and proto evolution |
 | [webassembly-basics](skills/webassembly-basics) | Rust/C++ to Wasm, browser and server |
+| [local-llms](skills/local-llms) | Run open models on your own machine |
+| [llm-fine-tuning](skills/llm-fine-tuning) | LoRA/QLoRA fine-tuning, done right |
+| [cloudflare-workers](skills/cloudflare-workers) | Workers, D1, R2 and Durable Objects |
+| [polars-duckdb](skills/polars-duckdb) | Fast data analysis beyond pandas |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |

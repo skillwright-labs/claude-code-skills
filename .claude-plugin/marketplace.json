@@ -2544,6 +2544,42 @@
       ],
       "description": "WebAssembly: Rust wasm-pack, Emscripten, JS boundary and memory, workers, SIMD, size optimization, WASI, edge and plugins.",
       "category": "developer-tools"
+    },
+    {
+      "name": "local-llms",
+      "source": "./skills/local-llms",
+      "skills": [
+        "."
+      ],
+      "description": "Local LLMs: Ollama, llama.cpp, LM Studio, vLLM, MLX, hardware and VRAM sizing, GGUF quantization, model choice, local API and RAG.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "llm-fine-tuning",
+      "source": "./skills/llm-fine-tuning",
+      "skills": [
+        "."
+      ],
+      "description": "LLM fine-tuning: when to fine-tune vs prompt or RAG, datasets, LoRA and QLoRA, DPO, TRL/Unsloth/Axolotl, evaluation, deployment.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "cloudflare-workers",
+      "source": "./skills/cloudflare-workers",
+      "skills": [
+        "."
+      ],
+      "description": "Cloudflare Workers: Wrangler, bindings, KV vs D1 vs R2 vs Durable Objects, Queues, Hyperdrive, frameworks, cron, limits, errors.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "polars-duckdb",
+      "source": "./skills/polars-duckdb",
+      "skills": [
+        "."
+      ],
+      "description": "Polars and DuckDB: fast DataFrames and SQL on CSV/Parquet, lazy queries, pandas translation, larger-than-memory data, S3 files.",
+      "category": "data"
     }
   ]
 }
