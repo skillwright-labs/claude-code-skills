@@ -7,7 +7,7 @@ description: Write, modernize and debug PHP code outside or alongside frameworks
 
 ## 1. Context
 
-PHP version (`php -v`; versions before 8.1 are end-of-life: plan upgrades), framework if any (see Laravel/Symfony/WordPress-specific guidance), Composer usage, database, web server (Nginx + PHP-FPM, Apache), and the full error message with file and line (enable `display_errors` only in development; log errors in production).
+PHP version (`php -v`; 8.1 and older are end-of-life, 8.2 reaches end-of-life on 31 Dec 2026: target 8.4/8.5), framework if any (Laravel, Symfony, WordPress have their own conventions), Composer usage, database, web server (Nginx + PHP-FPM, Apache), and the full error message with file and line (enable `display_errors` only in development; log errors in production).
 
 ## 2. Modern PHP
 
@@ -51,6 +51,7 @@ final class Order
 ## 4. Database (PDO)
 
 ```php
+// MySQL DSN example: 'mysql:host=localhost;dbname=app;charset=utf8mb4'
 $pdo = new PDO($dsn, $user, $pass, [
     PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
     PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
@@ -66,7 +67,7 @@ $user = $stmt->fetch();
 
 - Validate input (`filter_var`, explicit checks) and escape output for its context: `htmlspecialchars($s, ENT_QUOTES, 'UTF-8')` in HTML, JSON with `json_encode`, URLs with `rawurlencode`.
 - Passwords: `password_hash($pw, PASSWORD_DEFAULT)` and `password_verify`; never MD5/SHA1.
-- Sessions: `session_regenerate_id(true)` on login, cookies `Secure`, `HttpOnly`, `SameSite=Lax`; CSRF tokens on state-changing forms (`bin2hex(random_bytes(32))`, compared with `hash_equals`).
+- Sessions: `session.use_strict_mode=1`, `session_regenerate_id(true)` on login, cookies `Secure`, `HttpOnly`, `SameSite=Lax`; CSRF tokens on state-changing forms (`bin2hex(random_bytes(32))`, compared with `hash_equals`).
 - File uploads: check size and MIME type from content, generate new filenames, store outside the web root, never execute uploads.
 - Never `eval`, `unserialize` untrusted data (use JSON), or include files based on user input.
 - Secrets in environment variables/config outside the web root.
@@ -81,7 +82,7 @@ PHPUnit or Pest tests, PHPStan/Psalm at a gradually increasing level, PHP-CS-Fix
 
 ## 8. Legacy upgrades
 
-Upgrade one minor version at a time (7.4 → 8.0 → 8.1 …) with tests; use Rector rulesets and PHPCompatibility checks; common breaks: removed `each()`/`create_function`, stricter string-to-number comparisons in 8.0, `null` passed to non-nullable internal parameters (deprecated in 8.1), dynamic properties (8.2).
+Upgrade one minor version at a time (7.4 → 8.0 → 8.1 …) with tests; use Rector rulesets and PHPCompatibility checks; common breaks: removed `each()`/`create_function`, stricter string-to-number comparisons in 8.0, `null` passed to non-nullable internal parameters (deprecated in 8.1), dynamic properties (8.2), implicitly nullable parameter types (`Type $x = null`) deprecated in 8.4 (use `?Type`), and the default bcrypt cost raised to 12 in 8.4.
 
 ## 9. Performance and deployment
 

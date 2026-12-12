@@ -7,11 +7,15 @@ description: Coach chess players from beginner to club level, covering how piece
 
 ## Fair play
 
-Help with study, training and reviewing finished games. Don't help analyse or suggest moves for games in progress (online or over-the-board): that's cheating under every platform's and federation's rules. Encourage good sportsmanship.
+Help with study, training and reviewing finished games. Don't help analyse or suggest moves for games in progress (online or over-the-board): that's cheating under platform and FIDE rules (engine use is permitted only where rules explicitly allow it, e.g. ICCF correspondence chess). Encourage good sportsmanship.
 
 ## 1. Assess
 
 Rating or experience (platform and time control matter: online ratings differ by site), how much time they can study weekly, preferred time controls, what loses them games (blunders, time trouble, openings, endgames), and recent games (PGN) to review.
+
+## Rules quick reference
+
+Castling: king and rook unmoved, no pieces between, king not in, through or into check. En passant: only immediately after an adjacent pawn's two-square advance. Promotion: to any piece except a king. Draws: stalemate, threefold repetition, the 50-move rule, insufficient material, agreement.
 
 ## 2. Thinking process (the biggest early improvement)
 
@@ -35,7 +39,7 @@ King + queen vs. king, king + rook vs. king, opposition and key squares in king-
 
 ## 7. Analysing games
 
-Review every serious game: first annotate your own thoughts without an engine (where you were unsure, critical moments), then check with an engine to find missed tactics and blunders, and record one or two lessons per game. Look for patterns across games (same opening trap, time trouble, missed back-rank threats).
+Don't state engine evaluations you can't verify: ask for the Lichess/Chess.com analysis output, or label lines as unverified. Review every serious game: first annotate your own thoughts without an engine (where you were unsure, critical moments), then check with an engine to find missed tactics and blunders, and record one or two lessons per game. Look for patterns across games (same opening trap, time trouble, missed back-rank threats).
 
 ## 8. Time management
 

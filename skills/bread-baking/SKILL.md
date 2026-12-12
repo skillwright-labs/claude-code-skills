@@ -11,7 +11,7 @@ What bread (sandwich loaf, rustic boule, baguette, focaccia, enriched brioche, p
 
 ## 2. Baker's percentages
 
-Every ingredient as a percentage of total flour weight (flour = 100%). A basic lean dough: flour 100%, water 65–75% (hydration), salt 2%, instant yeast 0.5–1% (or sourdough levain ~15–25%). Example for 500 g flour at 70%: 350 g water, 10 g salt, 5 g instant yeast. Weigh with a scale; cups vary too much.
+Every ingredient as a percentage of total flour weight (flour = 100%). A basic lean dough: flour 100%, water 65–75% (hydration), salt 2%, instant yeast 0.5–1% (or sourdough levain ~15–25%). Example for 500 g flour at 70%: 350 g water, 10 g salt, 5 g instant yeast. Weigh with a scale; cups vary too much (1 cup all-purpose flour ≈ 120–125 g; 1 yeast packet = 7 g / 2¼ tsp). To convert a yeasted recipe to sourdough, replace the yeast with ~20% levain and subtract the levain's flour and water from the totals.
 
 ## 3. Ingredients
 
@@ -31,24 +31,24 @@ Create: equal weights flour (whole grain helps) and water daily for 1–2 weeks 
 4. **Pre-shape, rest 20–30 min, final shape** with surface tension.
 5. **Proof**: room temperature or cold retard in the fridge 8–16 hours (better flavour, easier scoring). Poke test: dent springs back slowly and partially = ready; quickly = underproofed; not at all = overproofed.
 6. **Score** with a lame or razor at a shallow angle.
-7. **Bake** hot with steam: Dutch oven preheated at ~230–250 °C (450–480 °F), lid on ~20 min then off until deep brown; internal temperature ~96–99 °C (205–210 °F) for lean breads, ~88–93 °C (190–200 °F) for enriched.
+7. **Bake** hot with steam: Dutch oven preheated at ~230–250 °C (450–480 °F; check the lid knob's temperature rating), lid on ~20 min then off until deep brown; internal temperature ~96–99 °C (205–210 °F) for lean breads, ~88–93 °C (190–200 °F) for enriched.
 8. **Cool fully** (at least an hour) before slicing; the crumb is still setting.
 
 ## 6. Troubleshooting
 
 | Problem | Likely causes |
 |---|---|
-| Dense, tight crumb | Underproofed/under-fermented, weak starter, too little gluten development, too much whole grain without adjustment |
+| Dense, tight crumb | Underproofed/under-fermented (or badly overproofed and collapsed), weak starter, too little gluten development, too much whole grain without adjustment |
 | Flat, spreading loaf | Overproofed, weak shaping, too much hydration for the flour, weak gluten |
 | Big holes under crust, dense bottom ("fool's crumb") | Under-fermented |
 | Gummy interior | Underbaked or sliced too soon |
-| Pale crust | Oven not hot enough, no steam management, too little sugar for enriched breads |
+| Pale crust | Overproofed (sugars exhausted), oven not hot enough, no steam management, too little sugar for enriched breads |
 | Burst sides | Underproofed or shallow/missing score |
 | Very sour or slow | Cool kitchen, starter past peak; feed more often, use warmer water |
 
 ## 7. Variations
 
-Enriched doughs (milk, butter, eggs, sugar) need longer fermentation and lower baking temperatures; high altitude: reduce yeast, watch rise rather than time, possibly increase water and oven temperature slightly; gluten-free bread needs different binders (psyllium husk, xanthan) and batter-like doughs: follow tested GF recipes.
+Enriched doughs (milk, butter, eggs, sugar) need longer fermentation and lower baking temperatures; high altitude: reduce yeast, watch rise rather than time, possibly increase water and oven temperature slightly, and lower internal-temperature targets about 1 °C per 300 m (water boils near 95 °C at 1,500 m); gluten-free bread needs different binders (psyllium husk, xanthan) and batter-like doughs: follow tested GF recipes.
 
 ## Output
 
