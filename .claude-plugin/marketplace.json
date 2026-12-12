@@ -2328,6 +2328,42 @@
       ],
       "description": "After a death: first hours and days, death certificates, executor tasks, notifications, benefits, digital accounts, taxes.",
       "category": "lifestyle"
+    },
+    {
+      "name": "mcp-server-development",
+      "source": "./skills/mcp-server-development",
+      "skills": [
+        "."
+      ],
+      "description": "MCP servers: Python FastMCP and TypeScript SDK, tool design, stdio vs Streamable HTTP, claude mcp add, Inspector, security.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "claude-code-hooks",
+      "source": "./skills/claude-code-hooks",
+      "skills": [
+        "."
+      ],
+      "description": "Claude Code hooks: events, matchers, stdin JSON, exit code 2 and JSON decisions, guard/format/test recipes, debugging.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "llm-evaluation",
+      "source": "./skills/llm-evaluation",
+      "skills": [
+        "."
+      ],
+      "description": "LLM evals: success criteria, datasets, code checks vs LLM-as-judge, judge calibration, RAG and agent metrics, CI regressions.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "ai-agent-design",
+      "source": "./skills/ai-agent-design",
+      "skills": [
+        "."
+      ],
+      "description": "AI agents: workflow vs agent, the loop and stopping rules, tool design, context, permissions and injection defenses, evals.",
+      "category": "developer-tools"
     }
   ]
 }

@@ -129,6 +129,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [minecraft-server-datapacks](skills/minecraft-server-datapacks) | Minecraft servers, commands, datapacks |
 | [threejs-3d-web](skills/threejs-3d-web) | Three.js and React Three Fiber 3D |
 | [pytorch-deep-learning](skills/pytorch-deep-learning) | PyTorch training, fine-tuning, debugging |
+| [mcp-server-development](skills/mcp-server-development) | Build MCP servers for Claude |
+| [claude-code-hooks](skills/claude-code-hooks) | Write and debug Claude Code hooks |
+| [llm-evaluation](skills/llm-evaluation) | Eval suites for LLM apps and agents |
+| [ai-agent-design](skills/ai-agent-design) | Design reliable AI agents |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
