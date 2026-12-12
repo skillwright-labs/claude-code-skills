@@ -84,6 +84,10 @@ Claude loads a skill automatically when your request matches its description. No
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
+## Support the project
+
+The skills here stay free. If they save you time, the [Claude Code Power Pack](https://skillwrightlabs.gumroad.com/l/power-pack) ($12) adds 6 tested hooks, 10 CLAUDE.md templates, 12 slash commands and a permission profile, and buying it keeps this repo going.
+
 ## How these skills are made
 
 1. **Demand first.** We build skills people are actively searching for and that don't have a good version yet.
