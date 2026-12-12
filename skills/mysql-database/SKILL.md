@@ -7,7 +7,7 @@ description: Design, query, tune and operate MySQL (and MariaDB, noting differen
 
 ## 1. Context
 
-Version (`SELECT VERSION();` MySQL 8.0 reached end of life in April 2026; 8.4 is the current LTS; MariaDB has diverged in features and syntax), hosting (self-managed, RDS/Aurora, Cloud SQL, PlanetScale), table sizes, the query and its `EXPLAIN` output, and the full error with code (e.g. `ERROR 1213 (40001)` deadlock).
+Version (`SELECT VERSION();` MySQL 8.0 reached end of life in April 2026; 8.4 is an LTS release (check whether 9.7 LTS is available); MariaDB has diverged in features and syntax), hosting (self-managed, RDS/Aurora, Cloud SQL, PlanetScale), table sizes, the query and its `EXPLAIN` output, and the full error with code (e.g. `ERROR 1213 (40001)` deadlock).
 
 ## 2. Schema design
 
@@ -26,7 +26,7 @@ Composite indexes follow the **leftmost-prefix rule**: an index on `(customer_id
 
 ## 5. Query anti-patterns
 
-Functions on indexed columns (`WHERE DATE(created_at) = '2026-01-01'` → use a range), leading wildcards (`LIKE '%term'`: use full-text search), implicit type conversions (comparing a VARCHAR column to a number), `SELECT *` on wide tables, `OFFSET` pagination on large tables (use keyset pagination: `WHERE id > ? ORDER BY id LIMIT 50`), N+1 queries from ORMs, `OR` across different columns (consider `UNION ALL`), and `NOT IN` with NULLs.
+Functions on indexed columns (`WHERE DATE(created_at) = '2026-01-01'` → use a range), leading wildcards (`LIKE '%term'`: FULLTEXT doesn't do substring matching, so use the ngram parser or an external search engine), implicit type conversions (comparing a VARCHAR column to a number), `SELECT *` on wide tables, `OFFSET` pagination on large tables (use keyset pagination: `WHERE id > ? ORDER BY id LIMIT 50`), N+1 queries from ORMs, `OR` across different columns (consider `UNION ALL`), and `NOT IN` with NULLs.
 
 ## 6. Transactions and locking
 
@@ -34,7 +34,7 @@ Default isolation is REPEATABLE READ with next-key (gap) locks that can block in
 
 ## 7. Schema changes on large tables
 
-Check whether the change supports `ALGORITHM=INSTANT` (adding columns in 8.0.29+ in most cases) or `INPLACE, LOCK=NONE`; otherwise use gh-ost or pt-online-schema-change; test on a copy, watch replica lag and metadata locks (long-running transactions block DDL).
+Check whether the change supports `ALGORITHM=INSTANT` (ADD COLUMN since 8.0.12, last position only; any position and DROP COLUMN since 8.0.29; avoid 8.0.29 itself, withdrawn over an INSTANT bug; a table allows 64 instant row versions before a rebuild) or `INPLACE, LOCK=NONE`; otherwise use gh-ost or pt-online-schema-change; test on a copy, watch replica lag and metadata locks (long-running transactions block DDL).
 
 ## 8. Replication, backups and recovery
 
@@ -42,7 +42,7 @@ Replication with GTIDs, monitoring replica lag (`SHOW REPLICA STATUS`, renamed f
 
 ## 9. Configuration and security
 
-`innodb_buffer_pool_size` (often 50–70% of RAM on a dedicated server), `max_connections` with connection pooling in apps (ProxySQL or app-side pools), slow query log (`long_query_time`), least-privilege users per application, no remote root, TLS for connections, and `caching_sha2_password` (default since 8.0; `mysql_native_password` is disabled by default in 8.4).
+`innodb_buffer_pool_size` (often 50–70% of RAM on a dedicated server), `max_connections` with connection pooling in apps (ProxySQL or app-side pools), slow query log (`long_query_time`), least-privilege users per application, no remote root, TLS for connections, and `caching_sha2_password` (default since 8.0; `mysql_native_password` is disabled by default in 8.4, re-enabled with `--mysql-native-password=ON`, and removed in 9.0).
 
 ## 10. Common errors
 

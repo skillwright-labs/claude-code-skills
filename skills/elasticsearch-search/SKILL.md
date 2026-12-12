@@ -17,10 +17,16 @@ PUT products
 {
   "settings": {
     "analysis": {
-      "filter": { "en_synonyms": { "type": "synonym_graph", "synonyms": ["tv, television", "laptop, notebook"] } },
+      "filter": {
+        "en_synonyms":   { "type": "synonym_graph", "synonyms": ["tv, television", "laptop, notebook"] },
+        "en_possessive": { "type": "stemmer", "language": "possessive_english" },
+        "en_stop":       { "type": "stop", "stopwords": "_english_" },
+        "en_stem":       { "type": "stemmer", "language": "english" }
+      },
       "analyzer": {
-        "en_search": { "tokenizer": "standard", "filter": ["lowercase", "en_synonyms", "porter_stem"] }
-      }
+        "en_search": { "tokenizer": "standard", "filter": ["en_possessive", "lowercase", "en_synonyms", "en_stop", "en_stem"] }
+      },
+      "normalizer": { "lc": { "type": "custom", "filter": ["lowercase"] } }
     }
   },
   "mappings": {
@@ -29,7 +35,7 @@ PUT products
       "name":        { "type": "text", "analyzer": "english", "search_analyzer": "en_search",
                        "fields": { "raw": { "type": "keyword" } } },
       "description": { "type": "text", "analyzer": "english" },
-      "brand":       { "type": "keyword" },
+      "brand":       { "type": "keyword", "normalizer": "lc" },
       "price":       { "type": "scaled_float", "scaling_factor": 100 },
       "in_stock":    { "type": "boolean" },
       "created_at":  { "type": "date" }
@@ -77,6 +83,19 @@ Build a judgment list of real queries and expected results, measure (precision@k
 ## 8. Indexing and operations
 
 Bulk API with batches of ~5–15 MB, refresh interval relaxed during large loads, aliases for zero-downtime reindexing (`products` alias → `products_v2`), shard sizing (aim for roughly 10–50 GB per shard; avoid thousands of tiny shards), replicas for availability and read throughput, ILM/ISM for time-series data (rollover, delete), snapshots to object storage for backups, security with TLS, authentication and role-based access (never expose the cluster publicly).
+
+Zero-downtime mapping change:
+```json
+POST _reindex
+{ "source": { "index": "products_v1" }, "dest": { "index": "products_v2" } }
+
+POST _aliases
+{ "actions": [
+    { "remove": { "index": "products_v1", "alias": "products" } },
+    { "add":    { "index": "products_v2", "alias": "products" } }
+] }
+```
+(Create `products_v2` with the new mapping first; the alias swap is atomic.)
 
 ## 9. Common problems
 
