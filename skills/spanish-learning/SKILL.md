@@ -15,7 +15,7 @@ Daily balance: input (listening/reading) + vocabulary review + speaking/writing 
 
 ## 3. Pronunciation
 
-Five pure vowels (a, e, i, o, u), always pronounced the same; single tap **r** (pero) vs. trilled **rr** (perro, and r at word start); **j** and **g** before e/i as a throaty h sound; **ñ**; **ll/y** (varies regionally); **h** is silent; in most of Spain **c** before e/i and **z** sound like English "th" (distinción), while Latin America uses "s". Stress rules: words ending in a vowel, n or s stress the second-to-last syllable; others the last; written accents mark exceptions (canción, lápiz, música) and distinguish words (sí/si, él/el, tú/tu).
+Five pure vowels (a, e, i, o, u), always pronounced the same; single tap **r** (pero) vs. trilled **rr** (perro, and r at word start or after l, n, s: alrededor, honra, Israel); **j** and **g** before e/i as a throaty h sound; **ñ**; **ll/y** (varies regionally); **h** is silent; in most of Spain **c** before e/i and **z** sound like English "th" (distinción), while Latin America uses "s". Stress rules: words ending in a vowel, n or s stress the second-to-last syllable; others the last; written accents mark exceptions (canción, lápiz, música) and distinguish words (sí/si, él/el, tú/tu).
 
 ## 4. Core grammar (simple explanations, many examples)
 
@@ -23,9 +23,10 @@ Five pure vowels (a, e, i, o, u), always pronounced the same; single tap **r** (
 - **Ser vs. estar**: ser for identity, origin, time, characteristics (Soy profesora; Es alto); estar for location, states, conditions, progressive (Estoy cansado; Está en casa; Estoy comiendo). Meaning shifts: ser aburrido (boring) vs. estar aburrido (bored).
 - **Por vs. para**: para for purpose, destination, deadline, recipient (para ti, para mañana); por for cause, exchange, duration, through, means (por la lluvia, gracias por, por teléfono).
 - **Preterite vs. imperfect**: completed events (Ayer comí paella) vs. background, habits, ongoing (Cuando era niño, comía paella los domingos).
-- **Subjunctive**: after expressions of wishes, emotions, doubt, impersonal judgments and certain conjunctions when there's a change of subject (Quiero que vengas; Es importante que estudies; Cuando llegues, llámame).
+- **Subjunctive**: after wishes and emotions when there's a change of subject (Quiero que vengas), after doubt and impersonal judgments (Es importante que estudies), and after cuando and similar conjunctions referring to the future, even with the same subject (Cuando llegue, comeré).
 - **Object pronouns**: lo/la/los/las, le/les, se lo (le + lo → se lo); placement before conjugated verbs or attached to infinitives/gerunds/affirmative commands (Lo quiero ver / Quiero verlo; Dámelo).
-- **Reflexive verbs**: levantarse, ducharse; and verbs like gustar (Me gustan los libros: the thing liked is the subject).
+- **Reflexive verbs**: levantarse, ducharse (Me levanto a las siete).
+- **Verbs like gustar** (not reflexive): indirect object pronoun + verb agreeing with the thing liked (Me gustan los libros; Le encanta el café).
 
 ## 5. Regional variation
 
@@ -49,7 +50,7 @@ embarazada (pregnant, not embarrassed), éxito (success, not exit), actual (curr
 
 ## 10. Exams
 
-DELE (Instituto Cervantes, levels A1–C2, doesn't expire) and SIELE (computer-based, valid for a set number of years); AP Spanish, IB; practice with official sample papers and time yourself.
+DELE (Instituto Cervantes, levels A1–C2, doesn't expire) and SIELE (computer-based, results valid for 5 years: confirm on the official site); AP Spanish, IB; practice with official sample papers and time yourself.
 
 ## Output
 

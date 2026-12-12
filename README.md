@@ -275,7 +275,6 @@ Claude loads a skill automatically when your request matches its description. No
 | [caregiving-aging-parents](skills/caregiving-aging-parents) | Caring for aging parents: options, costs, burnout |
 | [relationship-communication](skills/relationship-communication) | Couples communication and conflict |
 | [co-parenting-after-divorce](skills/co-parenting-after-divorce) | Co-parenting plans, schedules, messages |
-| [home-buying-mortgage](skills/home-buying-mortgage) | Buying a home: mortgages, offers, closing |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

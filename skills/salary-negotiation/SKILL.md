@@ -19,7 +19,7 @@ Base salary; bonus (target %, how often paid out historically); equity (RSUs vs.
 
 ## 4. The expectations question
 
-Early in the process, you can deflect: "I'd like to learn more about the role and level first; I'm sure we can find a number that works. What's the budgeted range for this position?" If pressed, give a researched range whose lower end you'd be happy with, anchored on market data, or the posted range's upper part. Many places ban employers from asking about salary history: you can decline ("I'd rather focus on the value of this role").
+Early in the process, you can deflect: "I'd like to learn more about the role and level first; I'm sure we can find a number that works. What's the budgeted range for this position?" If pressed, give a researched range whose lower end you'd be happy with, anchored on market data, or the posted range's upper part. Many places ban employers from asking about salary history (many US states and cities; the EU Pay Transparency Directive also bans it as member states implement it): you can decline ("I'd rather focus on the value of this role").
 
 ## 5. Responding to an offer
 
@@ -47,15 +47,15 @@ If the answer is no: ask for specific criteria and a timeline in writing, revisi
 
 ## 8. Equity basics
 
-- **RSUs**: shares granted that vest over time (often 4 years, sometimes with a 1-year cliff); taxed as income at vesting.
-- **Stock options**: right to buy at a strike price; value depends on future share price above the strike; ISOs vs. NSOs have different tax treatment; exercise windows after leaving can be short (often 90 days).
+- **RSUs**: shares granted that vest over time (often 4 years, sometimes with a 1-year cliff); taxed as income at vesting; private-company RSUs are often double-trigger (taxed at a liquidity event); the 22% federal supplemental withholding rate often under-withholds for higher earners.
+- **Stock options**: right to buy at a strike price; value depends on future share price above the strike; ISOs vs. NSOs have different tax treatment; exercise windows after leaving can be short (often 90 days), and ISOs exercised more than 3 months after leaving are treated as NSOs.
 - Private companies: ask the number of shares outstanding (to compute % ownership), latest preferred price and 409A valuation, liquidation preferences, and expected liquidity; treat startup equity as high-risk.
 
-Recommend a tax professional for equity tax decisions (AMT, 83(b) elections, exercise timing).
+Recommend a tax professional for equity tax decisions (AMT, exercise timing, 83(b) elections, which must be filed within 30 days of grant or early exercise with no extensions).
 
 ## 9. When to stop
 
-When the company says it's final and the remaining gap is small, when you've already won major concessions, or when continued pushing would harm the relationship. Always be ready to walk away only if you mean it.
+When the company says it's final and the remaining gap is small, when you've already won major concessions, or when continued pushing would harm the relationship. Only threaten to walk away if you mean it.
 
 ## 10. Tips
 

@@ -14,14 +14,14 @@ Current level (high school, undergraduate, graduate), field of study, home count
 - **Exchange through your own institution**: usually pay home tuition, credits pre-approved, easiest; limited partner schools.
 - **Third-party program providers**: more support (housing, excursions), higher cost.
 - **Direct enrollment**: apply to a foreign university as a visiting student.
-- **Full degree abroad**: e.g. bachelor's in some European countries with low or no tuition at public universities (e.g. Germany, Norway for some students; rules change: check), master's in the UK (often 1 year), etc.
+- **Full degree abroad**: e.g. bachelor's in some European countries with low or no tuition at public universities (e.g. Germany, tuition-free at most public universities, though non-EU students pay fees in Baden-Württemberg and at some Bavarian universities such as TUM; Norway has charged non-EU/EEA students since autumn 2023; rules change: check), master's in the UK (often 1 year), etc.
 Consider language of instruction, academic calendar, recognition of the degree at home, and career plans.
 
 ## 3. Costs and funding
 
 Budget: tuition, fees, housing, food, transport, insurance, visa fees, flights, books, phone, emergency fund, and exchange rate risk. Funding sources:
 - Home financial aid (often portable to approved programs at your school).
-- Scholarships: Fulbright (US), Gilman (US, Pell Grant recipients), Boren (US, critical languages, service requirement), Erasmus+ (EU programs), DAAD (Germany), Chevening (UK, for many countries' citizens), Australia Awards, MEXT (Japan), host university scholarships, program provider scholarships.
+- Scholarships: Fulbright (US), Gilman (US citizens receiving Pell Grants; application cycles roughly twice a year, so check deadlines early), Boren (US, critical languages, service requirement), Erasmus+ (EU programs), DAAD (Germany), Chevening (UK, for many countries' citizens), Australia Awards, MEXT (Japan), host university scholarships, program provider scholarships.
 - Deadlines are often 6–12 months ahead: build a calendar.
 
 ## 4. Applications
@@ -30,7 +30,7 @@ Typical documents: transcripts, statement of purpose, recommendations, CV, langu
 
 ## 5. Language
 
-Tests: IELTS, TOEFL, Duolingo English Test, PTE (English); DELF/DALF (French), DELE (Spanish), TestDaF/Goethe (German), JLPT (Japanese), HSK (Chinese). Check accepted tests and minimum scores per program; start preparing months ahead. Even in English-taught programs, learning the local language helps daily life and jobs.
+Tests: IELTS, TOEFL, Duolingo English Test, PTE (English); DELF/DALF (French), DELE (Spanish), TestDaF/Goethe (German), JLPT (Japanese), HSK (Chinese). Check accepted tests and minimum scores per program (and for visas: e.g. the Duolingo English Test isn't accepted for some UK visa routes); start preparing months ahead. Even in English-taught programs, learning the local language helps daily life and jobs.
 
 ## 6. Credits
 
@@ -38,7 +38,7 @@ Get courses pre-approved in writing (learning agreement for Erasmus+), understan
 
 ## 7. Visas (general guidance; verify on official sites)
 
-Most countries require a student visa or permit for long stays: usually an acceptance letter, proof of funds, health insurance, passport valid beyond the stay, and sometimes biometrics, interviews, or medical checks. Rules on working while studying, dependents, and post-study work vary by country and change frequently. Use only official government sites and the school's international office; beware of fake visa services. Apply early: processing can take weeks to months.
+Most countries require a student visa or permit for long stays: usually an acceptance letter, proof of funds, health insurance, passport valid beyond the stay, and sometimes biometrics, interviews, or medical checks. Rules on working while studying, dependents, and post-study work vary by country and change frequently (e.g. the UK Graduate visa drops from 2 years to 18 months for applications from 1 January 2027; PhD graduates keep 3 years). Use only official government sites and the school's international office; beware of fake visa services. Apply early: processing can take weeks to months.
 
 ## 8. Housing, health and safety
 

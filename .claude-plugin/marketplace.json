@@ -1075,7 +1075,7 @@
       "skills": [
         "."
       ],
-      "description": "Buying a home: true monthly cost, pre-approval, loans, offers, inspections, closing, wire fraud.",
+      "description": "Home buying: affordability, mortgage types, comparing Loan Estimates, buyer agreements, offers, inspections, closing, wire fraud.",
       "category": "finance"
     },
     {
@@ -2157,15 +2157,6 @@
       ],
       "description": "Google Cloud: projects and IAM, Workload Identity Federation, Cloud Run first, storage and SQL, budgets, errors.",
       "category": "developer-tools"
-    },
-    {
-      "name": "home-buying-mortgage",
-      "source": "./skills/home-buying-mortgage",
-      "skills": [
-        "."
-      ],
-      "description": "Home buying: affordability, mortgage types, comparing Loan Estimates, buyer agreements, offers, inspections, closing, wire fraud.",
-      "category": "finance"
     },
     {
       "name": "salary-negotiation",

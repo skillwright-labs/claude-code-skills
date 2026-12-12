@@ -1,51 +1,65 @@
 ---
 name: home-buying-guide
-description: Guide first-time and repeat home buyers through the process, covering readiness and budget (down payment, closing costs, monthly cost of ownership), credit and mortgage pre-approval, loan types to compare, choosing an agent and understanding commissions, house hunting criteria, making offers and contingencies, inspections and appraisals, closing steps and documents, avoiding wire fraud, and first-year homeowner tasks. Use when someone is thinking about buying a home, comparing mortgages, making an offer, or going through inspection and closing. Educational, not financial, legal or tax advice; rules vary by country and state.
+description: Guide first-time and repeat home buyers through the process, covering readiness (savings, credit, debt-to-income, total monthly cost incl. taxes, insurance, HOA and maintenance), rent vs. buy math, mortgage types (fixed vs. adjustable, conventional, FHA, VA, USDA), down payments and PMI, comparing Loan Estimates and APR, points and rate locks, pre-approval, first-time buyer assistance programs, working with agents (buyer agreements and commissions after the 2024 NAR settlement), making offers and contingencies, inspections and appraisals, closing costs and Closing Disclosure, wire fraud warnings, and refinancing basics. US-focused; educational, not financial, legal or tax advice; rules vary by country and state. Use when someone is deciding whether to buy, figuring out how much house they can afford, comparing mortgage offers, making an offer, or preparing for closing.
 ---
 
-# Home Buying Guide
+# Home Buying and Mortgages
 
-## Scope
+## 1. Context
 
-Educational guidance; mortgage products, taxes, legal processes and buyer programs vary by country, state/province and over time. Mostly US-oriented terminology below; adapt for the buyer's location (e.g. UK conveyancing, Canadian stress tests). Encourage buyers to compare lenders, read loan estimates, and use a real estate attorney/conveyancer where customary. Never advise misstating income or assets on applications.
+Country/state (process differs widely outside the US), income and stability, savings, credit score range, existing debts, target area and price range, timeline, how long they plan to stay, first-time buyer status, military service (VA eligibility), and what stage they're at.
 
-## 1. Readiness and budget
+This is general education, not financial or legal advice; recommend comparing lenders and, where useful, a HUD-approved housing counselor (free or low-cost in the US) or a real estate attorney.
 
-- **Monthly cost of ownership**: principal + interest + property tax + homeowners insurance + mortgage insurance (if applicable) + HOA dues + utilities + maintenance (a common rule of thumb is 1–2% of home value per year) – not just the mortgage payment.
-- **Cash needed**: down payment, closing costs (often roughly 2–5% of the price in the US; varies), moving costs, immediate repairs, and an emergency fund left over afterwards.
-- Lender ratios (debt-to-income) set a maximum, not a comfortable budget (conservative benchmarks: housing ~28% and all debts ~36% of gross income; lenders often allow 43–50%); build a budget from take-home pay and other goals.
-- Rent-vs-buy: consider how long they'll stay (transaction costs make short stays expensive), local price-to-rent ratios, and flexibility needs.
+## 2. Readiness and affordability
 
-## 2. Credit and pre-approval
+- **Total monthly cost** = principal + interest + property taxes + homeowners insurance (+ flood/earthquake where relevant) + PMI/mortgage insurance + HOA dues; budget roughly 1–2% of the home value per year for maintenance.
+- Debt-to-income: a common guideline is housing costs around 28% of gross monthly income and total debts (including the new payment) around 36–43%, though automated underwriting for conventional loans often allows up to about 50%; being approved for an amount doesn't mean it's comfortable: build your own budget.
+- Keep an emergency fund after closing (several months of expenses).
+- Credit: check reports (annualcreditreport.com), fix errors, avoid new credit before and during the mortgage process.
+- Rent vs. buy: buying usually makes more sense the longer you stay (transaction costs often total several percent of the price to buy and to sell); compare total costs, not just rent vs. mortgage payment.
 
-Check credit reports (free at AnnualCreditReport.com in the US) and fix errors; avoid new debt or credit applications before closing. Get **pre-approved** (documents verified), not just pre-qualified, ideally with 2–3 lenders (multiple mortgage credit pulls within a short shopping window generally count as one inquiry for scoring; typically 14–45 days depending on the scoring model). Compare Loan Estimates line by line: rate, APR, points, lender fees, and cash to close.
+Worked example: $90,000 income is $7,500/month gross; 28% for housing is about $2,100/month all-in (principal, interest, taxes, insurance, PMI, HOA). Build the estimate from local tax and insurance quotes and current rates, then compare to your own budget.
 
-## 3. Loan types to compare (US examples)
+## 3. Mortgage types
 
-Conventional (mortgage insurance typically below 20% down, removable later), FHA (lower credit/down payment thresholds; MIP lasts the life of the loan with under 10% down, or 11 years with 10%+; conventional PMI can be cancelled on request at 80% LTV and ends automatically at 78% of the original value), VA (eligible service members/veterans), USDA (eligible rural areas), fixed vs. adjustable rates (understand caps and reset dates), and state/local first-time buyer assistance programs (check eligibility and repayment terms).
+- **Fixed-rate** (15 or 30 years): stable payment; 15-year has lower rate and much less interest but higher payment.
+- **Adjustable-rate (ARM)**, e.g. 5/6 or 7/6: lower initial rate, then adjusts; understand caps and worst-case payment.
+- **Conventional**: as little as 3% down for some first-time buyer programs; PMI if under 20% down, removable later (you can request removal at 80% of the home's original value, it ends automatically at 78% on the original schedule, and lenders may allow removal based on a new appraisal).
+- **FHA**: lower credit requirements, 3.5% down with 580+ score; mortgage insurance premium upfront and annually (for the life of the loan if under 10% down, about 11 years with 10%+ down); scores of 500–579 need 10% down.
+- **VA**: eligible veterans/service members; often 0% down, no monthly mortgage insurance, a funding fee unless exempt.
+- **USDA**: eligible rural/suburban areas and income limits; 0% down.
 
-## 4. Agents and commissions
+## 4. Shopping for a mortgage
 
-Interview agents (local experience, availability, communication, references). In the US, after the 2024 NAR settlement, buyers typically sign a written agreement with their agent before touring that states the compensation; it's negotiable, and sellers may or may not offer to contribute. Understand who pays what before signing.
+Get **Loan Estimates** from at least 3 lenders (banks, credit unions, brokers) on the same day/terms; compare interest rate, APR, points, lender fees (Section A), and cash to close. Multiple mortgage credit inquiries within a short window (typically 14–45 days depending on scoring model) count as one for scoring. Points: paying upfront to lower the rate; calculate breakeven months. Rate lock: length and cost; float-down options.
 
-## 5. Searching and offers
+Pre-qualification is a rough estimate; **pre-approval** involves documentation (pay stubs, W-2s/tax returns, bank statements) and is what sellers expect.
 
-Must-haves vs. nice-to-haves, commute, schools if relevant, flood/fire risk (check flood maps and insurance costs early), HOA rules and finances, and resale factors. Offers: price based on recent comparable sales, earnest money, contingencies (inspection, appraisal, financing, sale of current home), closing timeline, and what's included. Waiving contingencies increases risk: explain what's at stake.
+## 5. Assistance programs
 
-## 6. Inspection and appraisal
+State housing finance agencies, city/county programs, employer programs: down payment assistance grants or forgivable loans, often with income limits, homebuyer education requirements and residency periods. Ask lenders which programs they work with.
 
-Hire an independent inspector; attend; add specialist inspections as needed (sewer scope, roof, radon, termite/pests, mould, chimney, structural, septic/well). Prioritize safety and expensive systems (roof, foundation, HVAC, electrical, plumbing, water intrusion) over cosmetic items; negotiate repairs, credits or price, or walk away within the contingency period. Appraisal gaps: renegotiate, cover the difference, or use the appraisal contingency.
+## 6. Agents and the offer
 
-## 7. Closing
+Since the 2024 NAR settlement rule changes, buyers working with an agent on MLS-listed homes must sign a written buyer agreement before touring, stating the compensation (an NAR/MLS rule; some states, e.g. Texas, Alabama and Wyoming, set different timing, so check your state); commissions are negotiable, and sellers may or may not offer to pay the buyer's agent: read the agreement and understand what you may owe.
 
-Lock the rate (know the expiry), respond quickly to underwriting requests, buy homeowners insurance, review the Closing Disclosure (received at least 3 business days before closing in the US; a new 3-business-day wait applies if the APR rises beyond tolerance or the loan product changes) against the Loan Estimate, do a final walkthrough, and bring ID and certified funds/wire.
+Offer components: price, earnest money deposit, financing type, contingencies (inspection, appraisal, financing, sale of current home), closing date, items included. Research comparable sales. Waiving contingencies increases risk: understand what you could lose (often the earnest money).
 
-**Wire fraud warning**: criminals send fake wiring instructions by email. Always confirm wire instructions by phone using a number you independently verified (not one in the email) before sending money, and be suspicious of last-minute changes.
+## 7. Inspections and appraisal
 
-## 8. After moving in
+Hire an independent inspector; attend; consider specialized inspections (sewer scope, radon, pests, roof, foundation, mold, well/septic). Use findings to negotiate repairs, credits or price, or walk away within the contingency period. Appraisal: if it comes in low, options are renegotiating, paying the gap, challenging the appraisal, or using the appraisal contingency to exit.
 
-Change locks, find the water shut-off and electrical panel, test smoke/CO detectors, set up a maintenance calendar, keep closing documents, check property tax exemptions (e.g. homestead) by local deadlines, and watch for mortgage-related scams (fake "deed copy" offers).
+## 8. Closing
+
+Closing costs are commonly 2–5% of the loan amount (lender fees, title insurance, escrow/prepaid taxes and insurance, recording fees); some can be negotiated or covered by seller credits. You'll receive the **Closing Disclosure** at least 3 business days before closing: compare it to the Loan Estimate. Final walkthrough before signing. Get homeowners insurance in place.
+
+**Wire fraud**: criminals send fake wiring instructions by email. Always verify wiring instructions by calling the title/escrow company at a phone number you find independently (not from the email); never trust last-minute changes.
+
+## 9. After buying
+
+Keep records (closing documents, improvements for tax basis), check for homestead exemptions on property taxes, set up a maintenance fund and schedule, and watch for mortgage servicing transfers (legitimate notices come from both old and new servicer). Refinancing can make sense when rates drop enough to recover closing costs within the time you'll stay.
 
 ## Output
 
-A personal budget and affordability table, a cash-to-close estimate with assumptions, a lender comparison sheet, a step-by-step timeline with deadlines, inspection priority lists, and questions to ask agents, lenders and inspectors, with location-specific items flagged to verify.
+An affordability worksheet, rent-vs-buy comparison, mortgage type recommendation with tradeoffs, Loan Estimate comparison table, points breakeven math, offer strategy and contingency checklist, inspection checklist, closing timeline, and fraud-prevention steps.
