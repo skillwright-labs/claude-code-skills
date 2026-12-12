@@ -110,6 +110,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [apache-airflow](skills/apache-airflow) | Airflow: TaskFlow DAGs, intervals, idempotency, 2→3 upgrades |
 | [apache-kafka](skills/apache-kafka) | Kafka: keys/partitions, safe producer/consumer configs, lag fixes |
 | [pyspark-big-data](skills/pyspark-big-data) | PySpark: joins, skew, plans, OOM fixes |
+| [github-actions-ci](skills/github-actions-ci) | GitHub Actions: secure, fast workflows and failure fixes |
+| [prometheus-grafana-monitoring](skills/prometheus-grafana-monitoring) | Prometheus/Grafana: PromQL, alerts, dashboards |
+| [mysql-database](skills/mysql-database) | MySQL: indexes, EXPLAIN, deadlocks, safe migrations |
+| [elasticsearch-search](skills/elasticsearch-search) | Elasticsearch: mappings, queries, relevance, vectors |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |

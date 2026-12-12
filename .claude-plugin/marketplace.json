@@ -1689,6 +1689,42 @@
       ],
       "description": "PySpark: DataFrame API, joins and broadcast, shuffles, skew, AQE, Delta/Iceberg, OOM debugging.",
       "category": "data"
+    },
+    {
+      "name": "github-actions-ci",
+      "source": "./skills/github-actions-ci",
+      "skills": [
+        "."
+      ],
+      "description": "GitHub Actions: least-privilege workflows, SHA pinning, injection-safe scripts, OIDC, caching, failures.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "prometheus-grafana-monitoring",
+      "source": "./skills/prometheus-grafana-monitoring",
+      "skills": [
+        "."
+      ],
+      "description": "Prometheus/Grafana: metric types, cardinality, PromQL, recording/alert rules, SLO burn rates, dashboards.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "mysql-database",
+      "source": "./skills/mysql-database",
+      "skills": [
+        "."
+      ],
+      "description": "MySQL 8.4: schema and utf8mb4, InnoDB indexes, EXPLAIN, deadlocks, online DDL, replication, backups.",
+      "category": "data"
+    },
+    {
+      "name": "elasticsearch-search",
+      "source": "./skills/elasticsearch-search",
+      "skills": [
+        "."
+      ],
+      "description": "Elasticsearch/OpenSearch: mappings, analyzers, Query DSL, relevance tuning, autocomplete, vector search.",
+      "category": "developer-tools"
     }
   ]
 }
