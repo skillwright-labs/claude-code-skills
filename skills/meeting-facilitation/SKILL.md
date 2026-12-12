@@ -38,14 +38,14 @@ Pre-read: Feature one-pagers (link) — please read before the meeting
 - **Round-robin** check-ins or opinions so everyone speaks.
 - **Silent writing first** (individually, then share) to reduce groupthink and seniority bias.
 - **Dot voting** to prioritize; **fist-to-five** or thumbs for quick sentiment.
-- **1-2-4-All** (alone, pairs, fours, whole group) for idea generation in larger groups.
+- **1-2-4-All** (Liberating Structures: alone ~1 min, pairs ~2, fours ~4, whole group ~5) for idea generation in larger groups.
 - **Parking lot** for off-topic items, revisited at the end or assigned follow-up.
 - **Timeboxing** visibly; "We have 5 minutes left on this topic. Decide or schedule follow-up?"
 - **Summarize** regularly and confirm understanding.
 
 ## 5. Decisions
 
-Say up front how the decision will be made: decision-maker decides after input (consultative), consent (no reasoned objections), majority vote, or consensus (slow; use sparingly). Frameworks like DACI (Driver, Approver, Contributors, Informed) or RAPID clarify roles for bigger decisions. Record decisions explicitly with rationale.
+Say up front how the decision will be made: decision-maker decides after input (consultative), consent (no reasoned objections), majority vote, or consensus (slow; use sparingly). Frameworks like DACI (Driver, Approver, Contributors, Informed) or RAPID (Bain: Recommend, Agree, Perform, Input, Decide) clarify roles for bigger decisions. Record decisions explicitly with rationale.
 
 ## 6. Group dynamics
 
@@ -70,7 +70,7 @@ Audit recurring meetings quarterly: cancel, shorten, reduce frequency or attende
 
 ## 9. Notes and follow-up
 
-Send within 24 hours: decisions, action items (owner + due date), open questions, and links. Track action items where work happens (project tool), not only in notes. AI note-takers help, but confirm consent from participants and review their summaries for accuracy.
+Send within 24 hours: decisions, action items (owner + due date), open questions, and links. Track action items where work happens (project tool), not only in notes. AI note-takers help, but announce recording at the start and get everyone's consent (several US states, e.g. California, Florida, Illinois, Washington and Pennsylvania, require all-party consent; GDPR applies in the EU/UK), check company policy on AI vendors and confidential or legal topics, turn it off when asked, and review summaries for accuracy.
 
 ## 10. Calendar overload
 

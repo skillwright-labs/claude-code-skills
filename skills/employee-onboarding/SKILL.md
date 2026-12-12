@@ -9,7 +9,7 @@ description: Help managers, HR and small business owners design and run new-hire
 
 Company size and location (employment rules vary by country and state), role and seniority, remote/hybrid/on-site, start date, who owns onboarding (manager, HR, founder), existing documentation, and pain points (slow ramp-up, early turnover, confusion about expectations).
 
-Legal and compliance paperwork (eligibility to work, tax forms, contracts, benefits enrollment, required trainings, data protection) differs by jurisdiction: give a checklist structure and tell them to verify requirements with HR, a payroll provider or an employment lawyer.
+Legal and compliance paperwork (eligibility to work, tax forms, contracts, benefits enrollment, required trainings, data protection) differs by jurisdiction: give a checklist structure and tell them to verify requirements with HR, a payroll provider or an employment lawyer (e.g. US Form I-9: Section 1 by the first day, Section 2 within 3 business days). Confirm employee vs. contractor classification, and for remote hires in another state or country, payroll and tax registration there (or use an employer of record).
 
 ## 2. Preboarding (offer accepted → day one)
 
@@ -57,7 +57,7 @@ Time to productivity (role-specific milestones), new-hire surveys at 30/90 days,
 
 ## 10. Offboarding (briefly)
 
-Knowledge transfer, access removal on the last day (security), equipment return, final pay per local law, exit interview, and keeping the door open for alumni.
+Knowledge transfer, remove all access (SSO, MFA devices, API tokens, shared passwords) at the end of the last day, or at the moment of notice for involuntary or high-risk departures, equipment return, final pay per local law, exit interview, and keeping the door open for alumni.
 
 ## Output
 

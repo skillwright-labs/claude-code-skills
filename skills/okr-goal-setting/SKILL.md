@@ -20,7 +20,7 @@ Team or company size, level (company, department, team, individual), function, s
 - **Outcomes, not outputs**: "Launch new onboarding email sequence" is an initiative; "Reduce time-to-first-value from 9 days to 3" is a key result.
 - Measurable with a baseline you can actually track now (set up measurement first if needed).
 - Balanced: pair growth with quality (e.g. "increase deals closed" with "keep churn under X%") to prevent gaming.
-- Ambitious but grounded: for aspirational OKRs, ~60–70% achievement is often considered a success (Google's convention); committed OKRs should be fully delivered.
+- Ambitious but grounded: for aspirational OKRs, ~60–70% achievement is often considered a success (Google's convention); committed OKRs should be fully delivered. Label each OKR committed or aspirational and score them separately.
 - Few and focused: 2–4 objectives per team per quarter at most; if everything is a priority, nothing is.
 
 Rewrite example:
@@ -54,7 +54,7 @@ Use a simple shared spreadsheet or doc before buying tools.
 - **KPIs/health metrics**: ongoing performance indicators to monitor (keep alongside OKRs).
 - **North Star metric** with input metrics: product-led focus.
 - **SMART goals**: individual or simple goals.
-- **4DX** (4 Disciplines of Execution): lead/lag measures and cadence of accountability.
+- **4DX** (4 Disciplines of Execution): focus on a Wildly Important Goal, act on lead measures, keep a compelling scoreboard, create a cadence of accountability.
 - **V2MOM**: vision, values, methods, obstacles, measures.
 Small teams may do fine with 1–3 clear goals and weekly reviews; heavy OKR processes can be overhead.
 
