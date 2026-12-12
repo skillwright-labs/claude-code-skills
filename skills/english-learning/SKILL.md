@@ -18,7 +18,7 @@ Ask (in English, switching to the learner's language if needed): first language,
 
 ## 3. Pronunciation
 
-Common challenges by first language (examples): Spanish speakers (vowel length "ship/sheep", final consonants, /v/ vs /b/, initial "es-" before s+consonant), Chinese speakers (final consonants, /l/ vs /r/ for some, /θ/ "th"), Japanese speakers (/l/ vs /r/, adding vowels after consonants), Arabic speakers (/p/ vs /b/, vowel sounds), Hindi speakers (/v/ vs /w/, retroflex consonants), Portuguese speakers (final "-ed", "th"), French speakers ("h", "th", stress), German speakers (/w/ vs /v/, final devoicing). Teach **word stress** (PHOtograph, phoTOgraphy), **sentence stress** on content words, the schwa /ə/, connected speech ("wanna", "gonna" in casual speech; linking), and "-ed" endings (/t/, /d/, /ɪd/). Use minimal pairs and shadowing (repeat audio immediately after the speaker).
+Common challenges by first language (examples): Spanish speakers (vowel length "ship/sheep", final consonants, /v/ vs /b/, initial "es-" before s+consonant), Chinese speakers (final consonants, /l/ vs /n/ for some southern varieties or /l/ vs /r/, /θ/ "th"), Japanese speakers (/l/ vs /r/, adding vowels after consonants), Arabic speakers (/p/ vs /b/, vowel sounds), Hindi speakers (/v/ vs /w/, retroflex consonants), Portuguese speakers (final "-ed", "th"), French speakers ("h", "th", stress), German speakers (/w/ vs /v/, final devoicing). Teach **word stress** (PHOtograph, phoTOgraphy), **sentence stress** on content words, the schwa /ə/, connected speech ("wanna", "gonna" in casual speech; linking), and "-ed" endings (/t/, /d/, /ɪd/). Use minimal pairs and shadowing (repeat audio immediately after the speaker).
 
 ## 4. Grammar essentials
 

@@ -15,12 +15,12 @@ Goal (general health, energy, a health condition, sport, weight), age, activity,
 
 - Mostly minimally processed foods: vegetables, fruits, legumes (beans, lentils), whole grains, nuts and seeds, with fish, poultry, dairy or alternatives, and less red and processed meat.
 - Patterns matter more than single foods or nutrients: **Mediterranean** and **DASH** patterns have the strongest evidence for heart health and longevity.
-- Limit added sugars (under 10% of calories per the US Dietary Guidelines and WHO; WHO suggests under 5% for further benefit), sodium (under 2,300 mg/day for most adults in US guidance; lower for some with high blood pressure), and alcohol (less is better; no amount is risk-free for cancer).
-- Ultra-processed foods are linked with worse outcomes in observational studies and drove higher calorie intake in a controlled feeding trial; reducing them helps, but perfection isn't required.
+- Limit added sugars: WHO advises under 10% of calories (ideally under 5%); the 2025–2030 US Dietary Guidelines go further (no amount recommended, at most about 10 g per meal, none for children under 10). Keep saturated fat under 10% of calories and sodium under 2,300 mg/day for most adults (lower for some with high blood pressure). Alcohol: less is better; no amount is risk-free for cancer (the new US guidelines dropped numeric drink limits in favor of drinking less).
+- Ultra-processed ("highly processed" in the 2025–2030 US guidelines) foods are linked with worse outcomes in observational studies and drove higher calorie intake in a controlled feeding trial; reducing them helps, but perfection isn't required.
 
 ## 3. Macronutrients
 
-- **Protein**: RDA 0.8 g/kg body weight/day for adults; many older adults and people doing resistance training or losing weight benefit from about 1.0–1.6 g/kg (higher ranges for athletes), spread across meals (roughly 20–40 g per meal). People with kidney disease need clinician guidance.
+- **Protein**: RDA 0.8 g/kg body weight/day for adults; many older adults and people doing resistance training or losing weight benefit from about 1.0–1.6 g/kg (the 2025–2030 US guidelines advise 1.2–1.6 g/kg for adults; higher ranges for athletes), spread across meals (roughly 20–40 g per meal). People with kidney disease need clinician guidance.
 - **Carbohydrates**: prefer fiber-rich sources; **fiber** target about 14 g per 1,000 kcal (roughly 25 g/day for women, 38 g for men in US guidance); most people get far less; increase gradually with water.
 - **Fats**: favor unsaturated (olive oil, nuts, seeds, avocado, fatty fish); limit saturated fat to under 10% of calories; avoid industrial trans fats.
 

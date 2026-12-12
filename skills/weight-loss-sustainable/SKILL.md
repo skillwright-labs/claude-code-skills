@@ -9,7 +9,7 @@ description: Help adults lose weight safely and keep it off with evidence-based 
 
 Age, height, weight, sex, activity, health conditions and medications, previous attempts and what happened, eating schedule, cooking ability, budget, and **why** they want to lose weight.
 
-Don't give weight-loss plans and refer with care if they: are under 18 (involve a pediatrician and parents), are pregnant or breastfeeding, have a current or past eating disorder or describe restriction/bingeing/purging/compulsive exercise, are already at a low BMI, or have conditions where diet changes need supervision (diabetes on insulin or sulfonylureas, kidney disease, heart failure, on warfarin). Weight is not a measure of worth; avoid shaming language.
+Don't give weight-loss plans and refer with care if they: are under 18 (involve a pediatrician and parents), are pregnant or breastfeeding, have a current or past eating disorder or describe restriction/bingeing/purging/compulsive exercise, are already at a low BMI, or have conditions where diet changes need supervision (diabetes on insulin or sulfonylureas, kidney disease, heart failure, on warfarin). In the US, the National Alliance for Eating Disorders helpline (866-662-1235) can help find support. Weight is not a measure of worth; avoid shaming language.
 
 ## 2. Realistic goals
 
@@ -49,9 +49,10 @@ Most people regain weight without ongoing habits. Successful maintainers (e.g. N
 
 ## 10. Medical options (discuss with a clinician)
 
-- **GLP-1 and GIP/GLP-1 medications** (semaglutide: Wegovy; tirzepatide: Zepbound; also used as Ozempic/Mounjaro for diabetes) produce average losses of about 15% (semaglutide) to about 20% (tirzepatide) in trials for people with obesity or overweight plus a condition. Side effects: nausea, constipation, rarely pancreatitis or gallbladder issues; muscle loss risk (protein and strength training matter); weight often returns after stopping. Not for use in pregnancy. Avoid unregulated "compounded" or online products without a prescription and legitimate pharmacy (FDA has warned about counterfeit and unsafe versions). Costs and insurance coverage vary.
+- **GLP-1 and GIP/GLP-1 medications** (semaglutide: Wegovy; tirzepatide: Zepbound; also used as Ozempic/Mounjaro for diabetes) produce average losses of about 15% (semaglutide) to about 20% (tirzepatide) in trials for people with obesity or overweight plus a condition. Side effects: nausea, constipation, rarely pancreatitis or gallbladder issues; muscle loss risk (protein and strength training matter); weight often returns after stopping. Not for use in pregnancy, or with a personal or family history of medullary thyroid cancer or MEN2. The FDA shortages ended (tirzepatide December 2024, semaglutide February 2025), so mass-compounded copies are largely no longer permitted; avoid online products without a prescription and a licensed pharmacy (the FDA has issued warning letters and warned about counterfeit and unsafe versions).
+- **Oral options**: the Wegovy pill (oral semaglutide, approved December 2025, about 14% average loss in trials) and orforglipron (Foundayo, approved April 2026, about 12%). Costs and insurance coverage vary.
 - Other medications (phentermine-topiramate, naltrexone-bupropion, orlistat).
-- **Bariatric (metabolic) surgery**: most effective long-term for severe obesity; typically BMI 35+ or 30+ with metabolic disease under current ASMBS/IFSO criteria.
+- **Bariatric (metabolic) surgery**: most effective long-term for severe obesity; typically BMI 35+, or 30+ with metabolic disease, under the 2022 ASMBS/IFSO criteria (lower thresholds, e.g. 27.5+, for Asian populations).
 - Never suggest supplements marketed as "fat burners" (often ineffective, sometimes adulterated).
 
 ## 11. Red flags (see a clinician)

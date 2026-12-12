@@ -24,6 +24,13 @@ cp -r skills/<skill-name> ~/.claude/skills/
 cp -r skills/<skill-name> .claude/skills/
 ```
 
+**Option 3: [skills CLI](https://skills.sh) (also works with Cursor, Codex and other agents)**
+
+```bash
+npx skills add skillwright-labs/claude-code-skills --list                  # see what's available
+npx skills add skillwright-labs/claude-code-skills --skill web-auth-oauth  # install one
+```
+
 Claude loads a skill automatically when your request matches its description. No slash command needed.
 
 ## Skills

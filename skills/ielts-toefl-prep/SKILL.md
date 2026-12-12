@@ -9,11 +9,11 @@ description: Coach test takers for English proficiency exams (IELTS Academic and
 
 Which test (or help choosing), purpose (university admission, specific visa, professional registration, job), required score (overall and per section; check the institution's or agency's official page, since requirements are specific), test date, current level or past scores, weakest skill, first language, and study time per week.
 
-**Formats change**: confirm current formats on official sites (ielts.org, ets.org/toefl, englishtest.duolingo.com, pearsonpte.com). Notably, the **TOEFL iBT was redesigned in January 2026** (shorter, adaptive sections, new task types and a 1–6 band scale reported alongside the 0–120 scale during the transition); verify the current task list before practicing. Prep advice here focuses on skills that transfer across versions.
+**Formats change**: confirm current formats on official sites (ielts.org, ets.org/toefl, englishtest.duolingo.com, pearsonpte.com). Notably, the **TOEFL iBT was redesigned in January 2026** (shorter and adaptive, with new task types; scores on a 1–6 scale in half-point steps aligned to CEFR, with a comparable 0–120 score reported for two years); verify the current task list before practicing. Prep advice here focuses on skills that transfer across versions.
 
 ## 2. Choosing a test
 
-- **Visas**: many immigration systems accept only specific tests (e.g. UK visas require approved SELT tests such as IELTS for UKVI; Australia and Canada list accepted tests and versions). Check the official government page.
+- **Visas**: many immigration systems accept only specific tests (e.g. UK visas require approved SELT tests such as IELTS for UKVI; Australia and Canada list accepted tests and versions). Check the official government page. Duolingo is not a UK SELT, and UK Skilled Worker visas require B2 level from January 8, 2026.
 - **Universities**: most accept IELTS Academic and TOEFL iBT; many accept Duolingo or PTE.
 - **General Training vs. Academic IELTS**: General Training for many migration and work purposes; Academic for study and professional registration.
 
@@ -38,11 +38,11 @@ Simulate the test with timing; answer naturally, extend answers (reason + exampl
 ## 6. Listening and reading strategies
 
 - Listening: read questions before audio plays, predict the type of answer, watch word limits ("NO MORE THAN TWO WORDS"), spelling and plurals count, distractors (speaker corrects themselves).
-- Reading: skim for structure, scan for keywords and synonyms; True/False/Not Given (compare claims exactly; "Not Given" if the text doesn't say), matching headings (main idea of the paragraph, not a detail), time management (about 20 minutes per IELTS passage), transfer answers carefully (on paper tests).
+- Reading: skim for structure, scan for keywords and synonyms; True/False/Not Given (compare claims exactly; "Not Given" if the text doesn't say), matching headings (main idea of the paragraph, not a detail), time management (about 20 minutes per IELTS passage), IELTS is now computer-delivered almost everywhere (practice on screen).
 
 ## 7. TOEFL, Duolingo and PTE notes
 
-- **TOEFL iBT**: academic tasks with integrated skills (reading/listening then speaking/writing); practice note-taking and timed responses; use official ETS practice materials for the current format.
+- **TOEFL iBT** (since January 2026, about 67–85 minutes): adaptive Reading and Listening; Writing tasks Build a Sentence, Write an Email and Academic Discussion; Speaking tasks Listen and Repeat and Take an Interview. The older integrated tasks are gone, so don't practice them; use official ETS materials for the current format.
 - **Duolingo English Test**: online, about an hour, adaptive, many short question types, scored 10–160; practice with the official free practice test; check computer and room requirements.
 - **PTE Academic**: computer-scored; fluency and pronunciation strongly affect speaking scores; integrated tasks.
 
@@ -56,7 +56,7 @@ Diagnostic (full timed practice test) → identify the gap to the target per sec
 
 ## 10. Test day
 
-ID requirements (exact match with booking), arrival time, what's allowed, at-home test room/computer checks, sleep, and remember results timelines and rules for remarks/re-sits (IELTS One Skill Retake is available in some places).
+ID requirements (exact match with booking), arrival time, what's allowed, at-home test room/computer checks, sleep, and remember results timelines and rules for remarks/re-sits (IELTS One Skill Retake lets you retake one section once, on computer at selected centres; it isn't offered everywhere, e.g. not in the USA, so check eligibility for your purpose).
 
 ## Output
 
