@@ -86,6 +86,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [mongodb-database](skills/mongodb-database) | MongoDB: schema patterns, aggregation, ESR indexes, explain |
 | [tailwind-css](skills/tailwind-css) | Tailwind v4: @theme, variants, dark mode, why a class doesn't apply |
 | [svelte-sveltekit](skills/svelte-sveltekit) | Svelte 5 runes, SvelteKit load/actions, migration from Svelte 4 |
+| [angular-development](skills/angular-development) | Angular: signals, new control flow, RxJS hygiene, migrations |
+| [godot-game-development](skills/godot-game-development) | Godot 4: CharacterBody movement, collisions, signals, export |
+| [powershell-scripting](skills/powershell-scripting) | PowerShell: -WhatIf scripts, error handling, 5.1 vs 7 gotchas |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -127,6 +130,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [workflow-automation-n8n-zapier](skills/workflow-automation-n8n-zapier) | Automations in n8n/Zapier/Make: webhooks, APIs, dedupe, error paths |
 | [etsy-shop](skills/etsy-shop) | Etsy shop: pricing with fees, listing SEO, policies, IP pitfalls |
 | [youtube-channel-growth](skills/youtube-channel-growth) | YouTube: packaging, retention scripts, reading analytics |
+| [email-newsletter-marketing](skills/email-newsletter-marketing) | Newsletters: growth, welcome sequence, deliverability, monetization |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |

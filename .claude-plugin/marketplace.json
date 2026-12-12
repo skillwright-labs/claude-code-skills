@@ -1185,6 +1185,42 @@
       ],
       "description": "Evidence-based sleep habits, sleep diary, CBT-I techniques, shift work, jet lag, red flags.",
       "category": "health"
+    },
+    {
+      "name": "angular-development",
+      "source": "./skills/angular-development",
+      "skills": [
+        "."
+      ],
+      "description": "Modern Angular: standalone components, signals, @if/@for, inject(), RxJS interop, zoneless.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "godot-game-development",
+      "source": "./skills/godot-game-development",
+      "skills": [
+        "."
+      ],
+      "description": "Godot 4 + GDScript: scenes, movement, collisions, signals, UI, saving, export.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "powershell-scripting",
+      "source": "./skills/powershell-scripting",
+      "skills": [
+        "."
+      ],
+      "description": "PowerShell 5.1/7: pipeline, safe scripts with -WhatIf, errors, CSV/JSON, Graph, Pester.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "email-newsletter-marketing",
+      "source": "./skills/email-newsletter-marketing",
+      "skills": [
+        "."
+      ],
+      "description": "Newsletters: list growth, welcome sequences, subject lines, deliverability, metrics, monetization.",
+      "category": "marketing"
     }
   ]
 }
