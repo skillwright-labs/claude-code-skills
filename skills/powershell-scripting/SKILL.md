@@ -31,17 +31,17 @@ $ErrorActionPreference = 'Stop'
 $cutoff = (Get-Date).AddDays(-$OlderThanDays)
 
 try {
-    $files = Get-ChildItem -Path $Path -File -Recurse |
+    $files = Get-ChildItem -Path $Path -File -Recurse -ErrorAction SilentlyContinue |   # skip unreadable folders
         Where-Object LastWriteTime -lt $cutoff
     foreach ($file in $files) {
         if ($PSCmdlet.ShouldProcess($file.FullName, 'Remove')) {
-            Remove-Item -LiteralPath $file.FullName
+            Remove-Item -LiteralPath $file.FullName -Confirm:$false   # ShouldProcess already asked
         }
     }
     Write-Verbose "Processed $($files.Count) files older than $cutoff"
 }
 catch {
-    Write-Error "Cleanup failed: $($_.Exception.Message)"
+    Write-Error "Cleanup failed: $($_.Exception.Message)" -ErrorAction Continue  # under 'Stop', Write-Error would throw
     exit 1
 }
 ```
@@ -56,13 +56,13 @@ Many errors are non-terminating: `try/catch` only catches them with `-ErrorActio
 - **Files/CSV/JSON**: `Import-Csv`/`Export-Csv -NoTypeInformation` (`-Encoding utf8` explicitly in 5.1), `Get-Content -Raw | ConvertFrom-Json`, `ConvertTo-Json -Depth 5` (default depth truncates nested objects).
 - **Services/processes**: `Get-Service`, `Restart-Service -Name Spooler`, `Get-Process`, `Stop-Process -Id`.
 - **Registry**: `Get-ItemProperty 'HKLM:\SOFTWARE\...'`, `Set-ItemProperty` (back up first).
-- **Scheduled tasks**: `Register-ScheduledTask` with `New-ScheduledTaskAction -Execute 'pwsh.exe' -Argument '-NoProfile -File C:\Scripts\job.ps1'` and a trigger; run under a least-privileged account; log to a file.
+- **Scheduled tasks** (from an elevated session): `$a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -File "C:\Scripts\job.ps1"'` (`pwsh.exe` only if PowerShell 7 is installed), `$t = New-ScheduledTaskTrigger -Daily -At 2am`, `$p = New-ScheduledTaskPrincipal -UserId 'SYSTEM' -RunLevel Highest` (or a gMSA), `Register-ScheduledTask -TaskName 'Cleanup' -Action $a -Trigger $t -Principal $p`; run under a least-privileged account; log to a file.
 - **Remoting**: `Invoke-Command -ComputerName srv1 -ScriptBlock { ... }` (WinRM), or SSH-based remoting in PowerShell 7.
 - **Microsoft 365/Entra**: Microsoft Graph PowerShell SDK (`Connect-MgGraph -Scopes ...`, least-privilege scopes); the older AzureAD and MSOnline modules are retired. Exchange Online: `ExchangeOnlineManagement`. Azure: `Az` modules.
 
 ## 6. Gotchas
 
-- 5.1 vs. 7: default encodings differ (5.1 often writes UTF-16 with `>` and ANSI with some cmdlets), `&&`/`||`, ternary and `??` operators exist only in 7, some Windows-only modules need compatibility in 7.
+- 5.1 vs. 7: default encodings differ (5.1 writes UTF-16LE with `>`/Out-File, ANSI with Set-Content, ASCII with Export-Csv; `-Encoding utf8` in 5.1 adds a BOM), `&&`/`||`, ternary and `??` operators exist only in 7, some Windows-only modules need compatibility in 7.
 - Comparison operators are `-eq`, `-ne`, `-gt`, `-like`, `-match` (case-insensitive by default; `-ceq` for case-sensitive); `$null` on the left (`$null -eq $x`).
 - Arrays: `@()` to force an array, `+=` on arrays is slow in loops (use `[System.Collections.Generic.List[object]]` or collect loop output).
 - Quoting: single quotes are literal, double quotes expand `$var` and `$(expr)`.

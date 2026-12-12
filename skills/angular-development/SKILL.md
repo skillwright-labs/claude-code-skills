@@ -7,7 +7,7 @@ description: Build and debug modern Angular apps, covering standalone components
 
 ## 1. Context
 
-Angular version (`ng version`; recent releases default to standalone components and recommend signals; zoneless change detection became stable in v20), NgModule vs. standalone codebase, state approach (signals, NgRx/SignalStore, services with RxJS), SSR, and testing setup. Match the project's existing patterns; use `ng update` for upgrades one major version at a time with the official update guide.
+Angular version (`ng version`; recent releases default to standalone components and recommend signals; zoneless change detection became stable in v20.2 as `provideZonelessChangeDetection()`, and new projects are zoneless by default from v21), NgModule vs. standalone codebase, state approach (signals, NgRx/SignalStore, services with RxJS), SSR, and testing setup. Match the project's existing patterns; use `ng update` for upgrades one major version at a time with the official update guide.
 
 ## 2. Standalone component with signals
 
@@ -40,7 +40,7 @@ export class ItemListComponent {
     this.items().filter(i => i.name.toLowerCase().includes(this.query().toLowerCase())).slice(0, this.max()));
 }
 ```
-Signals: read by calling (`count()`), write with `set`/`update`; `computed` for derived state; `effect` only for side effects (logging, syncing to storage), not for setting other signals. `@for` requires `track`.
+Signals: read by calling (`count()`), write with `set`/`update`; `computed` for derived state; `effect` only for side effects (logging, syncing to storage), not for setting other signals. `@for` requires `track`. Two-way binding: `value = model(0)` in the child and `[(value)]="rating"` in the parent; `linkedSignal` for derived state that can be reset or overridden.
 
 ## 3. Services, DI and HTTP
 
@@ -56,7 +56,7 @@ Standalone routes with `loadComponent`/`loadChildren` for lazy loading, function
 
 ## 6. Forms
 
-Reactive forms with typed `FormGroup`/`FormControl` (`nonNullable` where appropriate), built-in and custom validators, cross-field validators on the group, error messages tied to controls, `updateOn: 'blur'` where useful, and disabled submit while pending. (Signal-based forms are emerging in newer versions: check status before using.)
+Reactive forms with typed `FormGroup`/`FormControl` (`nonNullable` where appropriate), built-in and custom validators, cross-field validators on the group, error messages tied to controls, `updateOn: 'blur'` where useful, and disabled submit while pending. (Signal Forms, `@angular/forms/signals`, shipped as experimental in v21: check status before using.)
 
 ## 7. Performance and change detection
 
@@ -64,7 +64,7 @@ Reactive forms with typed `FormGroup`/`FormControl` (`nonNullable` where appropr
 
 ## 8. Testing
 
-Jasmine/Karma or Jest/Vitest depending on version and setup (newer CLI versions support Vitest), `TestBed` with standalone imports, `HttpTestingController` for HTTP, component harnesses for Angular Material, Playwright or Cypress for end-to-end.
+Vitest is the default runner for new CLI projects from v21 (Karma and the experimental Jest builder are deprecated; keep the existing runner in older projects), `TestBed` with standalone imports, `HttpTestingController` for HTTP, component harnesses for Angular Material, Playwright or Cypress for end-to-end.
 
 ## 9. Migrations
 

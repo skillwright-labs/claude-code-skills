@@ -7,7 +7,7 @@ description: Plan, write and grow an email newsletter or email marketing program
 
 ## Ground rules
 
-Permission-based only: no bought or scraped lists, no adding people without consent, an easy one-click unsubscribe, a physical mailing address in commercial email, honest subject lines, and disclosure of sponsored content and affiliate links. Follow anti-spam and privacy laws for the audience (US CAN-SPAM, EU/UK GDPR and PECR, Canada's CASL, Australia's Spam Act) and the platform's rules.
+Permission-based only: no bought or scraped lists, no adding people without consent, a working unsubscribe honoured within 10 business days (CAN-SPAM; Gmail/Yahoo bulk senders also need RFC 8058 one-click unsubscribe processed within 2 days), a physical mailing address in commercial email (a registered PO box or commercial mail-receiving agency box qualifies under CAN-SPAM), honest subject lines, and disclosure of sponsored content and affiliate links. Follow anti-spam and privacy laws for the audience (US CAN-SPAM, EU/UK GDPR and PECR, Canada's CASL, Australia's Spam Act) and the platform's rules.
 
 ## 1. Strategy
 
@@ -37,7 +37,7 @@ Tags/segments by interest, signup source, engagement and purchase history; autom
 
 ## 6. Deliverability
 
-- Authenticate the sending domain: **SPF, DKIM and DMARC** (Gmail and Yahoo bulk-sender requirements since 2024 also require one-click unsubscribe and low spam complaint rates, under 0.3% and ideally under 0.1%; Microsoft added similar rules in 2025).
+- Authenticate the sending domain: **SPF, DKIM and DMARC** (Gmail and Yahoo bulk-sender requirements since 2024 also require one-click unsubscribe and low spam complaint rates, under 0.3% and ideally under 0.1%; Outlook.com/Hotmail consumer mailboxes require SPF, DKIM and DMARC, at least p=none and aligned, for senders above 5,000/day since May 2025). Example DMARC record: `_dmarc` TXT `v=DMARC1; p=none; rua=mailto:dmarc@yourdomain.com`; use the sending platform's own SPF/DKIM records.
 - Send from a custom domain, keep a consistent sending schedule, warm up new domains gradually, remove hard bounces and long-term inactives, avoid spammy formatting and link shorteners, and monitor Google Postmaster Tools.
 
 ## 7. Metrics

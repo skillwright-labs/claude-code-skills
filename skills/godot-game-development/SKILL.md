@@ -20,7 +20,7 @@ extends CharacterBody2D
 
 @export var speed: float = 220.0
 @export var jump_velocity: float = -420.0
-var gravity: float = ProjectSettings.get_setting("physics/2d/default_gravity")
+var gravity: float = ProjectSettings.get_setting("physics/2d/default_gravity")  # 4.3+ templates use get_gravity()
 
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
@@ -46,8 +46,10 @@ Collision **layers** (what I am) and **masks** (what I detect) set per body/area
 
 ```gdscript
 signal health_changed(new_value: int)
+var health: int = 100
+
 func take_damage(amount: int) -> void:
-	health = max(health - amount, 0)
+	health = maxi(health - amount, 0)
 	health_changed.emit(health)
 ```
 Connect in the editor or in code (`player.health_changed.connect(hud.update_health)`). Prefer signals over polling and over deep `get_node("../../..")` paths.
@@ -62,7 +64,7 @@ Custom `Resource` classes (`class_name ItemData extends Resource` with `@export`
 
 ## 8. Performance and export
 
-Profile with the built-in profiler and monitors; object pooling for many bullets, `VisibleOnScreenNotifier` to pause off-screen work, avoid per-frame `get_node` lookups (cache with `@onready`), use TileMapLayer for tile levels. Export: install export templates matching the editor version, configure presets (Windows, macOS with signing/notarization, Linux, Web with appropriate threading/headers for the host, Android with SDK and keystore, iOS via Xcode on a Mac).
+Profile with the built-in profiler and monitors; object pooling for many bullets, `VisibleOnScreenNotifier2D/3D` to pause off-screen work, avoid per-frame `get_node` lookups (cache with `@onready`), use TileMapLayer for tile levels (4.3+; TileMap is deprecated). Export: install export templates matching the editor version, configure presets (Windows, macOS with signing/notarization, Linux, Web (Thread Support off, the default since 4.3, avoids needing COOP/COEP headers; C# projects can't export to Web in Godot 4), Android with SDK and keystore, iOS via Xcode on a Mac).
 
 ## Output
 
