@@ -32,7 +32,7 @@ sealed interface ItemsUiState {
     data class Success(val items: List<Item>) : ItemsUiState
 }
 ```
-State hoisting (stateless composables taking state and callbacks), `remember`/`rememberSaveable` for local UI state, keys in lazy lists, `derivedStateOf` for expensive derived values, side effects with `LaunchedEffect`/`DisposableEffect` keyed correctly. Unstable parameters cause extra recompositions: prefer immutable data classes and stable collections (strong skipping mode reduces this concern in recent Compose compiler versions).
+Dependencies: `hiltViewModel()` comes from `androidx.hilt:hilt-lifecycle-viewmodel-compose` in Hilt 1.3+ (the `hilt-navigation-compose` location is deprecated); `collectAsStateWithLifecycle` needs `lifecycle-runtime-compose`; Hilt needs its Gradle plugin and KSP. State hoisting (stateless composables taking state and callbacks), `remember`/`rememberSaveable` for local UI state, keys in lazy lists, `derivedStateOf` for expensive derived values, side effects with `LaunchedEffect`/`DisposableEffect` keyed correctly. Unstable parameters cause extra recompositions: prefer immutable data classes and stable collections (strong skipping mode reduces this concern in recent Compose compiler versions).
 
 ## 3. ViewModel, coroutines and Flow
 
@@ -51,6 +51,8 @@ class ItemsViewModel @Inject constructor(private val repo: ItemsRepository) : Vi
                 ItemsUiState.Success(repo.getItems())
             } catch (e: IOException) {
                 ItemsUiState.Error("Couldn't load items. Check your connection.")
+            } catch (e: HttpException) {          // Retrofit: non-2xx responses
+                ItemsUiState.Error("Server error (${e.code()}).")
             }
         }
     }
@@ -65,7 +67,7 @@ Retrofit + OkHttp (or Ktor client) with kotlinx.serialization/Moshi; Room for st
 
 ## 5. Navigation, DI, background work
 
-Navigation Compose with type-safe routes (serializable route classes in recent versions), Hilt for DI (`@HiltAndroidApp`, `@AndroidEntryPoint`, modules with `@Provides`/`@Binds`), WorkManager for deferrable guaranteed work (sync, uploads) with constraints; foreground services only for user-visible ongoing tasks with the required foreground service type declared.
+Navigation 3 for new Compose apps (you own the back stack; verify it's stable for your setup) or Navigation Compose 2.8+ with `@Serializable` routes in existing projects, Hilt for DI (`@HiltAndroidApp`, `@AndroidEntryPoint`, modules with `@Provides`/`@Binds`), WorkManager for deferrable guaranteed work (sync, uploads) with constraints; foreground services only for user-visible ongoing tasks with the required foreground service type declared.
 
 ## 6. Permissions and privacy
 
@@ -73,11 +75,11 @@ Request runtime permissions in context with a rationale (`rememberLauncherForAct
 
 ## 7. Quality
 
-Accessibility (content descriptions, touch targets ≥ 48dp, TalkBack testing, sufficient contrast), edge-to-edge layouts with insets (enforced when targeting recent SDKs), dark theme and Material 3. Testing: JUnit + coroutine test (`runTest`), Turbine for flows, Compose UI tests (`createComposeRule`), Robolectric or instrumented tests. Performance: Baseline Profiles, R8 minification, Android Studio profilers, avoid work on the main thread (StrictMode in debug).
+Accessibility (content descriptions, touch targets ≥ 48dp, TalkBack testing, sufficient contrast), edge-to-edge layouts with insets (enforced when targeting SDK 35; from SDK 36 the opt-out is no longer honoured), dark theme and Material 3. Testing: JUnit + coroutine test (`runTest`), Turbine for flows, Compose UI tests (`createComposeRule`), Robolectric or instrumented tests. Performance: Baseline Profiles, R8 minification, Android Studio profilers, avoid work on the main thread (StrictMode in debug).
 
 ## 8. Release
 
-App Bundles (AAB) are required for new Play apps; Play App Signing with an upload key (back it up; never commit keystores); `targetSdk` must meet Google Play's annual requirement (check the current deadline); versionCode increments; Data safety form and privacy policy matching real data collection (including SDKs); staged rollouts and pre-launch reports; closed testing requirements for new personal developer accounts (check current rules).
+App Bundles (AAB) are required for new Play apps; Play App Signing with an upload key (back it up; never commit keystores); `targetSdk` must meet Google Play's annual requirement (API 36 for new apps and updates from Aug 31, 2026; verify the current deadline); versionCode increments; Data safety form and privacy policy matching real data collection (including SDKs); staged rollouts and pre-launch reports; closed testing for new personal developer accounts (12 opted-in testers for 14 continuous days before production access; verify current rules).
 
 ## Output
 

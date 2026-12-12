@@ -7,7 +7,7 @@ description: Help with Blender for 3D modelling, texturing, rendering and animat
 
 ## 1. Context
 
-Blender version (4.x moved some menus and nodes vs. 3.x; EEVEE was rewritten as "EEVEE Next" in 4.2), goal (render, game asset, 3D print, animation), hardware (GPU for Cycles), and a description or screenshot of the problem. Give menu paths and shortcuts for the stated version; shortcuts assume the default keymap.
+Blender version (ask which: 5.x is current and renamed or moved more UI; 4.x moved some menus and nodes vs. 3.x; EEVEE was rewritten as "EEVEE Next" in 4.2), goal (render, game asset, 3D print, animation), hardware (GPU for Cycles), and a description or screenshot of the problem. Give menu paths and shortcuts for the stated version; shortcuts assume the default keymap.
 
 ## 2. Essentials
 
@@ -15,7 +15,7 @@ Viewport: middle mouse orbit, Shift+MMB pan, scroll zoom, numpad for views (` ke
 
 ## 3. Modelling
 
-Block out with primitives, then refine; keep topology mostly quads for subdivision and deformation; add support loops or bevel/crease edges to control Subdivision Surface sharpness. Useful modifiers: Mirror (with clipping), Subdivision Surface, Bevel, Solidify, Array, Boolean (clean up afterwards), Weighted Normal. Shade Auto Smooth (4.1+ as a modifier/"Shade Auto Smooth" operator) for hard-surface shading.
+Block out with primitives, then refine; keep topology mostly quads for subdivision and deformation; add support loops or bevel/crease edges to control Subdivision Surface sharpness. Useful modifiers: Mirror (with clipping), Subdivision Surface, Bevel, Solidify, Array, Boolean (clean up afterwards), Weighted Normal. 4.1 removed the mesh Auto Smooth setting: use Object → Shade Auto Smooth (adds a Smooth by Angle modifier) or Shade Smooth by Angle for hard-surface shading.
 
 ## 4. Common fixes
 
@@ -40,7 +40,7 @@ Keyframes (I), Timeline/Dope Sheet/Graph Editor for timing and easing, armatures
 ## 8. Export
 
 - **Game engines** (glTF 2.0 for Godot/web, FBX for Unity/Unreal): apply transforms, check scale (metres), triangulate if needed, bake materials to textures, name objects clearly, check forward/up axes.
-- **3D printing**: manifold (watertight) mesh, real-world units, minimum wall thickness for the printer/material, use the 3D-Print Toolbox add-on to check, export STL/3MF/OBJ.
+- **3D printing**: manifold (watertight) mesh, real-world units, minimum wall thickness for the printer/material, use the 3D-Print Toolbox (an extension from 4.2: Edit → Preferences → Get Extensions) to check, export STL or OBJ (built in; 3MF needs an extension).
 
 ## 9. Python and geometry nodes
 

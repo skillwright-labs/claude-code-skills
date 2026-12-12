@@ -7,7 +7,7 @@ description: Help build games and interactive projects in Unreal Engine 5 with B
 
 ## 1. Context
 
-Engine version (UE 5.x; APIs and defaults shift between minor versions), Blueprint-only or C++ project, template used, target platforms, single-player or multiplayer, and the exact error from the Output Log, Message Log or compiler. Respect licensing: Unreal's EULA royalty terms and Fab/Marketplace asset licences (check current terms).
+Engine version (UE 5.x; APIs and defaults shift between minor versions), Blueprint-only or C++ project, template used, target platforms, single-player or multiplayer, and the exact error from the Output Log, Message Log or compiler. Respect licensing: Unreal's EULA royalty terms and Fab asset licences (the Unreal Marketplace closed in 2024) (check current terms).
 
 ## 2. Gameplay framework
 
@@ -66,7 +66,7 @@ void UHealthComponent::ApplyDamage(float Amount)
     OnHealthChanged.Broadcast(Health);
 }
 ```
-`UPROPERTY` on UObject pointers so the garbage collector tracks them (`TObjectPtr<>` for member pointers in UE5); Live Coding for small changes, full rebuild (close the editor) after header/reflection changes; regenerate project files if the IDE loses track.
+Replace `MYGAME_API` with your module's API macro. For multiplayer, replicate health: `SetIsReplicatedByDefault(true)` in the constructor, `UPROPERTY(ReplicatedUsing=OnRep_Health)`, register it in `GetLifetimeReplicatedProps` with `DOREPLIFETIME` (`#include "Net/UnrealNetwork.h"`), and broadcast the delegate from `OnRep_Health` too. `UPROPERTY` on UObject pointers so the garbage collector tracks them (`TObjectPtr<>` for member pointers in UE5); Live Coding for small changes, full rebuild (close the editor) after header/reflection changes; regenerate project files if the IDE loses track.
 
 ## 4. Blueprint hygiene
 
@@ -74,7 +74,7 @@ Functions and macros instead of spaghetti, comments and reroute nodes, avoid hea
 
 ## 5. Input, collision, UI
 
-**Enhanced Input**: Input Actions + Input Mapping Contexts added to the local player subsystem (the default in UE5 templates). Collision: object channels/presets, "Block" vs. "Overlap" (both sides must agree for overlaps to fire, and "Generate Overlap Events" must be on), line/sphere traces on trace channels for hits and interaction. UMG widgets created by the controller/HUD, bound via events rather than per-frame bindings.
+**Enhanced Input**: Input Actions + Input Mapping Contexts added to the local player subsystem (the default in UE5 templates). Collision: object channels/presets, "Block" vs. "Overlap" (an overlap fires when neither side Ignores the other and at least one responds Overlap; both components need "Generate Overlap Events" on), line/sphere traces on trace channels for hits and interaction. UMG widgets created by the controller/HUD, bound via events rather than per-frame bindings.
 
 ## 6. Rendering and performance
 
