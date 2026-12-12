@@ -32,7 +32,7 @@ Keep a calm, simple voice; include pauses marked like "[pause 10 seconds]"; open
 
 ## 5. Quick stress techniques
 
-Longer exhales (e.g. inhale 4, exhale 6–8) to calm the body, physiological sigh (two inhales through the nose, long exhale), box breathing (4-4-4-4), grounding with 5-4-3-2-1 senses, and a "STOP" pause (Stop, Take a breath, Observe, Proceed). Avoid breath holds or hyperventilation-style techniques for people with heart or respiratory conditions, pregnancy, or panic disorder without guidance.
+Longer exhales (e.g. inhale 4, exhale 6–8) to calm the body, physiological sigh (a full inhale through the nose, a short second top-up inhale, then a long slow exhale through the mouth), box breathing (4-4-4-4, which includes breath holds), grounding with 5-4-3-2-1 senses, and a "STOP" pause (Stop, Take a breath, Observe, Proceed). Avoid breath holds or hyperventilation-style techniques for people with heart or respiratory conditions, pregnancy, epilepsy (hyperventilation can trigger seizures), or panic disorder without guidance.
 
 ## 6. Building a habit
 

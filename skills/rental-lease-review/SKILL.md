@@ -16,12 +16,12 @@ Location (country, state/province, city), property type, the lease text (redact 
 ## 2. Read the lease in this order
 
 1. **Parties and property**: all adult occupants named? correct unit, parking, storage included?
-2. **Term and renewal**: fixed term vs. periodic (month-to-month); automatic renewal clauses; notice required to leave or renew and how it must be given (writing, email, portal).
+2. **Term and renewal**: fixed term vs. periodic (month-to-month; in England, since 1 May 2026 most private tenancies are periodic under the Renters' Rights Act 2025, Section 21 no-fault evictions are abolished and rent rises follow the statutory once-a-year process: check gov.uk); automatic renewal clauses; notice required to leave or renew and how it must be given (writing, email, portal).
 3. **Rent**: amount, due date, grace period, accepted payment methods, late fees (many places limit amount or require reasonableness), returned payment fees, rent increase rules (notice periods, rent control/stabilization where applicable).
 4. **Deposit**: amount (some places cap it, e.g. a number of months' rent), where it's held, interest where required, conditions for deductions (normal wear and tear is usually not deductible), and the deadline for return after move-out.
 5. **Fees**: application, admin, pet fees/pet rent, amenity, cleaning, key replacement, and any "non-refundable" deposit (some places prohibit these); some jurisdictions ban certain fees.
 6. **Repairs and maintenance**: who fixes what, how to request repairs (in writing), response times, landlord's habitability obligations (usually cannot be waived), tenant responsibility for damage they cause, appliance and pest control responsibilities.
-7. **Entry**: notice the landlord must give (often 24–48 hours except emergencies, varies), permitted reasons.
+7. **Entry**: notice varies: many places require 24 hours or "reasonable" notice, some set no statutory rule (so the lease terms matter more); permitted reasons.
 8. **Use and occupancy**: guests limits, subletting/assignment (consent requirements), business use, smoking, alterations (painting, shelves), satellite dishes.
 9. **Pets**: allowed animals, fees, liability; assistance animals usually have separate legal protections.
 10. **Utilities and services**: who pays which, how shared utilities are split, internet.
@@ -31,7 +31,7 @@ Location (country, state/province, city), property type, the lease text (redact 
 
 ## 3. Red flags and possibly unenforceable clauses
 
-Waivers of the landlord's repair duties or of the tenant's legal rights, clauses allowing entry without notice, automatic forfeiture of the whole deposit, fees that exceed legal limits, "tenant pays all repairs" regardless of cause, confession of judgment or waiver of notice before eviction, very short or one-sided renewal notice periods, and blank spaces left unfilled. A clause being unenforceable locally doesn't stop it causing disputes: ask for removal in writing.
+Waivers of the landlord's repair duties or of the tenant's legal rights, clauses allowing entry without notice, automatic forfeiture of the whole deposit, fees that exceed legal limits, "tenant pays all repairs" regardless of cause, confession of judgment or waiver of notice before eviction, very short or one-sided renewal notice periods, joint and several liability between roommates (each can owe the full rent), one-sided attorney-fee or jury-waiver clauses, unprotected deposits (England: protection scheme within 30 days, capped at 5 weeks' rent; most fees banned by the Tenant Fees Act 2019), and blank spaces left unfilled. When you can't confirm a local rule, say so and point to the state's or country's official tenant guide. A clause being unenforceable locally doesn't stop it causing disputes: ask for removal in writing.
 
 ## 4. Before signing and at move-in
 

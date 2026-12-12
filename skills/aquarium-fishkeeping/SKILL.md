@@ -16,7 +16,7 @@ Larger tanks are more stable and forgiving (beginners often do better with 75+ L
 ## 3. The nitrogen cycle
 
 Fish waste and food produce ammonia (toxic) → bacteria convert it to nitrite (toxic) → other bacteria convert nitrite to nitrate (less toxic, removed with water changes). A new tank needs to **cycle** before fully stocking:
-- **Fishless cycling**: add an ammonia source (pure ammonia or fish food) to ~2 ppm, test regularly; the tank is cycled when it processes 2 ppm ammonia to 0 ammonia and 0 nitrite within 24 hours, with nitrates appearing. Usually 3–8 weeks; bottled bacteria and filter media from an established tank can speed it up.
+- **Fishless cycling**: add an ammonia source (pure ammonia or fish food) to ~2 ppm, test regularly; the tank is cycled when it processes 2 ppm ammonia to 0 ammonia and 0 nitrite within 24 hours, with nitrates appearing. Use pure ammonia with no surfactants or scent; after the cycle completes, do a large water change before adding fish. If the cycle stalls, check pH (it stalls below about 6.5; restore KH) and keep ammonia at or below 2–4 ppm. Usually 3–8 weeks; bottled bacteria and filter media from an established tank can speed it up.
 - **Fish-in cycling** (if fish are already there): very light stocking and feeding, daily testing, water changes to keep ammonia and nitrite low.
 
 ## 4. Water parameters
@@ -44,7 +44,7 @@ Feed small amounts once or twice daily that are eaten within ~2 minutes (overfee
 | Algae on surfaces | Too much light or nutrients; adjust photoperiod (6–8 h), add plants, clean regularly |
 | Fish gasping at surface | Low oxygen or ammonia/nitrite: test immediately, water change, increase surface agitation |
 | Sudden deaths | Test water; check temperature, recent additions, chemicals (sprays, soaps) |
-| White spots | Ich: raise temperature gradually if species tolerate it and treat per medication instructions |
+| White spots | Ich: raise temperature gradually if species tolerate it (not for coldwater fish like goldfish), increase aeration, and treat per medication instructions |
 | Fin rot, fungus | Often water quality; improve conditions, treat if needed |
 
 Use medications exactly as directed; many harm invertebrates and plants; remove carbon from filters during treatment. Consult an aquatic veterinarian for valuable or persistently sick fish.

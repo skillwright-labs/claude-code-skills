@@ -19,7 +19,7 @@ Yarn weights (Craft Yarn Council 0–7): lace, fingering, sport, DK, worsted/ara
 
 ## 3. Reading patterns
 
-Common knitting abbreviations: k (knit), p (purl), k2tog (right-leaning decrease), ssk (left-leaning decrease), yo (yarn over), m1/m1L/m1R (make one), sl (slip), pm/sm (place/slip marker), RS/WS (right/wrong side), rep (repeat), `*…*` and `[…]` repeats. **Crochet terms differ between US and UK**: US single crochet (sc) = UK double crochet (dc); US double crochet (dc) = UK treble (tr); US half double (hdc) = UK half treble (htr). Check which the pattern uses. Read the whole pattern, note sizes (often listed like 32 (36, 40) in.), circle your size's numbers.
+Common knitting abbreviations: k (knit), p (purl), k2tog (right-leaning decrease), ssk (left-leaning decrease), yo (yarn over), m1/m1L/m1R (make one), sl (slip), pm/sm (place/slip marker), RS/WS (right/wrong side), rep (repeat), `*…*` and `[…]` repeats. **Crochet terms differ between US and UK**: US single crochet (sc) = UK double crochet (dc); US double crochet (dc) = UK treble (tr); US half double (hdc) = UK half treble (htr); US treble (tr) = UK double treble (dtr); UK "miss" = US "skip"; UK "tension" = gauge. Check which the pattern uses. Read the whole pattern, note sizes (often listed like 32 (36, 40) in.), circle your size's numbers.
 
 ## 4. Gauge
 
@@ -44,7 +44,7 @@ Match weight and gauge first, then fibre properties (drape, elasticity, care); c
 
 ## 8. Finishing
 
-Weave in ends along the same colour and direction, block according to fibre (wet block wool, steam with care for acrylics, pin lace to open), seam with mattress stitch (knitting) or whipstitch/slip stitch (crochet), and add edgings.
+Weave in ends along the same colour and direction, block according to fibre (wet block wool, acrylic can be lightly steamed but heat permanently relaxes ("kills") it, so test on the swatch, pin lace to open), seam with mattress stitch (knitting) or whipstitch/slip stitch (crochet), and add edgings.
 
 ## 9. Writing simple patterns
 
