@@ -46,7 +46,7 @@ Table, Board (by Status), Calendar/Timeline (by date), List, Gallery, Chart. Eac
 
 ## 7. Notion API
 
-Create an integration (internal token) and **share the relevant pages/databases with it** via the page's ••• → Connections (otherwise the API returns not found). Use the official SDK (`@notionhq/client` for JS, community clients for Python); databases are queried via data sources in newer API versions, (API version 2025-09-03+: `POST /v1/data_sources/{id}/query`, SDK v5 `notion.dataSources.query`), so check the version you target. Respect rate limits (~3 requests/second average; on 429 back off using `Retry-After`), paginate with `has_more`/`next_cursor` → `start_cursor` (max `page_size` 100), keep tokens in environment variables.
+Create an integration (internal token) and **share the relevant pages/databases with it** via the page's ••• → Connections (otherwise the API returns not found). Use the official SDK (`@notionhq/client` for JS, community clients for Python); databases are queried via data sources in newer API versions (2025-09-03+: `POST /v1/data_sources/{id}/query`, SDK v5 `notion.dataSources.query`), so check the version you target. Respect rate limits (~3 requests/second average; on 429 back off using `Retry-After`), paginate with `has_more`/`next_cursor` → `start_cursor` (max `page_size` 100), keep tokens in environment variables.
 
 If a Notion connector/MCP server is available, create the databases and views directly; otherwise give click-by-click steps.
 
