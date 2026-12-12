@@ -1221,6 +1221,42 @@
       ],
       "description": "Newsletters: list growth, welcome sequences, subject lines, deliverability, metrics, monetization.",
       "category": "marketing"
+    },
+    {
+      "name": "android-kotlin-development",
+      "source": "./skills/android-kotlin-development",
+      "skills": [
+        "."
+      ],
+      "description": "Android + Kotlin + Compose: state, ViewModel/Flow, Room, Hilt, WorkManager, Play release.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "unreal-engine-development",
+      "source": "./skills/unreal-engine-development",
+      "skills": [
+        "."
+      ],
+      "description": "Unreal Engine 5: gameplay framework, Blueprints and C++, Enhanced Input, replication, packaging.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "blender-3d",
+      "source": "./skills/blender-3d",
+      "skills": [
+        "."
+      ],
+      "description": "Blender: modelling, UVs, materials, Cycles/EEVEE, animation, export for games and printing.",
+      "category": "design"
+    },
+    {
+      "name": "parenting-support",
+      "source": "./skills/parenting-support",
+      "skills": [
+        "."
+      ],
+      "description": "Evidence-informed parenting help from toddlers to teens, with clear professional-referral signs.",
+      "category": "lifestyle"
     }
   ]
 }

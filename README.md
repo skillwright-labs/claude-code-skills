@@ -89,6 +89,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [angular-development](skills/angular-development) | Angular: signals, new control flow, RxJS hygiene, migrations |
 | [godot-game-development](skills/godot-game-development) | Godot 4: CharacterBody movement, collisions, signals, export |
 | [powershell-scripting](skills/powershell-scripting) | PowerShell: -WhatIf scripts, error handling, 5.1 vs 7 gotchas |
+| [android-kotlin-development](skills/android-kotlin-development) | Android Kotlin/Compose: StateFlow, Room, Hilt, Play Store release |
+| [unreal-engine-development](skills/unreal-engine-development) | Unreal 5: Blueprints vs C++, Enhanced Input, collision, replication |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -168,6 +170,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [home-buying-guide](skills/home-buying-guide) | Home buying: affordability, mortgages, offers, inspection, closing |
 | [retirement-planning-basics](skills/retirement-planning-basics) | Retirement basics: targets, accounts by country, projections (education only) |
 | [better-sleep](skills/better-sleep) | Sleep diary, routines, CBT-I techniques, when to see a doctor |
+| [blender-3d](skills/blender-3d) | Blender: modelling fixes, materials, render noise, export |
+| [parenting-support](skills/parenting-support) | Tantrums, routines, screens, teens; when to involve a professional |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
