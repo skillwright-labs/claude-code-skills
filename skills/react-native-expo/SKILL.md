@@ -12,7 +12,8 @@ Expo SDK version (`package.json` → `expo`), React Native version, Expo Router 
 ## 2. Project basics
 
 - New project: `npx create-expo-app@latest`. Run with `npx expo start`.
-- **Expo Go** works only with the modules bundled in it. As soon as you need a library with custom native code or a config plugin, use a **development build** (`npx expo run:ios`/`run:android` locally, or `eas build --profile development`).
+- **Expo Go** works only with the modules bundled in it. As soon as you need a library with custom native code or a config plugin, use a **development build** (`npx expo install expo-dev-client`, then `npx expo run:ios`/`run:android` locally, or `eas build --profile development`).
+- The store version of Expo Go runs only the latest SDK; older projects need a development build or an upgrade. Recent SDKs use the New Architecture, so check libraries for compatibility.
 - Configure the app in `app.json`/`app.config.ts` (name, bundle identifier/package, icons, splash, permissions with usage descriptions). With Continuous Native Generation, `ios/` and `android/` are generated (`npx expo prebuild`); change native settings through config plugins rather than hand-editing generated folders.
 
 ## 3. Navigation (Expo Router)
@@ -24,7 +25,7 @@ File-based routes in `app/`: `app/index.tsx`, `app/(tabs)/_layout.tsx` for tabs,
 - Core components: `View`, `Text` (all text must be inside `<Text>`), `Pressable`, `TextInput`, `Image` (or `expo-image` for caching), `ScrollView` for short content, `FlatList`/`FlashList` for long lists.
 - Styling with `StyleSheet.create` or a utility library (NativeWind); Flexbox defaults to `flexDirection: 'column'`.
 - Safe areas with `react-native-safe-area-context`; keyboard handling with `KeyboardAvoidingView` or a keyboard library; respect platform differences (`Platform.OS`).
-- Accessibility: `accessibilityLabel`, `accessibilityRole`, touch targets ≥ 44pt, Dynamic Type/font scaling.
+- Accessibility: `accessibilityLabel`, `accessibilityRole`, touch targets ≥ 44pt (iOS) / 48dp (Android), Dynamic Type/font scaling.
 
 ## 5. Data and state
 
@@ -32,13 +33,13 @@ TanStack Query for server data; Zustand/Context for app state; `expo-secure-stor
 
 ## 6. Native features
 
-Use Expo SDK modules first (camera, location, notifications, file system, haptics, image picker). Request permissions at the moment of use with a clear reason. **Push notifications** need `expo-notifications`, a development build or production build, a physical device, and credentials (APNs/FCM) configured through EAS.
+Use Expo SDK modules first (camera, location, notifications, file system, haptics, image picker). Request permissions at the moment of use with a clear reason. **Push notifications** need `expo-notifications`, a development or production build (Expo Go on Android no longer supports push), a physical device for iOS (Android emulators with Google Play services work), the EAS `projectId` for `getExpoPushTokenAsync`, and APNs/FCM V1 credentials configured through EAS.
 
 ## 7. Ship with EAS
 
 - `npm i -g eas-cli`, `eas login`, `eas build:configure`.
 - `eas build --platform ios|android --profile production`, then `eas submit` to App Store Connect / Google Play. App store developer accounts are required (Apple annual fee, Google one-time fee).
-- **OTA updates** (`eas update`) can ship JavaScript and asset changes without store review; native changes require a new build. Keep `runtimeVersion` policy consistent so updates only reach compatible builds, and follow store rules about not changing the app's core purpose via updates.
+- **OTA updates** (`npx expo install expo-updates`, `eas update:configure`, then `eas update --channel production --message "..."`) can ship JavaScript and asset changes without store review; native changes require a new build. Keep `runtimeVersion` policy consistent so updates only reach compatible builds, and follow store rules about not changing the app's core purpose via updates.
 - Check EAS free-tier limits for builds and updates; local builds (`eas build --local` or `npx expo run`) are an alternative.
 
 ## 8. Performance and debugging

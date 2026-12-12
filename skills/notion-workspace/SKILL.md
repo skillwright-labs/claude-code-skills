@@ -19,10 +19,10 @@ Who uses it, what they need to find or decide, what gets created repeatedly (tas
 
 Examples:
 ```
-if(prop("Status") == "Done", "✅", if(prop("Due") < now(), "⚠️ Overdue", ""))
-dateBetween(prop("Due"), now(), "days")
+if(prop("Status") == "Done", "✅", if(!empty(prop("Due")) and prop("Due") < today(), "⚠️ Overdue", ""))
+dateBetween(prop("Due"), today(), "days")   /* days until due; negative = overdue */
 prop("Tasks").filter(current.prop("Status") != "Done").length()
-round(prop("Done tasks") / prop("Total tasks") * 100) + "%"
+if(prop("Total tasks") == 0, "0%", format(round(prop("Done tasks") / prop("Total tasks") * 100)) + "%")
 ```
 Formulas 2.0 supports lists, `map`/`filter` over relations with `current`, `let`/`lets`, and multi-line formulas. Check property names exactly (case and spaces matter).
 
@@ -34,7 +34,7 @@ Table, Board (by Status), Calendar/Timeline (by date), List, Gallery, Chart. Eac
 
 - **Database templates** pre-fill properties and page structure (meeting notes with agenda, a project brief); set a default template and recurring templates for repeating tasks.
 - **Buttons** to add pages with preset properties or edit properties in bulk.
-- **Database automations** (trigger on property change or page added → edit property, add page, notify, send webhook/Slack); availability of some actions depends on the plan.
+- **Database automations** (trigger on property change or page added → edit property, add page, notify, send webhook/Slack); webhook, Slack and mail actions need a paid plan; recurring (scheduled) triggers also exist.
 
 ## 6. Common systems
 
@@ -46,7 +46,9 @@ Table, Board (by Status), Calendar/Timeline (by date), List, Gallery, Chart. Eac
 
 ## 7. Notion API
 
-Create an integration (internal token) and **share the relevant pages/databases with it** (otherwise the API returns not found). Use the official SDK (`@notionhq/client` for JS, community clients for Python); databases are queried via data sources in newer API versions, so check the API version you target in the docs. Respect rate limits (~3 requests/second average), paginate with `start_cursor`, keep tokens in environment variables.
+Create an integration (internal token) and **share the relevant pages/databases with it** via the page's ••• → Connections (otherwise the API returns not found). Use the official SDK (`@notionhq/client` for JS, community clients for Python); databases are queried via data sources in newer API versions, (API version 2025-09-03+: `POST /v1/data_sources/{id}/query`, SDK v5 `notion.dataSources.query`), so check the version you target. Respect rate limits (~3 requests/second average; on 429 back off using `Retry-After`), paginate with `has_more`/`next_cursor` → `start_cursor` (max `page_size` 100), keep tokens in environment variables.
+
+If a Notion connector/MCP server is available, create the databases and views directly; otherwise give click-by-click steps.
 
 ## Output
 

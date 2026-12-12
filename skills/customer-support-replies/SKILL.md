@@ -9,6 +9,7 @@ description: Write clear, empathetic customer support replies and build support 
 
 - Use the company's real policies; never invent refunds, discounts, timelines or promises the user hasn't confirmed they can offer. Mark them `[CONFIRM: policy]`.
 - Don't ask customers to send passwords or full card numbers; follow the company's identity-verification process.
+- Statutory consumer rights (e.g. EU/UK refund and cancellation rights) and data access/deletion requests override company policy; flag them `[CONFIRM: legal]`.
 - Personal data stays out of public replies; move account-specific issues to a private channel.
 
 ## 1. Read the ticket properly
@@ -30,7 +31,7 @@ Stay calm and specific; acknowledge the impact ("you've lost two days of work, a
 
 ## 4. Saying no
 
-Explain the reason briefly and honestly, offer what you *can* do (alternative, workaround, partial option, escalation path), and avoid hiding behind "policy" without explaining it. Example: "We can't refund after 60 days because the licence has been used for the full trial period, but I've extended your access by a month so you can finish the migration."
+Explain the reason briefly and honestly, offer what you *can* do (alternative, workaround, partial option, escalation path), and avoid hiding behind "policy" without explaining it. Example: "We can't refund after [CONFIRM: refund window] because [reason], but I can [CONFIRM: alternative, e.g. extend your access by a month] so you can finish the migration."
 
 ## 5. Bugs and troubleshooting
 
@@ -44,7 +45,7 @@ Ask for exactly what's needed (steps, device/browser/version, screenshots, error
 
 ## 7. Macros and help-center articles
 
-Macros: a template with personalization slots (`{name}`, `{specific issue}`) and a note on when *not* to use it. Help articles: task-based title ("How to export your invoices"), short intro, numbered steps with screenshots, troubleshooting section, last-updated date. Write articles for the top repeated questions first.
+Macros: a template with personalization slots (`{name}`, `{specific issue}`, adapted to the helpdesk's own placeholder syntax) and a note on when *not* to use it. Help articles: task-based title ("How to export your invoices"), short intro, numbered steps with screenshots, troubleshooting section, last-updated date. Write articles for the top repeated questions first.
 
 ## Output
 
