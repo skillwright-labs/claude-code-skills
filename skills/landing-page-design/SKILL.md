@@ -13,7 +13,7 @@ No fake testimonials, logos, user counts, ratings, scarcity or countdown timers.
 
 ## 1. Intake
 
-Offer and price, who it's for (and who it's not for), the one action, the top 3 objections, what they're switching from, real proof available (numbers, quotes with permission, logos), brand colors/fonts, and where it will be built.
+Offer and price, who it's for (and who it's not for), the one action, the top 3 objections, where sign-ups or orders go (email provider embed, Formspree, Netlify Forms, or their own API), what they're switching from, real proof available (numbers, quotes with permission, logos), brand colors/fonts, and where it will be built.
 
 ## 2. Structure (adjust to the offer)
 
@@ -35,10 +35,10 @@ Repeat the CTA after major sections on long pages.
 
 ## 4. Design and build
 
-- Strong visual hierarchy: one primary button style, generous spacing, max ~2 fonts, readable 16–18 px body text, contrast ≥ 4.5:1.
-- Mobile first: most traffic is often mobile; tap targets ≥ 44 px, no horizontal scroll, sticky CTA optional.
-- Speed: compress images (WebP/AVIF), lazy-load below the fold, minimal scripts. Aim for good Core Web Vitals.
-- Forms: as few fields as possible, labeled inputs, clear errors, a privacy note near the email field; honor consent laws (e.g. GDPR consent for EU visitors).
+- Strong visual hierarchy: one primary button style, generous spacing, max ~2 fonts, readable 16–18 px body text, contrast ≥ 4.5:1 for body text and 3:1 for large text and UI components.
+- Mobile first: most traffic is often mobile; tap targets ≥ 44×44 CSS px (WCAG AA minimum is 24×24), no horizontal scroll, sticky CTA optional.
+- Speed: compress images (WebP/AVIF), lazy-load below the fold, minimal scripts. Aim for good Core Web Vitals: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1. Never lazy-load the hero image; give it `fetchpriority="high"`.
+- Forms: as few fields as possible, labeled inputs, clear errors, a privacy note near the email field; honor consent laws. For EU visitors: cookie consent before any non-essential cookies (analytics such as GA4 included), a privacy-policy link, and no pre-ticked marketing opt-ins.
 - SEO basics: title tag, meta description, one H1, alt text, Open Graph image.
 - Analytics: track the conversion event (GA4, Plausible or the platform's analytics) and use UTM parameters for traffic sources.
 
@@ -48,4 +48,4 @@ Change one big thing at a time (headline, offer, hero visual, CTA) and A/B test 
 
 ## Output
 
-Deliver: the page outline with full copy per section, then the build (single HTML file with Tailwind via CDN, or components in the user's stack), then a checklist of what the user must supply (real images, proof, links).
+Deliver: the page outline with full copy per section, then the build (a single HTML file using the Tailwind Play CDN for prototypes only, with compiled CSS for production; or components in the user's stack), then a checklist of what the user must supply (real images, proof, links).

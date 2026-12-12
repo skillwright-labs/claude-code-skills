@@ -7,7 +7,7 @@ description: Design, configure and troubleshoot networks, covering IP subnetting
 
 ## Safety rules for live networks
 
-- Never suggest pasting changes into production without a **backout plan** and a maintenance window. For remote devices, use a safety net: Cisco `reload in 10` (cancel with `reload cancel`), Junos `commit confirmed 10`.
+- Never suggest pasting changes into production without a **backout plan** and a maintenance window. For remote devices, use a safety net: Cisco `reload in 10` (cancel with `reload cancel`), Junos `commit confirmed 10` (then a plain `commit` before the timer expires). Don't `write memory` until the change is confirmed good, since saving defeats `reload in`. NX-OS has no `reload in` (use `configure replace ... commit-timeout`); Arista EOS has `configure session` with `commit timer`.
 - Before changing ACLs or routing on the path you're connected through, check you won't cut off your own access.
 - Show the full config diff; ask the user to confirm the device model and OS version, since syntax varies.
 - Never ask for or echo real passwords, SNMP communities or keys; use placeholders.
@@ -25,8 +25,8 @@ Always show the work: network address, mask (dotted and /prefix), usable host ra
 ## Routing
 
 - Static routes for small or stub networks; a default route to the ISP.
-- OSPF: area 0 backbone, matching hello/dead timers, area, MTU and authentication for adjacency; `passive-interface` on user-facing interfaces.
-- BGP basics: eBGP to ISPs, filter what you advertise (prefix lists) so you never leak routes, and set max-prefix limits. Recommend RPKI/route filtering best practices (MANRS) for internet edges.
+- OSPF: area 0 backbone. Adjacency needs matching area ID, subnet/mask, hello/dead timers, authentication and stub-area flags, matching MTU (a mismatch leaves neighbors stuck in EXSTART/EXCHANGE), unique router IDs and compatible network types; `passive-interface` on user-facing interfaces.
+- BGP basics: eBGP to ISPs, filter what you advertise (prefix lists) so you never leak routes, and set max-prefix limits. For internet edges recommend MANRS practices: inbound and outbound prefix filters, RPKI route-origin validation, anti-spoofing (BCP 38 / uRPF), and up-to-date IRR and PeeringDB contact data.
 - Troubleshoot with `show ip route`, `show ip ospf neighbor`, `show ip bgp summary` (or vendor equivalents).
 
 ## Security and services

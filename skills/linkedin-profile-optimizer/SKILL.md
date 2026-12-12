@@ -15,6 +15,8 @@ description: Rewrite and optimize a LinkedIn profile for recruiters, clients or 
 
 Current profile text (or a resume), target (job title, industry, clients), location/remote preference, 3–5 proudest results, what makes them different, and whether their current employer must not see that they're job hunting.
 
+If the job search is confidential, first turn off *Settings → Visibility → Share profile updates with your network* so edits don't notify their contacts (including coworkers).
+
 ## 2. Headline (most important line for search and first impressions)
 
 Up to 220 characters. Formula: **target role / what you do + for whom + proof or specialty**. Use the words recruiters search for.
@@ -26,7 +28,7 @@ Offer 3 variants (keyword-heavy, outcome-led, personality-led).
 
 - First 2–3 lines show before "see more": lead with who you help and the result.
 - Then 3–5 specific accomplishments (with numbers the user supplied), how you work, and what you're looking for or how to contact you.
-- First person, short paragraphs, plain language. ~200–350 words is plenty.
+- First person, short paragraphs, plain language. ~200–350 words is plenty (limit: 2,600 characters; each role description: 2,000).
 - Include target keywords naturally (no keyword stuffing lists).
 
 ## 4. Experience
@@ -35,10 +37,10 @@ For each recent role: one line of context (company, team, scope), then 3–5 bul
 
 ## 5. Skills, Featured and the rest
 
-- Skills: list up to the allowed number, putting the 3–5 most relevant to the target at the top (pin them). Match wording used in target job postings.
+- Skills: up to 100. Choose up to 5 **Top skills** in the About section, and link relevant skills to each role. Match wording used in target job postings. 
 - Featured: best project, article, portfolio, talk, or case study.
 - Custom profile URL (linkedin.com/in/firstname-lastname).
-- Photo: recent, face clearly visible, plain background, good light. Banner: simple, relevant (field, city skyline, or a one-line value statement).
+- Photo (at least 400×400 px): recent, face clearly visible, plain background, good light. Banner (1584×396 px): simple, relevant (field, city skyline, or a one-line value statement).
 - Recommendations: suggest 2–3 people and draft a polite request that reminds them of a specific project, not the recommendation text itself.
 - "Open to work": recruiters-only if employed (LinkedIn tries to hide it from your own company's recruiters but can't guarantee it).
 

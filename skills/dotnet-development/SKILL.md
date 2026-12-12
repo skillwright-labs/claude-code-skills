@@ -7,13 +7,15 @@ description: Build, debug and modernize C# and .NET applications, including ASP.
 
 ## First, check the project
 
-- Target framework in the `.csproj` (`<TargetFramework>net8.0</TargetFramework>` etc.) and the installed SDKs (`dotnet --list-sdks`); a `global.json` may pin the SDK. Prefer the current LTS release for new projects and check Microsoft's support policy before recommending a version.
+- Target framework in the `.csproj` (e.g. `<TargetFramework>net10.0</TargetFramework>`) and the installed SDKs (`dotnet --list-sdks`); a `global.json` may pin the SDK. Prefer the current LTS release for new projects and check Microsoft's support policy before recommending a version.
 - `<Nullable>enable</Nullable>` and `<ImplicitUsings>`: respect them; don't silence nullable warnings with `!` without a reason.
 - Follow the solution's existing structure (layers, naming, test projects). Use `dotnet build`, `dotnet test`, `dotnet run` from the solution folder.
 
 ## ASP.NET Core
 
 ```csharp
+// using Microsoft.EntityFrameworkCore;  (package: Npgsql.EntityFrameworkCore.PostgreSQL)
+// AppDb, IOrderService and OrderService are placeholders for the project's own types.
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<AppDb>(o => o.UseNpgsql(builder.Configuration.GetConnectionString("Db")));
 builder.Services.AddScoped<IOrderService, OrderService>();
@@ -45,7 +47,7 @@ app.Run();
 - N+1 queries: `Include`/`ThenInclude` or project with `Select` into DTOs. Log SQL in development to check.
 - Use `AsNoTracking()` for read-only queries.
 - A `DbContext` is not thread-safe: don't share one across parallel tasks.
-- Raw SQL: `FromSql($"... {param}")` (interpolated, parameterized). Never concatenate user input into SQL strings.
+- Raw SQL: `FromSql($"... {param}")` (EF Core 7+; `FromSqlInterpolated` in EF Core 6 and earlier), which is interpolated and parameterized. Never concatenate user input into SQL strings.
 
 ## Common errors
 
@@ -61,7 +63,7 @@ xUnit (or the project's framework), FluentAssertions only if already used, NSubs
 
 ## Upgrading from .NET Framework
 
-Inventory dependencies first (which NuGet packages have modern versions), use the official upgrade tooling and guides, migrate class libraries before the app, replace `System.Web`-dependent code, and keep the app running at each step. Explain to the user that WebForms and WCF server need replacement technologies, not just a retarget.
+Inventory dependencies first (which NuGet packages have modern versions), use Microsoft's current modernization tooling (GitHub Copilot app modernization for .NET, the successor to the deprecated .NET Upgrade Assistant) and the official migration guides, migrate class libraries before the app, replace `System.Web`-dependent code, and keep the app running at each step. Explain to the user that WebForms needs a rewrite (e.g. Razor Pages or Blazor) and WCF services need porting to CoreWCF or moving to gRPC/REST, not just a retarget.
 
 ## Done means
 
