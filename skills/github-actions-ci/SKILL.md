@@ -32,7 +32,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node: [20, 22]
+        node: [22, 24]
     steps:
       - uses: actions/checkout@<full-commit-sha>   # vX.Y.Z: pin third-party and ideally all actions to SHAs
       - uses: actions/setup-node@<full-commit-sha>
@@ -41,7 +41,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run lint
-      - run: npm test -- --reporter=junit --outputFile=reports/junit.xml
+      - run: npm test -- --reporter=junit --outputFile=reports/junit.xml   # Vitest flags; for Jest use jest-junit
       - uses: actions/upload-artifact@<full-commit-sha>
         if: failure()
         with:
@@ -62,7 +62,7 @@ Replace `<full-commit-sha>` with the SHA of the release you choose (tools like D
 
 ## 4. Speed
 
-Dependency caching (`setup-*` actions' `cache:` or `actions/cache` keyed on lockfiles), `concurrency` cancellation, path filters (`paths:`/`paths-ignore:`) to skip irrelevant runs, splitting jobs to run in parallel, matrix only where needed, larger runners for heavy builds, Docker layer caching (`docker/build-push-action` with `cache-from/cache-to: type=gha`), and test sharding.
+Dependency caching (`setup-*` actions' `cache:` or `actions/cache` keyed on lockfiles), `concurrency` cancellation, path filters (`paths:`/`paths-ignore:`) to skip irrelevant runs (if that workflow's check is required, a skipped workflow leaves the PR pending forever: filter at job level instead, e.g. with a changes-detection job, so the required job still reports), splitting jobs to run in parallel, matrix only where needed, larger runners for heavy builds, Docker layer caching (`docker/build-push-action` with `cache-from/cache-to: type=gha`), and test sharding.
 
 ## 5. Reuse
 
@@ -76,9 +76,9 @@ Separate deploy jobs gated by `needs`, `environment:` with protection rules (req
 
 - Works locally, fails in CI: missing env vars/secrets, different OS/case-sensitive paths, timezone/locale, no TTY, lockfile out of sync (`npm ci` fails).
 - `Resource not accessible by integration` (403): insufficient `GITHUB_TOKEN` permissions.
-- Workflow doesn't trigger: YAML syntax, wrong branch filters, workflow file not on the default branch (for `schedule`/`workflow_dispatch`), events created by `GITHUB_TOKEN` don't trigger new workflow runs (by design).
+- Workflow doesn't trigger: YAML syntax, wrong branch filters, workflow file not on the default branch (for `schedule`/`workflow_dispatch`), events created by `GITHUB_TOKEN` don't trigger new workflow runs (by design), except `workflow_dispatch`/`repository_dispatch`; use a GitHub App token or PAT when a chain is needed.
 - Scheduled workflows are disabled after 60 days of repo inactivity in public repos, and may run late at busy times.
-- Cache misses: key doesn't match, cache evicted (size limits), branch scoping (caches from the default branch are shared; feature-branch caches are not shared with others).
+- Cache misses: key doesn't match, cache evicted (size limits), branch scoping (a run can restore caches from its own branch, the PR base branch and the default branch, not from sibling or child branches).
 - Flaky tests: retries hide problems; quarantine and fix.
 Validate locally with `actionlint`; test workflows with `act` where practical.
 

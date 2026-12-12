@@ -13,7 +13,7 @@ What's monitored (services, hosts, Kubernetes, databases), current setup (Promet
 
 - **Counter**: only increases (resets on restart): requests, errors, bytes. Name with `_total` (`http_requests_total`). Always query with `rate()`/`increase()`.
 - **Gauge**: goes up and down: memory, queue depth, temperature.
-- **Histogram**: bucketed observations (`_bucket`, `_sum`, `_count`) for latency; aggregatable across instances; native histograms are available in recent versions.
+- **Histogram**: bucketed observations (`_bucket`, `_sum`, `_count`) for latency; aggregatable across instances; native histograms are available in recent versions (enable them in the scrape config, verify the setting for your version; queries drop `le`: `histogram_quantile(0.95, sum by (service) (rate(http_request_duration_seconds[5m])))`).
 - **Summary**: client-side quantiles; not aggregatable across instances (prefer histograms).
 Units in names (`_seconds`, `_bytes`), base units, snake_case.
 
@@ -64,7 +64,28 @@ groups:
           summary: "{{ $labels.service }} 5xx ratio above 5%"
           runbook_url: https://example.com/runbooks/high-error-rate
 ```
-Alertmanager routes by labels, groups related alerts, inhibits lower-severity alerts during bigger incidents, and supports silences. SLO-based multi-window, multi-burn-rate alerts (e.g. fast burn over 1h/5m, slow burn over 6h/30m) reduce noise compared with static thresholds.
+Alertmanager routes by labels, groups related alerts, inhibits lower-severity alerts during bigger incidents, and supports silences. SLO-based multi-window, multi-burn-rate alerts (SRE workbook: page on 1h/5m at 14.4× and 6h/30m at 6× burn; ticket on 1d/2h at 3× and 3d/6h at 1×) reduce noise compared with static thresholds.
+
+Alertmanager routing example:
+```yaml
+route:
+  receiver: slack-default
+  group_by: [alertname, service]
+  group_wait: 30s
+  group_interval: 5m
+  repeat_interval: 4h
+  routes:
+    - matchers: ['severity="page"']
+      receiver: pagerduty
+receivers:
+  - name: slack-default
+    slack_configs:
+      - api_url_file: /etc/alertmanager/slack_url
+        channel: '#alerts'
+  - name: pagerduty
+    pagerduty_configs:
+      - routing_key_file: /etc/alertmanager/pd_key
+```
 
 ## 7. Grafana dashboards
 
