@@ -12,23 +12,20 @@ Spark version (3.x vs. 4.x; Spark 4 enables ANSI SQL mode by default, so invalid
 ## 2. Basics
 
 ```python
-from pyspark.sql import SparkSession, functions as F, Window
+from pyspark.sql import SparkSession, functions as F
 
 spark = SparkSession.builder.appName("orders").getOrCreate()
 
 orders = (
     spark.read.parquet("s3://lake/orders/")
-    .where(F.col("order_date") >= "2026-01-01")          # filter early (partition pruning)
+    .where(F.col("order_date") >= "2026-01-01")          # filter early (partition pruning if order_date is a partition column, else Parquet pushdown)
     .select("order_id", "customer_id", "amount", "order_date")
 )
 customers = spark.read.parquet("s3://lake/customers/").select("customer_id", "region")
 
-w = Window.partitionBy("customer_id").orderBy(F.col("order_date").desc())
-
 result = (
     orders.join(F.broadcast(customers), "customer_id", "left")   # small dimension → broadcast
-    .withColumn("rn", F.row_number().over(w))
-    .groupBy("region", F.date_trunc("month", "order_date").alias("month"))
+    .groupBy("region", F.trunc("order_date", "month").alias("month"))
     .agg(F.sum("amount").alias("revenue"), F.countDistinct("customer_id").alias("customers"))
 )
 
@@ -41,7 +38,7 @@ Transformations are lazy; actions (`count`, `collect`, `write`, `show`) trigger 
 - **Prefer built-in functions** (`pyspark.sql.functions`) over Python UDFs (which serialize rows to Python); when Python is needed, use pandas UDFs (Arrow-based, vectorized).
 - **Joins**: broadcast small tables (under the broadcast threshold or with `F.broadcast`), filter and select columns before joining, join on matching types.
 - **Shuffles** are expensive: minimize wide transformations; tune `spark.sql.shuffle.partitions` (AQE can coalesce partitions automatically when enabled, the default in Spark 3.2+).
-- **Skew**: one task much slower than others in a stage; AQE skew join handling, salting hot keys, or splitting hot keys out.
+- **Skew**: one task much slower than others in a stage; AQE skew join handling, salting hot keys (add a random suffix 0..N-1 to the key on the large side, replicate the small side across the same N values, join on key + salt), or splitting hot keys out.
 - **Caching**: `cache()`/`persist()` only DataFrames reused multiple times, and `unpersist()` after.
 - **Files**: columnar formats (Parquet, Delta, Iceberg), partition by low-cardinality columns used in filters (date), avoid too many small files (compact/`OPTIMIZE` in Delta, `coalesce`/`repartition` before writing sensibly).
 - Read the plan: `df.explain("formatted")` for scans with pushed filters, broadcast vs. sort-merge joins, exchanges (shuffles).
@@ -56,12 +53,12 @@ Sources (Kafka, files, Delta), checkpoints (required for exactly-once sinks; one
 
 ## 6. Debugging failures
 
-- **OutOfMemoryError (executor)**: skewed partitions, huge shuffles, too few partitions, oversized broadcast; increase partitions, fix skew, adjust executor memory/overhead.
+- **OutOfMemoryError (executor)**: skewed partitions, huge shuffles, too few partitions, oversized broadcast; increase partitions, fix skew, adjust `spark.executor.memory` and `spark.executor.memoryOverhead`.
 - **Driver OOM**: `collect()`, `toPandas()` on big data, broadcast of large tables, too many tasks' metadata.
 - **AnalysisException**: column names/case, ambiguous columns after joins (alias DataFrames), missing tables.
 - **Py4J / Python worker errors**: exceptions inside UDFs (check executor logs), version mismatches between driver and workers.
 - **Slow stage**: Spark UI → stage → task duration distribution (skew), shuffle read/write sizes, spill to disk.
-- Spark 4 ANSI mode errors (`CAST_INVALID_INPUT`, divide by zero): use `try_cast`/`try_divide` or fix data.
+- Spark 4 ANSI mode errors (`CAST_INVALID_INPUT`, divide by zero): use SQL `try_cast`/`try_divide` (Spark 3.2+; Python `F.try_divide` 3.5+, `Column.try_cast` 4.0+, else `F.expr("try_cast(x AS int)")`) or fix data.
 
 ## 7. When not to use Spark
 

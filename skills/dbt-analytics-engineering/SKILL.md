@@ -41,7 +41,7 @@ from source
 select o.order_id, o.customer_id, o.amount, o.order_status, o.ordered_at
 from {{ ref('stg_shop__orders') }} as o
 {% if is_incremental() %}
-where o.ordered_at > (select coalesce(max(ordered_at), '1900-01-01') from {{ this }})
+where o.ordered_at >= (select dateadd(day, -3, max(ordered_at)) from {{ this }})  -- 3-day lookback; unique_key dedupes; syntax varies by warehouse
 {% endif %}
 ```
 Casting syntax varies by warehouse (`::` vs. `cast(... as ...)`); prefer `cast` or cross-database macros for portability. Incremental models: choose the strategy the adapter supports (merge, delete+insert, insert_overwrite, microbatch), use a lookback window for late-arriving data, and plan full refreshes (`--full-refresh`).
@@ -56,12 +56,26 @@ models:
         data_tests: [unique, not_null]
       - name: customer_id
         data_tests:
-          - relationships: {to: ref('dim_customers'), field: customer_id}
+          - relationships: {arguments: {to: ref('dim_customers'), field: customer_id}}
       - name: order_status
         data_tests:
-          - accepted_values: {values: ['placed', 'shipped', 'completed', 'returned']}
+          - accepted_values: {arguments: {values: ['placed', 'shipped', 'completed', 'returned']}}
 ```
-(`data_tests:` is the newer key; older versions use `tests:`; `accepted_values` arguments moved under `arguments:` in recent versions: check your version's docs.) Unit tests (dbt 1.8+) for complex logic with mocked inputs; model contracts to enforce column types for downstream consumers; `severity: warn` for non-blocking checks; store test failures to debug.
+(`data_tests:` is the key since 1.8; older versions use `tests:`. Since 1.10, every generic test's arguments go under `arguments:`; older versions put them at the top level.) Unit tests (dbt 1.8+) for complex logic with mocked inputs; model contracts to enforce column types for downstream consumers; `severity: warn` for non-blocking checks; store test failures to debug.
+
+Unit test example (1.8+):
+```yaml
+unit_tests:
+  - name: fct_orders_lowercases_status
+    model: fct_orders
+    given:
+      - input: ref('stg_shop__orders')
+        rows:
+          - {order_id: '1', customer_id: 'c1', amount: 10.0, order_status: 'placed', ordered_at: '2026-01-01 10:00:00'}
+    expect:
+      rows:
+        - {order_id: '1', order_status: 'placed'}
+```
 
 ## 5. Macros and Jinja
 
@@ -69,11 +83,11 @@ Keep macros small and documented; use `dbt_utils` (e.g. `generate_surrogate_key`
 
 ## 6. Snapshots
 
-Type-2 slowly changing dimensions with `timestamp` (reliable `updated_at`) or `check` strategy; never rebuild snapshots casually (history is lost).
+Type-2 slowly changing dimensions with `timestamp` (reliable `updated_at`) or `check` strategy; never rebuild snapshots casually (history is lost). dbt 1.9+ defines snapshots in YAML (`snapshots:` with `config: strategy, unique_key, updated_at`) and supports `hard_deletes` (`ignore`, `invalidate`, `new_record`).
 
 ## 7. Environments and CI
 
-Profiles/targets per environment (dev schemas per developer); CI runs `dbt build --select state:modified+ --defer --state <prod-artifacts>` to build only changed models and their children; SQLFluff linting; production jobs with freshness checks and alerting; document with `dbt docs generate` (or dbt Cloud Explorer).
+Profiles/targets per environment (dev schemas per developer); CI runs `dbt build --select state:modified+ --defer --state <prod-artifacts>` to build only changed models and their children; SQLFluff linting; production jobs with freshness checks and alerting; document with `dbt docs generate` (or Catalog in dbt Cloud, formerly Explorer).
 
 ## 8. Performance and cost
 

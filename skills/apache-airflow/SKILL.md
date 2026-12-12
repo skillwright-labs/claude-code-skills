@@ -1,6 +1,6 @@
 ---
 name: apache-airflow
-description: Write, structure and debug Apache Airflow pipelines, covering Airflow 2.x and 3.x differences, DAG definition with the TaskFlow API, scheduling (cron, timetables, data-aware/asset scheduling), logical dates and data intervals, catchup and backfills, idempotent tasks, XComs and their limits, operators, sensors and deferrable operators, connections, variables and secrets backends, retries, SLAs/alerts and callbacks, dynamic task mapping, task groups, pools and concurrency, testing DAGs, deployment (Docker, Helm, managed services like MWAA, Cloud Composer, Astronomer), and common errors. Use when someone is writing or debugging an Airflow DAG, scheduling data pipelines, or upgrading Airflow.
+description: Write, structure and debug Apache Airflow pipelines, covering Airflow 2.x and 3.x differences, DAG definition with the TaskFlow API, scheduling (cron, timetables, data-aware/asset scheduling), logical dates and data intervals, catchup and backfills, idempotent tasks, XComs and their limits, operators, sensors and deferrable operators, connections, variables and secrets backends, retries, SLAs (Airflow 2) or Deadline Alerts (3.1+), alerts and callbacks, dynamic task mapping, task groups, pools and concurrency, testing DAGs, deployment (Docker, Helm, managed services like MWAA, Cloud Composer, Astronomer), and common errors. Use when someone is writing or debugging an Airflow DAG, scheduling data pipelines, or upgrading Airflow.
 ---
 
 # Apache Airflow
@@ -25,6 +25,8 @@ from airflow.sdk import dag, task   # Airflow 3; in Airflow 2: from airflow.deco
 def daily_sales():
     @task
     def extract(data_interval_start=None, data_interval_end=None) -> str:
+        if data_interval_start is None:   # asset-triggered or manual runs in Airflow 3 may have none
+            raise ValueError("needs a scheduled run with a data interval")
         # Query only this run's interval so reruns are idempotent
         path = f"s3://lake/sales/{data_interval_start:%Y-%m-%d}.parquet"
         ...
@@ -73,7 +75,7 @@ Import test: load the `DagBag` and assert no import errors; unit-test task funct
 - Tasks stuck queued: no workers or pool slots, executor misconfiguration, `max_active_runs` reached.
 - Zombie/killed tasks: memory limits (Kubernetes OOM), heartbeats.
 - Wrong dates: confusing logical date with run time; use `data_interval_start/end`.
-- Upgrade breakages (2 → 3): imports, removed `SubDagOperator`, context variable renames, direct DB access from tasks no longer allowed (use the Task SDK/API).
+- Upgrade breakages (2 → 3): imports, removed `SubDagOperator`, `schedule_interval`/`timetable` arguments removed (use `schedule=`), `catchup` now defaults to False, context variable renames, direct DB access from tasks no longer allowed (use the Task SDK/API).
 
 ## Output
 

@@ -62,11 +62,11 @@ try:
 finally:
     c.close()
 ```
-Commit **after** processing for at-least-once; make processing idempotent (dedupe by event ID, upserts) because duplicates happen on retries and rebalances. Keep processing time under `max.poll.interval.ms` or the consumer is kicked out (rebalance); use cooperative-sticky assignment and static membership (`group.instance.id`) to reduce rebalance disruption.
+Commit **after** processing for at-least-once (per-message synchronous commits are slow: commit every N messages, or asynchronously plus a synchronous commit on shutdown); make processing idempotent (dedupe by event ID, upserts) because duplicates happen on retries and rebalances. Keep processing time under `max.poll.interval.ms` or the consumer is kicked out (rebalance); reduce rebalance disruption with static membership (`group.instance.id`) and, on Kafka 4.x brokers with librdkafka ≥ 2.10, `group.protocol=consumer` (KIP-848 incremental server-side rebalances; ignores `partition.assignment.strategy`), otherwise `partition.assignment.strategy=cooperative-sticky`.
 
 ## 5. Ordering and semantics
 
-Ordering is per partition only. Retries with idempotence preserve ordering; without idempotence, `max.in.flight.requests.per.connection > 1` can reorder. Exactly-once requires transactions (producer `transactional.id`, consumers with `isolation.level=read_committed`) or idempotent sinks.
+Ordering is per partition only. Retries with idempotence preserve ordering; without idempotence, `max.in.flight.requests.per.connection > 1` can reorder. Exactly-once requires transactions or idempotent sinks: producer with `transactional.id`, `init_transactions()`, then per batch `begin_transaction()`, produce, `send_offsets_to_transaction(c.position(c.assignment()), c.consumer_group_metadata())`, `commit_transaction()` (abort on error); downstream consumers read with `isolation.level=read_committed` (librdkafka's default; Java defaults to read_uncommitted).
 
 ## 6. Schemas and evolution
 
