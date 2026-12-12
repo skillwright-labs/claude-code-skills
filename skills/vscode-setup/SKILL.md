@@ -28,7 +28,7 @@ User settings (all projects) vs. workspace settings (`.vscode/settings.json`, co
   "search.exclude": { "**/dist": true }
 }
 ```
-Per-language settings in `"[language]"` blocks resolve formatter conflicts ("There are multiple formatters…" prompt: set `editor.defaultFormatter`).
+Install the extension behind each formatter you name (e.g. Ruff for `charliermarsh.ruff`); for Python-only lint fixes, `"source.fixAll.ruff": "explicit"` inside the `[python]` block. Per-language settings in `"[language]"` blocks resolve formatter conflicts ("There are multiple formatters…" prompt: set `editor.defaultFormatter`).
 
 ## 3. Shortcuts worth learning (Windows/Linux; Mac uses Cmd)
 

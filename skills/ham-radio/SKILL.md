@@ -12,8 +12,8 @@ Country (licensing and band plans differ), license status, budget, goals (local 
 ## 2. Licensing
 
 You must hold a license to transmit on amateur bands (anyone can listen). Never transmit without one (except genuine emergencies where rules allow it).
-- **United States**: Technician (entry: VHF/UHF privileges and limited HF), General (most HF), Amateur Extra (all). Multiple-choice exams given by Volunteer Examiners (in person or online sessions); question pools are public and change on a published schedule; an FCC application fee applies to new licenses (check the current amount). No Morse code requirement.
-- **UK**: Foundation → Intermediate → Full (RSGB exams, online options). Canada: Basic (with Honours) and Advanced. Elsewhere: national regulators and societies (e.g. through IARU member societies).
+- **United States**: Technician (entry: VHF/UHF privileges and limited HF), General (most HF), Amateur Extra (all). Multiple-choice exams given by Volunteer Examiners (in person or online sessions); question pools are public and change on a published schedule; a $35 FCC application fee (since April 2022) applies to new licenses, renewals and vanity call signs; upgrades are free (check the current amount). No Morse code requirement.
+- **UK**: Foundation → Intermediate → Full (RSGB exams, online options; Ofcom's 2024 update raised power limits to 25 W, 100 W and 1 kW respectively). Canada: Basic (with Honours) and Advanced. Elsewhere: national regulators and societies (e.g. through IARU member societies).
 Study with the official question pool and free resources (HamStudy, ARRL/RSGB materials, YouTube courses), focusing on understanding rules, safety and basic electronics rather than memorizing alone.
 
 ## 3. First radio
@@ -41,7 +41,7 @@ Lower bands (160/80/40 m) work better at night, higher bands (20/15/10 m) during
 
 ## 8. Digital modes
 
-FT8/FT4 (WSJT-X: weak-signal contacts with little power and modest antennas; requires accurate computer clock), DMR/D-STAR/System Fusion (digital voice via repeaters; DMR needs a code plug and a registered DMR ID), APRS (position reporting), Winlink (email over radio, popular for emergency communications).
+FT8/FT4 (WSJT-X: weak-signal contacts with little power and modest antennas; computer clock must be within about 1 second of UTC: use NTP or a time-sync tool), DMR/D-STAR/System Fusion (digital voice via repeaters; DMR needs a code plug and a registered DMR ID), APRS (position reporting), Winlink (email over radio, popular for emergency communications).
 
 ## 9. Emergency communications
 

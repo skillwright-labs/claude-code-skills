@@ -17,7 +17,7 @@ Gyms offer intro sessions and belay lessons, then a belay check. Bouldering need
 
 ## 3. Grades
 
-Bouldering: V-scale (US, VB/V0 up) and Font (Europe, e.g. 6A). Routes: YDS (5.6–5.15d, with a/b/c/d above 5.10) and French (5a–9c). Grades vary between gyms and crags: use them as rough guides, not identity.
+Bouldering: V-scale (US, VB/V0 up) and Font (Europe, e.g. 6A). Routes: YDS (5.0–5.15d, with a/b/c/d from 5.10 up) and French (up to 9c). Grades vary between gyms and crags: use them as rough guides, not identity.
 
 ## 4. Technique (where beginners improve fastest)
 
@@ -35,15 +35,15 @@ Beginners improve most by climbing more varied terrain (volume and technique), 2
 
 ## 6. Safety systems (verify with instructors)
 
-- **Partner check** before every climb: harness buckled and doubled back if applicable, belay loop not twisted, tie-in knot correct (rewoven figure eight through both tie-in points, with tail), belay device and locking carabiner correctly loaded and locked, rope end knotted (stopper knot) on routes, enough rope length for the route.
-- Clear communication: "On belay?" "Belay on." "Climbing." "Climb on." Agree on commands for lowering ("Take," "Lower") and don't untie until you're on the ground.
+- **Partner check** before every climb: harness buckled and doubled back if applicable, belay loop not twisted, tie-in knot correct (rewoven figure eight through both tie-in points, with tail), belay device and locking carabiner correctly loaded and locked (check orientation, e.g. GriGri or ATC, with a test pull), rope end knotted (stopper knot) on routes, enough rope length for the route.
+- Clear communication: "On belay?" "Belay on." "Climbing." "Climb on." Agree on commands for lowering ("Take," "Lower") and don't untie until you're on the ground. Also "Falling!", "Rock!" (falling object) and "Watch me". Before leaving the ground, agree whether you'll be lowered or rappel from the top: miscommunication here is a leading cause of serious accidents.
 - Belay attentively: brake hand never leaves the rope; watch the climber.
 - Lead climbing: learn clipping (no back-clipping, no Z-clipping), keeping the rope in front of the leg, falling practice with an instructor, and dynamic belaying.
-- Bouldering: fall onto pads, land on feet and roll back, avoid landing on others; downclimb where possible.
+- Bouldering: fall onto pads, land on feet and roll back (don't catch yourself with straight arms), avoid landing on others; downclimb where possible.
 
 ## 7. Going outdoors
 
-Go with a guide, course or experienced mentor for the first trips: outdoor anchors, lowering, cleaning routes and rappelling are where serious accidents happen and need in-person instruction. Wear a helmet (rockfall and falls), check guidebooks and local access organizations for closures (e.g. bird nesting) and rules, park and camp legally, keep noise down, pack out trash and tape, use existing trails, brush chalk off holds, respect bolting ethics and fixed gear, and check weather (wet sandstone is fragile: don't climb it after rain).
+Go with a guide, course or experienced mentor for the first trips: outdoor anchors, lowering, cleaning routes and rappelling are where serious accidents happen and need in-person instruction. Wear a helmet (rockfall and falls), check guidebooks and local access organizations for closures (e.g. bird nesting) and rules, park and camp legally, keep noise down, pack out trash and tape, use existing trails, brush chalk off holds (some areas ban chalk or require colored chalk), respect bolting ethics and fixed gear, and check weather (wet sandstone is fragile: don't climb it after rain).
 
 ## 8. Common mistakes
 

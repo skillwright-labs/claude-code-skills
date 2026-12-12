@@ -34,8 +34,9 @@ Rule: **when in doubt, let it out** (ease the sheet until the sail luffs/flutter
 
 - Two sailboats on opposite tacks: **port tack gives way to starboard tack** (starboard tack = wind coming over the starboard side).
 - Same tack: windward boat keeps clear of leeward boat.
+- On port tack and can't tell which tack a boat to windward is on? Keep clear (Rule 12(a)(iii)).
 - Overtaking vessel keeps clear.
-- Power usually gives way to sail, **but** sailboats must keep clear of vessels restricted in ability to maneuver, constrained by draft, fishing vessels engaged in fishing, and must not impede large ships in narrow channels or traffic separation schemes. Big ships can't stop or turn quickly: stay well clear regardless of rules.
+- Power usually gives way to sail, **but** sailboats must keep clear of vessels not under command, restricted in ability to maneuver, or engaged in fishing, must avoid impeding vessels constrained by their draft (Rule 18), and must not impede large ships in narrow channels or traffic separation schemes. Big ships can't stop or turn quickly: stay well clear regardless of rules.
 - A sailboat motoring (engine on) is a power-driven vessel.
 - Act early and obviously; if in doubt, avoid collision.
 
@@ -49,7 +50,7 @@ Check marine forecasts before going (wind speed and gusts, direction, thundersto
 
 ## 10. Safety
 
-Wear a life jacket (required to carry on board in most places; wear it, especially in dinghies, cold water or rough conditions); tell someone your plan (float plan); carry VHF radio or phone in a waterproof case, sound signal, lights if out near dusk, bailer/pump, paddle, first aid. Cold water is dangerous even in summer air. Know man overboard procedures (shout, point and keep watching, throw flotation, press MOB on GPS, use a practiced recovery maneuver such as the quick-stop or figure-eight) and practice them. In dinghies, practice capsize recovery in safe conditions with supervision.
+Wear a life jacket (required to carry on board in most places; wear it, especially in dinghies, cold water or rough conditions); tell someone your plan (float plan); carry VHF radio or phone in a waterproof case, sound signal, lights if out near dusk, bailer/pump, paddle, first aid. Cold water is dangerous even in summer air: if you fall in, the first minute of cold water shock causes gasping, so keep your airway clear, float and get your breathing under control before swimming or climbing back aboard. Watch for overhead power lines when rigging, launching or trailering: mast contact can kill. In powered tenders or safety boats, wear the engine kill cord. Know man overboard procedures (shout, point and keep watching, throw flotation, press MOB on GPS, use a practiced recovery maneuver such as the quick-stop or figure-eight) and practice them. In dinghies, practice capsize recovery in safe conditions with supervision.
 
 ## 11. Docking and mooring
 
@@ -57,7 +58,7 @@ Approach slowly into the wind or current (they act as brakes), have fenders and 
 
 ## 12. Next steps
 
-Crew for others (club racing is a great way to learn), bareboat charter certification, coastal navigation (charts, tides, buoyage system: IALA A vs. B regions), and joining a club before buying a boat (ongoing costs: mooring, maintenance, insurance).
+Crew for others (club racing is a great way to learn), bareboat charter certification, coastal navigation (charts, tides, buoyage: IALA A = red marks to port entering harbor (Europe, Africa, most of Asia, Australia); IALA B = "red right returning" (the Americas, Japan, Korea, the Philippines)), and joining a club before buying a boat (ongoing costs: mooring, maintenance, insurance).
 
 ## Output
 
