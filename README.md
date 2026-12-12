@@ -114,6 +114,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [prometheus-grafana-monitoring](skills/prometheus-grafana-monitoring) | Prometheus/Grafana: PromQL, alerts, dashboards |
 | [mysql-database](skills/mysql-database) | MySQL: indexes, EXPLAIN, deadlocks, safe migrations |
 | [elasticsearch-search](skills/elasticsearch-search) | Elasticsearch: mappings, queries, relevance, vectors |
+| [snowflake-data-warehouse](skills/snowflake-data-warehouse) | Snowflake: costs, loading, tuning, RBAC |
+| [bigquery-analytics](skills/bigquery-analytics) | BigQuery: cheap queries, table design, errors |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -158,6 +160,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [email-newsletter-marketing](skills/email-newsletter-marketing) | Newsletters: growth, welcome sequence, deliverability, monetization |
 | [obsidian-notes](skills/obsidian-notes) | Obsidian: vault design, templates, queries, sync |
 | [agile-scrum-jira](skills/agile-scrum-jira) | Agile/Jira: stories, sprint plans, JQL, retros |
+| [power-bi-dax](skills/power-bi-dax) | Power BI/DAX: models, measures, wrong totals |
+| [excel-vba-macros](skills/excel-vba-macros) | Excel VBA: macros written and debugged safely |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |

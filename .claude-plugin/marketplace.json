@@ -1725,6 +1725,42 @@
       ],
       "description": "Elasticsearch/OpenSearch: mappings, analyzers, Query DSL, relevance tuning, autocomplete, vector search.",
       "category": "developer-tools"
+    },
+    {
+      "name": "power-bi-dax",
+      "source": "./skills/power-bi-dax",
+      "skills": [
+        "."
+      ],
+      "description": "Power BI: star schema, date table, DAX measures, filter vs row context, time intelligence, performance, RLS.",
+      "category": "data"
+    },
+    {
+      "name": "excel-vba-macros",
+      "source": "./skills/excel-vba-macros",
+      "skills": [
+        "."
+      ],
+      "description": "Excel VBA: safe, fast macros with arrays, error handling, events, common runtime errors, modern alternatives.",
+      "category": "productivity"
+    },
+    {
+      "name": "snowflake-data-warehouse",
+      "source": "./skills/snowflake-data-warehouse",
+      "skills": [
+        "."
+      ],
+      "description": "Snowflake: cost control, loading, VARIANT/FLATTEN, Query Profile tuning, Time Travel, streams/tasks, RBAC.",
+      "category": "data"
+    },
+    {
+      "name": "bigquery-analytics",
+      "source": "./skills/bigquery-analytics",
+      "skills": [
+        "."
+      ],
+      "description": "BigQuery: bytes-scanned cost control, partitioning/clustering, UNNEST/QUALIFY SQL, loading, security, errors.",
+      "category": "data"
     }
   ]
 }
