@@ -42,6 +42,7 @@ while IFS= read -r -d '' file; do
   if "$dry_run"; then
     log "would compress: $file"
   else
+    [[ -e "$file.gz" ]] && continue   # gzip exits 2 if the .gz exists
     gzip -k -- "$file"
   fi
   count=$((count + 1))
@@ -56,7 +57,7 @@ Quote every expansion: `"$var"`, `"$@"`, `"$(cmd)"`. Unquoted variables undergo 
 
 ## 4. `set -euo pipefail` caveats
 
-`-e` does not trigger inside conditions (`if`, `&&`, `||`), in functions called from conditions, or for commands in command substitutions in some contexts; `local var=$(cmd)` masks the exit code (declare first, then assign); `((count++))` returns non-zero when the result is 0 (use `count=$((count + 1))`); `-u` errors on unset variables (use `${VAR:-default}`); `pipefail` makes a pipeline fail if any part fails (`grep` with no matches returns 1: handle it with `|| true` deliberately). Explicit error checks are still wise for important steps.
+`-e` does not trigger inside conditions (`if`, `&&`, `||`), in functions called from conditions, or for commands in command substitutions in some contexts; `local var=$(cmd)` masks the exit code (declare first, then assign); `(( expr ))` returns non-zero when the expression evaluates to 0, e.g. `((count++))` when count is 0 (post-increment yields the old value), so use `count=$((count + 1))`; the exit status of a `< <(cmd)` producer is ignored even with `set -e`/`pipefail`; `-u` errors on unset variables (use `${VAR:-default}`); `pipefail` makes a pipeline fail if any part fails (`grep` with no matches returns 1: handle it with `|| true` deliberately). Explicit error checks are still wise for important steps.
 
 ## 5. Core constructs
 

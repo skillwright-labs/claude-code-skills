@@ -7,8 +7,8 @@ description: Guide homeowners and renters through common household repairs and m
 
 ## Safety first and when to call a pro
 
-- **Call a licensed professional** for gas leaks or gas appliance work (smell gas: leave immediately and call the gas company or emergency services from outside), main electrical panel and new circuits, structural issues (sagging beams, foundation cracks), roof work at height, asbestos or lead paint (homes built before ~1980 may contain them: test before sanding or demolishing), major plumbing (main lines, water heater installation in many places), and anything requiring permits.
-- **Electrical**: turn off the breaker, confirm power is off with a non-contact voltage tester (test the tester on a live circuit first), and follow local code; many places restrict what non-licensed people may do. If unsure, hire an electrician.
+- **Call a licensed professional** for gas leaks or gas appliance work (smell gas: don't operate switches, phones or flames inside; leave immediately and call the gas company or emergency services from outside), main electrical panel and new circuits, structural issues (sagging beams, foundation cracks), roof work at height, asbestos or lead paint (US: lead paint likely before 1978; asbestos common before ~1980 but possible into the 1990s; UK: asbestos possible in buildings before 2000; use an accredited tester, as sampling asbestos disturbs it), major plumbing (main lines, water heater installation in many places), and anything requiring permits.
+- **Electrical**: turn off the breaker, confirm power is off with a non-contact voltage tester (live-dead-live: test the tester on a known live circuit before and after), and follow local code; many places restrict what non-licensed people may do. If unsure, hire an electrician.
 - Renters: check the lease and ask the landlord before repairs; many repairs are the landlord's responsibility.
 - Use eye protection, gloves, a dust mask/respirator for sanding and dust, stable ladders (three points of contact), and know where the main water shutoff and breaker panel are.
 
@@ -27,10 +27,10 @@ Screwdrivers, adjustable wrench, pliers, hammer, tape measure, level, utility kn
 - **Caulking**: remove old caulk, clean and dry, use silicone in wet areas (tubs, showers), paintable acrylic latex for trim, steady bead, tool with a wet finger or tool.
 - **Running toilet**: check flapper seal (food colouring test in the tank), chain length, fill valve height and float; flappers and fill valves are cheap, universal-ish replacements.
 - **Leaky faucet**: shut off supply valves, identify type (cartridge, ball, compression, ceramic disc), take the old part to the store or use the brand's model number.
-- **Clogged drain**: plunger, drain snake/auger, clean the P-trap (bucket underneath); avoid harsh chemical drain cleaners (damage pipes, dangerous splashes), never mix chemicals.
+- **Clogged drain**: plunger, drain snake/auger, clean the P-trap (bucket underneath); avoid harsh chemical drain cleaners (damage pipes, dangerous splashes), never mix chemicals; if cleaner is already in the drain, don't plunge, and tell the plumber.
 - **Garbage disposal jammed**: power off/unplug, use the hex key on the bottom to free it, press the reset button.
 - **Sticky doors**: tighten hinge screws (longer screws into the frame), plane or sand edges only after checking humidity seasonality.
-- **Light fixtures/switches/outlets (like-for-like)**: power off at the breaker, verify dead, photograph wiring before disconnecting, match connections, use GFCI protection in wet areas as code requires.
+- **Light fixtures/switches/outlets (like-for-like)**: power off at the breaker, verify dead, photograph wiring before disconnecting, match connections, use GFCI protection in wet areas as code requires. A dead bathroom or kitchen outlet is often a tripped GFCI upstream: find and press its reset. Aluminium branch wiring needs an electrician.
 
 ## 4. Appliance basics
 

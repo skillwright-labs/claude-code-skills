@@ -24,7 +24,7 @@ DIY truck (cheapest, most labour; include fuel, mileage, insurance, help), labou
 
 ## 4. Choosing movers and avoiding scams
 
-Get written estimates after an in-home or video survey (binding or not-to-exceed estimates give more certainty than non-binding ones); verify licensing and complaints (US interstate movers need a USDOT number checkable in the FMCSA database; check state licensing for in-state moves; check reviews across multiple sites). Red flags: large upfront deposits, quotes far below others, no physical address, phone-only estimates for large moves, refusal to provide written estimates, and movers holding belongings "hostage" for extra payment. Understand valuation coverage (US basic released value coverage is minimal per pound; full value protection costs more) and consider third-party insurance for valuables.
+Get written estimates after an in-home or video survey (binding or not-to-exceed estimates give more certainty than non-binding ones); verify licensing and complaints (US interstate movers and brokers need a USDOT number and FMCSA MC operating authority: verify with FMCSA's Search Movers tool; check state licensing for in-state moves; check reviews across multiple sites). Red flags: large upfront deposits, quotes far below others, no physical address, phone-only estimates for large moves, refusal to provide written estimates, and movers holding belongings "hostage" for extra payment (on a US interstate non-binding estimate you only owe 110% at delivery, with the rest billed within 30 days; report to FMCSA at 1-888-368-7238 or the police). Understand valuation coverage (US interstate: Full Value Protection is the default; released value is $0.60/lb per article, free but must be chosen in writing) and consider third-party insurance for valuables.
 
 ## 5. Packing system
 
@@ -44,7 +44,7 @@ Plan cost of living and housing, job/tax implications, vehicle shipping or regis
 
 ## 9. Settling in
 
-Check for damage and file claims promptly (claim deadlines apply), change locks, find the breaker and water shutoff, update driver's license and vehicle registration within local deadlines, register to vote, set up healthcare providers, and explore the neighbourhood.
+Check for damage and file claims promptly (US interstate: in writing within 9 months of delivery; the mover must acknowledge within 30 days and resolve within 120), change locks, find the breaker and water shutoff, update driver's license and vehicle registration within local deadlines, register to vote, set up healthcare providers, and explore the neighbourhood.
 
 ## Output
 
