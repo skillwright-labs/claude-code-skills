@@ -1041,6 +1041,42 @@
       ],
       "description": "Reward-based dog training: puppies, core cues, common problems, when to call a pro.",
       "category": "lifestyle"
+    },
+    {
+      "name": "redis-caching",
+      "source": "./skills/redis-caching",
+      "skills": [
+        "."
+      ],
+      "description": "Redis/Valkey: cache-aside, TTL jitter, stampedes, data structures, rate limits, locks, eviction.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "workflow-automation-n8n-zapier",
+      "source": "./skills/workflow-automation-n8n-zapier",
+      "skills": [
+        "."
+      ],
+      "description": "n8n, Zapier and Make automations: webhooks, HTTP APIs, dedupe, error handling, costs.",
+      "category": "productivity"
+    },
+    {
+      "name": "screenwriting",
+      "source": "./skills/screenwriting",
+      "skills": [
+        "."
+      ],
+      "description": "Screenplays and pilots: loglines, structure, scenes, dialogue, format, rewrites, coverage.",
+      "category": "writing"
+    },
+    {
+      "name": "home-buying-guide",
+      "source": "./skills/home-buying-guide",
+      "skills": [
+        "."
+      ],
+      "description": "Buying a home: true monthly cost, pre-approval, loans, offers, inspections, closing, wire fraud.",
+      "category": "finance"
     }
   ]
 }

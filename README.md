@@ -77,6 +77,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [terraform-infrastructure](skills/terraform-infrastructure) | Terraform: remote state, for_each vs count, moved blocks, safe plan/apply |
 | [git-version-control](skills/git-version-control) | Git: undo cheat sheet, reflog rescue, conflicts, force-with-lease |
 | [postgresql-database](skills/postgresql-database) | PostgreSQL: read EXPLAIN, indexes, lock-safe migrations, pooling |
+| [redis-caching](skills/redis-caching) | Redis: cache-aside, stampede protection, rate limiting, eviction |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -115,6 +116,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [small-business-bookkeeping](skills/small-business-bookkeeping) | Bookkeeping: categorize, reconcile, month-end close, read your P&L |
 | [negotiation](skills/negotiation) | Salary, raise, rate and price negotiation plans and scripts |
 | [public-speaking](skills/public-speaking) | Speeches and talks: structure, scripts, rehearsal, nerves, Q&A |
+| [workflow-automation-n8n-zapier](skills/workflow-automation-n8n-zapier) | Automations in n8n/Zapier/Make: webhooks, APIs, dedupe, error paths |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -148,6 +150,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [meal-prep-planning](skills/meal-prep-planning) | Meal plans, grocery lists, batch-cooking schedule, food-safety rules |
 | [home-gardening](skills/home-gardening) | Garden plans, planting calendar, soil, least-toxic pest fixes |
 | [dog-training](skills/dog-training) | Puppy basics, recall, leash pulling, barking; humane methods |
+| [screenwriting](skills/screenwriting) | Screenplays and TV pilots: beat sheets, format, coverage-style notes |
+| [home-buying-guide](skills/home-buying-guide) | Home buying: affordability, mortgages, offers, inspection, closing |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 
