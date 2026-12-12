@@ -31,7 +31,7 @@ fn read_config(path: &str) -> Result<Config> {
     Ok(cfg)
 }
 ```
-Libraries: define error enums with `thiserror`; applications: `anyhow` for context-rich errors. Avoid `unwrap()`/`expect()` outside tests, prototypes, and true invariants (document why with `expect("...")`).
+Crates for this example: anyhow, toml, serde (features = ["derive"]), with `#[derive(serde::Deserialize)]` on `Config`. Libraries: define error enums with `thiserror`; applications: `anyhow` for context-rich errors. Avoid `unwrap()`/`expect()` outside tests, prototypes, and true invariants (document why with `expect("...")`).
 
 ## 4. Idioms
 
@@ -43,7 +43,7 @@ Iterators over index loops (`iter().filter().map().collect()`), `match`/`if let`
 
 ## 6. Tooling
 
-`cargo new`, `cargo add <crate>`, `cargo build --release`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt`, `cargo doc --open`, `cargo tree` for dependency issues, features to make optional dependencies, workspaces for multi-crate projects. Check crates' maintenance and licences; `cargo audit` for known vulnerabilities.
+`cargo new`, `cargo add <crate>`, `cargo build --release`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt`, `cargo doc --open`, `cargo tree` for dependency issues, features to make optional dependencies, workspaces for multi-crate projects. Check crates' maintenance and licences; `cargo audit` (install with `cargo install cargo-audit`) for known vulnerabilities.
 
 ## 7. Tests
 

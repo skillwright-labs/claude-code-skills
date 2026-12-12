@@ -44,13 +44,15 @@ mux.HandleFunc("GET /items/{id}", func(w http.ResponseWriter, r *http.Request) {
     json.NewEncoder(w).Encode(map[string]string{"id": id})
 })
 srv := &http.Server{Addr: ":8080", Handler: mux, ReadHeaderTimeout: 5 * time.Second}
-log.Fatal(srv.ListenAndServe())
+if err := srv.ListenAndServe(); err != nil && !errors.Is(err, http.ErrServerClosed) {
+    log.Fatal(err)
+}
 ```
-Method and path-parameter patterns need Go 1.22+. Set server timeouts; use `http.Client` with a `Timeout` (the default client has none); always close response bodies; graceful shutdown with `srv.Shutdown(ctx)` on signals. Databases: `database/sql` with a driver or `pgx`; use context-aware queries and parameter placeholders, never string-built SQL.
+Imports: encoding/json, errors, log, net/http, time. Method and path-parameter patterns need Go 1.22+. Set server timeouts; use `http.Client` with a `Timeout` (the default client has none); always close response bodies; graceful shutdown with `srv.Shutdown(ctx)` on signals. Databases: `database/sql` with a driver or `pgx`; use context-aware queries and parameter placeholders, never string-built SQL.
 
 ## 7. Testing
 
-Table-driven tests with `t.Run`, `t.Helper()`, `httptest` for handlers, `testing/fstest` and fakes behind interfaces, `go test ./... -race -cover`, benchmarks with `testing.B`, fuzzing with `go test -fuzz`. `go vet` and `staticcheck`/`golangci-lint` in CI.
+Table-driven tests with `t.Run`, `t.Helper()`, `httptest` for handlers, `testing/fstest` and fakes behind interfaces, `go test ./... -race -cover`, benchmarks with `testing.B`, fuzzing with `go test -fuzz=FuzzName` (one package at a time). `go vet` and `staticcheck`/`golangci-lint` in CI.
 
 ## 8. Performance and builds
 

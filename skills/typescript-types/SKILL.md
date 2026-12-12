@@ -31,13 +31,13 @@ Discriminated unions + exhaustive `switch` with `assertNever` make impossible st
 ## 4. Generics and utility types
 
 ```ts
-function groupBy<T, K extends PropertyKey>(items: T[], key: (item: T) => K): Record<K, T[]> {
-  const out = {} as Record<K, T[]>;
+function groupBy<T, K extends PropertyKey>(items: T[], key: (item: T) => K): Partial<Record<K, T[]>> {
+  const out: Partial<Record<K, T[]>> = {};
   for (const item of items) (out[key(item)] ??= []).push(item);
   return out;
 }
 ```
-Constrain generics (`extends`), let inference work (avoid explicit type arguments when unnecessary), and reach for utilities: `Partial`, `Required`, `Pick`, `Omit`, `Record`, `Readonly`, `ReturnType`, `Parameters`, `Awaited`, `NonNullable`, `Extract`/`Exclude`. Mapped types (`{ [K in keyof T]: ... }`) and conditional types (`T extends U ? X : Y`, `infer`) for library-level typing; keep application types simple.
+`Partial` because a key may have no items (a plain `Record` would claim every key exists). Modern runtimes also have the built-in `Object.groupBy` (ES2024 lib, TS 5.4+). Constrain generics (`extends`), let inference work (avoid explicit type arguments when unnecessary), and reach for utilities: `Partial`, `Required`, `Pick`, `Omit`, `Record`, `Readonly`, `ReturnType`, `Parameters`, `Awaited`, `NonNullable`, `Extract`/`Exclude`. Mapped types (`{ [K in keyof T]: ... }`) and conditional types (`T extends U ? X : Y`, `infer`) for library-level typing; keep application types simple.
 
 ## 5. `satisfies` and `as const`
 

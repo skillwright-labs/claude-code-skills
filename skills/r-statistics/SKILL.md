@@ -11,6 +11,7 @@ Research question and design (groups, repeated measures, observational vs. exper
 
 ## 2. Import and clean (tidyverse)
 
+The native pipe `|>` needs R ≥ 4.1; install janitor if missing; `check_model` plots need the `see` package.
 ```r
 library(tidyverse)
 df <- read_csv("data.csv") |>
@@ -28,14 +29,14 @@ Check missingness (`summarise(across(everything(), ~ sum(is.na(.x))))`), duplica
 | Question | Test (assumptions) | Alternative |
 |---|---|---|
 | 2 independent groups, continuous | Welch t-test `t.test(y ~ g, data)` | Wilcoxon rank-sum `wilcox.test` |
-| Paired measurements | paired t-test | Wilcoxon signed-rank |
+| Paired measurements | paired t-test `t.test(x, y, paired = TRUE)` (the formula form with `paired = TRUE` errors in R ≥ 4.4; use `t.test(Pair(x, y) ~ 1, data)`) | Wilcoxon signed-rank |
 | 3+ groups | one-way ANOVA `aov`/`lm` (+ post hoc, e.g. Tukey) | Kruskal–Wallis |
-| Two categorical variables | chi-square `chisq.test` (expected counts ≥ 5) | Fisher's exact |
+| Two categorical variables | chi-square `chisq.test` (expected counts ≥ 5 in ~80% of cells, none < 1) | Fisher's exact |
 | Continuous outcome, predictors | linear regression `lm` | robust/transformations |
 | Binary outcome | logistic regression `glm(..., family = binomial)` | — |
 | Counts | Poisson/negative binomial `glm` / `MASS::glm.nb` | — |
 | Repeated/clustered data | mixed models `lme4::lmer`/`glmer` | GEE |
-Welch's t-test is a sensible default (doesn't assume equal variances). Report effect sizes and confidence intervals, not only p-values.
+Welch's t-test is a sensible default (doesn't assume equal variances). Report effect sizes (e.g. `effectsize::cohens_d(score ~ group, data = df)`) and confidence intervals, not only p-values.
 
 ## 4. Regression checks
 
@@ -55,7 +56,7 @@ Show the raw data where feasible; label units; colour-blind-safe palettes (`scal
 
 ## 6. Reporting
 
-APA-style example: "Treatment participants scored higher (M = 72.4, SD = 8.1) than controls (M = 66.0, SD = 9.3), Welch's t(97.6) = 3.67, p < .001, d = 0.73, 95% CI [2.9, 9.9]." Use the actual numbers from output; never invent or round inconsistently. State assumptions checked, exclusions, and software/package versions (`sessionInfo()`). Correlation and regression on observational data show association, not causation.
+APA-style example: "Treatment participants scored higher (M = 72.4, SD = 8.1) than controls (M = 66.0, SD = 9.3), Welch's t(97.6) = 3.67, p < .001, mean difference = 6.4, 95% CI [2.9, 9.9], d = 0.73." Use the actual numbers from output; never invent or round inconsistently. State assumptions checked, exclusions, and software/package versions (`sessionInfo()`). Correlation and regression on observational data show association, not causation.
 
 ## 7. Reproducibility
 
