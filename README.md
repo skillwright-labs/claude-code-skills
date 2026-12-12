@@ -171,6 +171,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [okr-goal-setting](skills/okr-goal-setting) | OKRs: write and run them well |
 | [meeting-facilitation](skills/meeting-facilitation) | Meetings: agendas, facilitation, fewer meetings |
 | [employee-onboarding](skills/employee-onboarding) | Onboarding: 30-60-90 plans and checklists |
+| [pitch-deck-fundraising](skills/pitch-deck-fundraising) | Pitch decks: slides, investor pipeline, SAFEs |
+| [cold-email-outreach](skills/cold-email-outreach) | Cold email: replies without being spammy |
+| [nonprofit-management](skills/nonprofit-management) | Nonprofits: governance, compliance, fundraising |
+| [time-management](skills/time-management) | Time management: priorities and procrastination |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |

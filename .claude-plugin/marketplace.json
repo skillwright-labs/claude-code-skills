@@ -1941,6 +1941,42 @@
       ],
       "description": "Tennis: grips, groundstrokes, serve and second serve, volleys, singles/doubles tactics, drills, tennis elbow.",
       "category": "sports"
+    },
+    {
+      "name": "pitch-deck-fundraising",
+      "source": "./skills/pitch-deck-fundraising",
+      "skills": [
+        "."
+      ],
+      "description": "Fundraising: whether to raise, 13-slide deck, bottom-up market size, honest traction, pipeline, SAFEs, dilution.",
+      "category": "career"
+    },
+    {
+      "name": "cold-email-outreach",
+      "source": "./skills/cold-email-outreach",
+      "skills": [
+        "."
+      ],
+      "description": "Cold email: relevance-value-ask structure, personalization, follow-ups, SPF/DKIM/DMARC, CAN-SPAM/GDPR.",
+      "category": "marketing"
+    },
+    {
+      "name": "nonprofit-management",
+      "source": "./skills/nonprofit-management",
+      "skills": [
+        "."
+      ],
+      "description": "Nonprofits: start vs fiscal sponsor, 501(c)(3)/charity basics, board governance, compliance, fundraising, volunteers.",
+      "category": "hr"
+    },
+    {
+      "name": "time-management",
+      "source": "./skills/time-management",
+      "skills": [
+        "."
+      ],
+      "description": "Time: capture, prioritize, weekly review, time blocking, focus, procrastination fixes, saying no, ADHD-style supports.",
+      "category": "productivity"
     }
   ]
 }
