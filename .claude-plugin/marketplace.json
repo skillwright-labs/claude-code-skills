@@ -1653,6 +1653,42 @@
       ],
       "description": "Stargazing: binoculars, choosing a telescope, what to observe, session planning, solar safety, astrophotography.",
       "category": "education"
+    },
+    {
+      "name": "dbt-analytics-engineering",
+      "source": "./skills/dbt-analytics-engineering",
+      "skills": [
+        "."
+      ],
+      "description": "dbt: staging/marts structure, incremental models, tests and contracts, macros, snapshots, slim CI.",
+      "category": "data"
+    },
+    {
+      "name": "apache-airflow",
+      "source": "./skills/apache-airflow",
+      "skills": [
+        "."
+      ],
+      "description": "Airflow 2/3 DAGs: TaskFlow, data intervals, idempotent tasks, deferrable sensors, mapping, testing, errors.",
+      "category": "data"
+    },
+    {
+      "name": "apache-kafka",
+      "source": "./skills/apache-kafka",
+      "skills": [
+        "."
+      ],
+      "description": "Kafka: topics, keys and partitions, safe producers, consumer groups, delivery semantics, schemas, lag.",
+      "category": "data"
+    },
+    {
+      "name": "pyspark-big-data",
+      "source": "./skills/pyspark-big-data",
+      "skills": [
+        "."
+      ],
+      "description": "PySpark: DataFrame API, joins and broadcast, shuffles, skew, AQE, Delta/Iceberg, OOM debugging.",
+      "category": "data"
     }
   ]
 }

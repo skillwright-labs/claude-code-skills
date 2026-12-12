@@ -106,6 +106,10 @@ Claude loads a skill automatically when your request matches its description. No
 | [figma-design](skills/figma-design) | Figma: Auto Layout, variants, variables, dev handoff |
 | [pandas-data-analysis](skills/pandas-data-analysis) | pandas: cleaning, groupby, safe merges, speedups |
 | [solidity-smart-contracts](skills/solidity-smart-contracts) | Solidity: secure patterns, vuln checklist, Foundry tests |
+| [dbt-analytics-engineering](skills/dbt-analytics-engineering) | dbt: project structure, incremental models, tests, CI |
+| [apache-airflow](skills/apache-airflow) | Airflow: TaskFlow DAGs, intervals, idempotency, 2→3 upgrades |
+| [apache-kafka](skills/apache-kafka) | Kafka: keys/partitions, safe producer/consumer configs, lag fixes |
+| [pyspark-big-data](skills/pyspark-big-data) | PySpark: joins, skew, plans, OOM fixes |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
