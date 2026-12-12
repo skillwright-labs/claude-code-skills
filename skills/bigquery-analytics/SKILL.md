@@ -11,13 +11,21 @@ Pricing model (on-demand per TiB scanned vs. capacity/editions with slots), proj
 
 ## 2. Cost control
 
-On-demand charges by **bytes scanned** (columnar: only selected columns count; `LIMIT` does not reduce bytes scanned for regular tables).
+On-demand charges by **bytes scanned** (columnar: only selected columns count; `LIMIT` does not reduce bytes scanned on non-clustered tables; on clustered tables it can reduce bytes billed, but the dry-run estimate won't show it).
 - Select only needed columns (never `SELECT *` on wide tables; use the table preview to look at data for free).
 - Partition tables (by ingestion time, a DATE/TIMESTAMP column, or integer range) and require partition filters (`require_partition_filter = TRUE`).
 - Cluster by commonly filtered/joined columns (up to four) for further pruning.
 - Dry runs (`bq query --dry_run`, or the console estimate) before big queries; set **maximum bytes billed** per query; custom quotas per project/user.
 - Materialize intermediate results instead of re-scanning raw data repeatedly; cache results (24 hours for identical queries).
-- Monitor with `region-us.INFORMATION_SCHEMA.JOBS` (bytes billed, slot milliseconds, top users and queries).
+- Monitor with `` `region-us`.INFORMATION_SCHEMA.JOBS `` (use the region where the data lives, e.g. `region-eu`; seeing all users' jobs needs `bigquery.jobs.listAll`; history is kept 180 days):
+```sql
+SELECT user_email, job_id, total_bytes_billed / POW(1024, 4) AS tib_billed, LEFT(query, 120) AS query_start
+FROM `region-us`.INFORMATION_SCHEMA.JOBS
+WHERE creation_time >= TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 30 DAY)
+  AND job_type = 'QUERY' AND statement_type != 'SCRIPT'   -- avoid double counting scripts
+ORDER BY total_bytes_billed DESC
+LIMIT 10;
+```
 
 ## 3. Table design
 
@@ -41,7 +49,7 @@ Denormalize with nested and repeated fields where it fits access patterns (avoid
 
 ```sql
 -- Latest event per user
-SELECT *
+SELECT user_id, event_name, event_ts
 FROM analytics.events
 WHERE DATE(event_ts) >= DATE_SUB(CURRENT_DATE(), INTERVAL 30 DAY)
 QUALIFY ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY event_ts DESC) = 1;

@@ -7,7 +7,7 @@ description: Build and fix Power BI reports and models, covering Power Query (M)
 
 ## 1. Context
 
-Data sources and size, current model (tables, relationships; a screenshot of the model view helps), the measure or visual that's wrong (expected vs. actual numbers), Power BI Desktop/Service/Fabric context, licensing (Pro, Premium Per User, Fabric capacity affects features like refresh frequency and dataset size), and the exact error.
+Data sources and size, current model (tables, relationships; a screenshot of the model view helps), the measure or visual that's wrong (expected vs. actual numbers), Power BI Desktop/Service/Fabric context, licensing (Pro, Premium Per User, Fabric capacity affects features like refresh frequency and semantic model (dataset) size), and the exact error.
 
 ## 2. Model first (star schema)
 
@@ -42,7 +42,12 @@ Sales YTD = TOTALYTD ( [Total Sales], 'Date'[Date] )
 DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALL ( 'Product' ) ) )
 
 Product Rank =
-RANKX ( ALL ( 'Product'[Product Name] ), [Total Sales], , DESC, DENSE )
+IF (
+    ISINSCOPE ( 'Product'[Product Name] ),          -- blank on total rows
+    RANKX ( ALL ( 'Product'[Product Name] ), [Total Sales], , DESC, DENSE )
+)
+
+Sales FYTD = TOTALYTD ( [Total Sales], 'Date'[Date], "06-30" )   -- fiscal year ending 30 June
 
 Rolling 3M Sales =
 CALCULATE (
@@ -52,7 +57,7 @@ CALCULATE (
 
 Active Customers = DISTINCTCOUNT ( Sales[CustomerID] )
 ```
-Use `DIVIDE` (handles division by zero), variables for readability and performance, and format strings on measures.
+If the date table extends into the future, LY/YTD measures show values for dates with no sales yet: hide them with a flag column (e.g. `'Date'[HasSales]`) or `IF ( MAX('Date'[Date]) <= MAX(Sales[OrderDate]), … )`. Use `DIVIDE` (handles division by zero), variables for readability and performance, and format strings on measures.
 
 ## 6. Understanding context
 

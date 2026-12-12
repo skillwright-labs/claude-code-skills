@@ -7,7 +7,7 @@ description: Use, tune and control costs on Snowflake, covering architecture (st
 
 ## 1. Context
 
-Edition (Standard, Enterprise, Business Critical: some features like multi-cluster warehouses, masking policies and longer Time Travel need Enterprise+), cloud/region, data volumes, workloads (ELT, BI, data science, apps), current roles and warehouses, the query ID or Query Profile for slow queries, and the exact error.
+Edition (Standard, Enterprise, Business Critical: multi-cluster warehouses, masking and row access policies, search optimization, materialized views, object tagging, ACCESS_HISTORY and Time Travel beyond 1 day need Enterprise+), cloud/region, data volumes, workloads (ELT, BI, data science, apps), current roles and warehouses, the query ID or Query Profile for slow queries, and the exact error.
 
 ## 2. Cost control (start here)
 
@@ -17,20 +17,27 @@ Compute (warehouse credits) is usually the largest cost.
 - Separate warehouses per workload (ELT, BI, ad hoc) to attribute and control costs.
 - **Resource monitors** with credit quotas and notify/suspend actions; budgets.
 - Watch `SNOWFLAKE.ACCOUNT_USAGE.WAREHOUSE_METERING_HISTORY` and `QUERY_HISTORY` for expensive queries; cache-friendly BI; avoid `SELECT *` on wide tables; set statement timeouts (`STATEMENT_TIMEOUT_IN_SECONDS`).
+```sql
+ALTER WAREHOUSE bi_wh SET AUTO_SUSPEND = 60 AUTO_RESUME = TRUE;
+CREATE RESOURCE MONITOR monthly_cap WITH CREDIT_QUOTA = 100 FREQUENCY = MONTHLY START_TIMESTAMP = IMMEDIATELY
+  TRIGGERS ON 75 PERCENT DO NOTIFY ON 90 PERCENT DO SUSPEND ON 100 PERCENT DO SUSPEND_IMMEDIATE;
+ALTER WAREHOUSE bi_wh SET RESOURCE_MONITOR = monthly_cap;
+```
+(ACCOUNT_USAGE views lag by up to a few hours.)
 - Serverless features (Snowpipe, auto-clustering, search optimization, materialized views) also consume credits.
 
 ## 3. Loading data
 
 ```sql
 CREATE FILE FORMAT ff_csv TYPE = CSV SKIP_HEADER = 1 FIELD_OPTIONALLY_ENCLOSED_BY = '"' NULL_IF = ('', 'NULL');
-CREATE STAGE raw_stage URL = 's3://my-bucket/orders/' STORAGE_INTEGRATION = s3_int FILE_FORMAT = ff_csv;
+CREATE STAGE raw_stage URL = 's3://my-bucket/orders/' STORAGE_INTEGRATION = s3_int FILE_FORMAT = (FORMAT_NAME = 'ff_csv');
 
 COPY INTO raw.orders
 FROM @raw_stage
 PATTERN = '.*[.]csv'
 ON_ERROR = 'ABORT_STATEMENT';
 ```
-Storage integrations instead of embedded keys; file sizes ~100–250 MB compressed for parallel loading; `VALIDATION_MODE` to test; COPY tracks loaded files (load metadata) to avoid duplicates; Snowpipe for continuous loading, Snowpipe Streaming for low latency.
+Storage integrations instead of embedded keys; file sizes ~100–250 MB compressed for parallel loading; `VALIDATION_MODE` to test; COPY tracks loaded files (load metadata, kept 64 days) to avoid duplicates; Snowpipe for continuous loading, Snowpipe Streaming for low latency.
 
 ## 4. Semi-structured data
 
@@ -50,7 +57,7 @@ Use the **Query Profile**: look for partitions scanned vs. total (pruning), spil
 
 ## 6. Time Travel, cloning and recovery
 
-`SELECT … AT(OFFSET => -3600)` or `BEFORE(STATEMENT => '<query_id>')`, `UNDROP TABLE`, zero-copy `CLONE` for dev/test environments or backups before risky changes; Time Travel retention 1 day by default (up to 90 on Enterprise+); Fail-safe (7 days) is recoverable only by Snowflake support and adds storage cost.
+`SELECT … AT(OFFSET => -3600)` or `BEFORE(STATEMENT => '<query_id>')`, `UNDROP TABLE`, zero-copy `CLONE` for dev/test environments or backups before risky changes; Time Travel retention 1 day by default (up to 90 on Enterprise+); Fail-safe (7 days) is recoverable only by Snowflake support and adds storage cost; transient and temporary tables have no Fail-safe and at most 1 day of Time Travel (use them for staging data).
 
 ## 7. Pipelines inside Snowflake
 
@@ -58,7 +65,7 @@ Streams (change tracking on tables) + Tasks (scheduled or triggered SQL) for inc
 
 ## 8. Security and governance
 
-RBAC with a role hierarchy: functional roles granted to users, access roles owning privileges on objects; don't use ACCOUNTADMIN for daily work; use `FUTURE GRANTS` (or managed access schemas); MFA and key-pair auth for service users (password-only sign-in for users is being phased out: verify current requirements); network policies; masking policies and row access policies for sensitive data; object tagging and access history for audits.
+RBAC with a role hierarchy: functional roles granted to users, access roles owning privileges on objects; don't use ACCOUNTADMIN for daily work; use `FUTURE GRANTS` (or managed access schemas); MFA and key-pair auth for service users (single-factor password sign-in is blocked: people use MFA or SSO; service users (`TYPE = SERVICE`) use key-pair, OAuth or programmatic access tokens); network policies; masking policies and row access policies for sensitive data; object tagging and access history for audits.
 
 ## 9. Common errors
 

@@ -22,8 +22,10 @@ Public Sub CleanAndSummarize()
     Dim ws As Worksheet, wsOut As Worksheet
     Dim data As Variant, out() As Variant
     Dim lastRow As Long, i As Long, n As Long
+    Dim prevCalc As XlCalculation
 
     On Error GoTo Fail
+    prevCalc = Application.Calculation              ' restore the user's setting later
     Application.ScreenUpdating = False
     Application.Calculation = xlCalculationManual
     Application.EnableEvents = False
@@ -36,7 +38,9 @@ Public Sub CleanAndSummarize()
     ReDim out(1 To UBound(data, 1), 1 To 3)
 
     For i = 1 To UBound(data, 1)
-        If Len(Trim$(CStr(data(i, 1)))) > 0 And IsNumeric(data(i, 4)) Then
+        If IsError(data(i, 1)) Or IsError(data(i, 2)) Or IsError(data(i, 4)) Then
+            ' skip rows with #N/A or other error values (CStr on them raises error 13)
+        ElseIf Len(Trim$(CStr(data(i, 1)))) > 0 And Not IsEmpty(data(i, 4)) And IsNumeric(data(i, 4)) Then
             n = n + 1
             out(n, 1) = Trim$(CStr(data(i, 1)))             ' order ID
             out(n, 2) = UCase$(Trim$(CStr(data(i, 2))))     ' region
@@ -51,7 +55,7 @@ Public Sub CleanAndSummarize()
 
 Cleanup:
     Application.EnableEvents = True
-    Application.Calculation = xlCalculationAutomatic
+    Application.Calculation = prevCalc
     Application.ScreenUpdating = True
     Exit Sub
 Fail:
@@ -59,7 +63,7 @@ Fail:
     Resume Cleanup
 End Sub
 ```
-Note: writing the whole `out` array with `Resize(n, 3)` writes only the first n rows.
+Note: VBA's `And`/`Or` don't short-circuit, which is why error values are checked in a separate branch first. Writing the whole `out` array with `Resize(n, 3)` writes only the first n rows.
 
 ## 4. Best practices
 
@@ -77,7 +81,7 @@ Combine workbooks from a folder (`Dir` loop, open read-only, copy values, close 
 
 ## 6. Events
 
-`Worksheet_Change` (check `Intersect(Target, Range("B:B"))`, set `Application.EnableEvents = False` before writing to avoid infinite loops, re-enable in cleanup), `Workbook_Open` for setup (avoid heavy work), and `Workbook_BeforeSave` for validations.
+Event handlers go in the sheet's module or ThisWorkbook (double-click it in the Project Explorer), not in a standard module. `Worksheet_Change` (check `Intersect(Target, Range("B:B"))`, set `Application.EnableEvents = False` before writing to avoid infinite loops, re-enable in cleanup), `Workbook_Open` for setup (avoid heavy work), and `Workbook_BeforeSave` for validations.
 
 ## 7. Debugging
 
