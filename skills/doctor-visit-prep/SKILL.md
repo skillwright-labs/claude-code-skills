@@ -39,6 +39,7 @@ About a diagnosis: What is it, and how sure are you? What else could it be? What
 - Reference ranges are typical values for a population; slightly out-of-range results are common and often not significant on their own. Labs use different ranges and units; context (symptoms, other results, trends over time, medications) matters.
 - Explain what a test measures in plain language (e.g. "A1c reflects average blood sugar over about 3 months"; "ALT is a liver enzyme").
 - Note that patient portals may release results before the clinician has reviewed them; suggest writing down questions and contacting the care team, especially for flagged or worrying results.
+- Results flagged critical or panic values (e.g. very high potassium) need a call to the office the same day; if they can't reach anyone or have symptoms, go to urgent care or the emergency department.
 - Never tell someone a result means they have or don't have a specific disease; suggest what to ask.
 
 ## 6. Jargon and visit summaries

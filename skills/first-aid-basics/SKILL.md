@@ -15,24 +15,24 @@ This is general guidance, not a substitute for training; recommend a certified f
 
 1. Tap and shout; check for normal breathing (no more than 10 seconds; gasping isn't normal breathing).
 2. If not breathing normally: call emergency services, send someone for an **AED**.
-3. **Adult CPR**: push hard and fast in the center of the chest, at least 5 cm (2 in) deep, 100–120 compressions per minute, allowing full recoil. Untrained or unwilling to give breaths: **hands-only CPR** (continuous compressions). Trained: 30 compressions to 2 breaths.
+3. **Adult CPR**: push hard and fast in the center of the chest, about 5 cm (2 in) deep but no more than 6 cm (2.4 in), 100–120 compressions per minute, allowing full recoil. Untrained or unwilling to give breaths: **hands-only CPR** (continuous compressions). Trained: 30 compressions to 2 breaths.
 4. Turn on the AED as soon as it arrives and follow its voice prompts; continue CPR between shocks.
 5. **Children**: compress about one-third of chest depth (about 5 cm); for trained rescuers, breaths matter more for children (30:2 for one rescuer).
-6. **Infants** (under 1): two fingers (or two thumbs with hands encircling) in the center of the chest just below the nipple line, about 4 cm (1.5 in) deep; give breaths covering mouth and nose if trained.
+6. **Infants** (under 1): compress the center of the chest just below the nipple line about 4 cm (1.5 in) deep using two thumbs with hands encircling the chest, or the heel of one hand (the 2025 AHA guidelines moved away from the two-finger technique); 30:2 for one rescuer, 15:2 for two trained rescuers; give breaths covering mouth and nose if trained.
 If breathing normally but unresponsive: recovery position (on their side) and monitor breathing.
 
 ## 3. Choking
 
 - Can cough or speak: encourage coughing; don't hit their back.
-- **Adult/child who can't breathe, cough or speak**: guidelines differ by country: back blows (5 firm blows between shoulder blades) and abdominal thrusts (Heimlich: fist above navel, quick inward-upward thrusts) are both used; alternate or use thrusts per your training. For pregnant or larger people, chest thrusts.
-- **Infant**: support head, face down on your forearm: 5 back blows, then turn over: 5 chest thrusts with two fingers; repeat. Never do abdominal thrusts on infants.
+- **Adult/child who can't breathe, cough or speak**: call emergency services, then alternate **5 back blows** (heel of hand between the shoulder blades, leaning them forward) and **5 abdominal thrusts** (fist just above the navel, quick inward-upward thrusts) until the object comes out or they become unresponsive (2025 AHA guidance). If you can't reach around the abdomen (pregnancy, larger body), alternate 5 back blows with 5 chest thrusts.
+- **Infant**: support head, face down on your forearm: 5 back blows, then turn over: 5 chest thrusts with the heel of one hand in the center of the chest; repeat. Never do abdominal thrusts on infants.
 - If they become unresponsive: call emergency services and start CPR; check the mouth for a visible object before breaths, but no blind finger sweeps.
 
 ## 4. Severe bleeding
 
 1. Call emergency services.
 2. **Firm direct pressure** with a cloth or gauze; don't keep lifting to check; add more layers on top.
-3. For life-threatening limb bleeding not controlled by pressure: **tourniquet** 5–8 cm (2–3 in) above the wound (not on a joint), tighten until bleeding stops, note the time; it will hurt. Commercial tourniquets work best; improvised ones often fail.
+3. For life-threatening limb bleeding not controlled by pressure: **tourniquet** 5–8 cm (2–3 in) above the wound (not on a joint), tighten until bleeding stops, note the time; it will hurt. If you can't find the exact wound, place it high and tight on the limb. Commercial tourniquets work best; improvised ones often fail.
 4. Deep wounds in junctional areas (groin, armpit, neck): pack the wound with gauze and press hard.
 Stop the Bleed courses teach this hands-on.
 
@@ -48,11 +48,12 @@ Cool with cool running water for 20 minutes (not ice); remove jewelry and tight 
 
 ## 7. Medical emergencies
 
-- **Heart attack**: chest pain/pressure, pain spreading to arm, jaw or back, shortness of breath, sweating, nausea (women and older adults may have subtler symptoms): call emergency services; the dispatcher may advise chewing aspirin if not allergic and not told otherwise by a doctor.
+- **Heart attack**: chest pain/pressure, pain spreading to arm, jaw or back, shortness of breath, sweating, nausea (women and older adults may have subtler symptoms): call emergency services; the dispatcher may advise chewing aspirin (one 325 mg or two to four 81 mg tablets) if not allergic, no bleeding disorder, and no sign of stroke.
 - **Stroke** (BE-FAST: balance, eyes, face, arm, speech, time): call immediately; note when symptoms started; nothing by mouth.
 - **Severe allergic reaction (anaphylaxis)**: use their epinephrine auto-injector (outer thigh, through clothing if needed), call emergency services; a second dose may be needed after 5–15 minutes if no improvement; lie them down (sitting if breathing is hard).
 - **Seizure**: protect from injury, cushion the head, time it, nothing in the mouth, don't restrain; recovery position afterward; call emergency services if it lasts over 5 minutes, repeats, occurs in water, causes injury, or it's a first seizure.
 - **Low blood sugar** in someone with diabetes who's conscious and can swallow: fast sugar (juice, glucose tablets); if unresponsive, call emergency services.
+- **Suspected opioid overdose** (unresponsive, slow or no breathing, pinpoint pupils): call emergency services, give naloxone (e.g. nasal spray) if available, and start CPR if not breathing normally; naloxone is safe to give if unsure.
 - **Poisoning**: call poison control (US: 1-800-222-1222) or emergency services if severe; don't induce vomiting.
 
 ## 8. Heat and cold

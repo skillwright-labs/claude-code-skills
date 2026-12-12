@@ -15,7 +15,7 @@ General education to support decisions made with their doctor, diabetes educator
 
 - **A1c**: average glucose over about 3 months. Diagnostic thresholds commonly used: prediabetes 5.7–6.4%, diabetes 6.5% or higher. Many adults with diabetes aim for below 7%, but targets are individualized (less strict for some older adults or people with frequent lows).
 - **Glucose (meter)**: commonly suggested targets for many adults are about 80–130 mg/dL (4.4–7.2 mmol/L) before meals and under 180 mg/dL (10 mmol/L) 1–2 hours after starting a meal; confirm personal targets.
-- **CGM time in range**: commonly 70–180 mg/dL (3.9–10 mmol/L) more than 70% of the time, with under 4% below 70 for many adults.
+- **CGM time in range**: commonly 70–180 mg/dL (3.9–10 mmol/L) more than 70% of the time, with under 4% below 70 and under 1% below 54 mg/dL for many adults.
 - Also important: blood pressure, cholesterol (LDL), kidney tests (eGFR, urine albumin), weight.
 
 ## 3. Eating
@@ -45,11 +45,11 @@ Questions to ask: what it does, how to take it, side effects, low-blood-sugar ri
 
 ## 7. Low blood sugar (hypoglycemia)
 
-Mostly a risk with insulin or sulfonylureas. Below 70 mg/dL (3.9 mmol/L) or symptoms (shaky, sweaty, fast heartbeat, hungry, irritable, confused): **rule of 15**: take 15 g fast-acting carbs (4 glucose tablets, 120 ml / half a cup of juice or regular soda), recheck in 15 minutes, repeat if still low; once normal, eat a snack or meal if the next meal is far off. Carry glucose; wear medical ID; tell family and coworkers what to do; ask about glucagon if at risk of severe lows. Check before driving if on these medications.
+Mostly a risk with insulin or sulfonylureas. Below 70 mg/dL (3.9 mmol/L) or symptoms (shaky, sweaty, fast heartbeat, hungry, irritable, confused): **rule of 15**: take 15 g fast-acting carbs (4 glucose tablets, 120 ml / half a cup of juice or regular soda), recheck in 15 minutes, repeat if still low; once normal, eat a snack or meal if the next meal is far off. Use glucose or sugary drinks, not chocolate or fatty foods (fat slows absorption). Below 54 mg/dL (3.0 mmol/L) is a level 2 low; a level 3 low (needing someone else's help) is an emergency. Lows on sulfonylureas or long-acting insulin can recur for hours: keep checking and seek care if they keep coming back. Carry glucose; wear medical ID; tell family and coworkers what to do; ask about glucagon if at risk of severe lows. Check before driving if on these medications.
 
 ## 8. High blood sugar and sick days
 
-Illness and stress raise glucose. Sick-day rules (agree a plan with the care team in advance): keep drinking fluids, keep eating or take carb-containing fluids, check glucose more often, know which medications to pause temporarily when unable to eat or drink (some, like SGLT2 inhibitors and metformin, are often paused during dehydration: ask in advance), check ketones if advised, and when to call (persistent high readings, vomiting, unable to keep fluids down).
+Illness and stress raise glucose. Sick-day rules (agree a plan with the care team in advance): keep drinking fluids, keep eating or take carb-containing fluids, check glucose more often, know which medications to pause temporarily when unable to eat or drink (some, like SGLT2 inhibitors and metformin, are often paused during dehydration: ask in advance), check ketones if advised (on SGLT2 inhibitors, even when glucose looks normal; these are usually stopped a few days before planned surgery as the team directs), and when to call (persistent high readings, vomiting, unable to keep fluids down).
 
 ## 9. Preventing complications: routine checks
 
