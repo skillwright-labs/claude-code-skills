@@ -474,6 +474,42 @@
       ],
       "description": "Logos, social graphics, posters: hierarchy, type, colour, print specs, SVG/Canva builds.",
       "category": "design"
+    },
+    {
+      "name": "game-ui-design",
+      "source": "./skills/game-ui-design",
+      "skills": [
+        "."
+      ],
+      "description": "Game HUDs and menus: readability, controller navigation, scaling, accessibility, engine tips.",
+      "category": "design"
+    },
+    {
+      "name": "investment-banking-analyst",
+      "source": "./skills/investment-banking-analyst",
+      "skills": [
+        "."
+      ],
+      "description": "Comps, precedents, DCF, LBO, merger models, football fields, pitch books, technicals.",
+      "category": "finance"
+    },
+    {
+      "name": "keynote-presentations",
+      "source": "./skills/keynote-presentations",
+      "skills": [
+        "."
+      ],
+      "description": "Apple Keynote decks: masters, Magic Move, builds, rehearsal, export, AppleScript/JXA.",
+      "category": "productivity"
+    },
+    {
+      "name": "app-building-mvp",
+      "source": "./skills/app-building-mvp",
+      "skills": [
+        "."
+      ],
+      "description": "Idea to shipped MVP: validation, scope, stack choice, vertical slices, launch checklist.",
+      "category": "developer-tools"
     }
   ]
 }
