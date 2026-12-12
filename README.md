@@ -44,6 +44,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [jupyter-notebooks](skills/jupyter-notebooks) | Jupyter notebooks: restart-and-run-all fixes, kernel errors, nbconvert/papermill, git |
 | [dotnet-development](skills/dotnet-development) | C#/.NET: ASP.NET Core, EF Core, DI lifetimes, async pitfalls, Framework upgrades |
 | [network-engineering](skills/network-engineering) | Subnetting, VLANs, OSPF/BGP, ACLs, and bottom-up troubleshooting with safe rollbacks |
+| [machine-learning-projects](skills/machine-learning-projects) | ML projects: leak-free splits, pipelines, right metrics, error analysis |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -57,6 +58,8 @@ Claude loads a skill automatically when your request matches its description. No
 | [presentation-design](skills/presentation-design) | Story-first decks: headline outline, one message per slide, charts, speaker notes |
 | [linkedin-profile-optimizer](skills/linkedin-profile-optimizer) | LinkedIn headline, About and experience rewrites, honest and in your voice |
 | [landing-page-design](skills/landing-page-design) | Landing pages that convert: structure, copy, mobile design, speed, analytics |
+| [financial-modeling](skills/financial-modeling) | Three-statement, SaaS, DCF and budget models with checks and scenarios |
+| [video-production](skills/video-production) | Video titles, hooks, scripts, editing and FFmpeg recipes |
 | **Learning** | |
 | [exam-prep-coach](skills/exam-prep-coach) | Study plans, practice questions, Anki flashcards, quiz mode |
 | [essay-writing-coach](skills/essay-writing-coach) | Thesis, outline and draft feedback for essays and college applications |
@@ -69,6 +72,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [fantasy-football-advisor](skills/fantasy-football-advisor) | Start/sit, waivers, FAAB, trades and drafts |
 | [interior-design-planner](skills/interior-design-planner) | Room layouts with real clearances, rug sizing, color, lighting, budgets |
 | [meal-planning](skills/meal-planning) | Weekly meal plans, prep-ahead steps and a grocery list by store section |
+| [cad-3d-modeling](skills/cad-3d-modeling) | Parametric OpenSCAD/CadQuery parts with real 3D-print tolerances |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

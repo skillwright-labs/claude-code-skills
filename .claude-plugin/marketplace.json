@@ -330,6 +330,42 @@
       ],
       "description": "Landing pages that convert: structure, copy formulas, design, speed, analytics, testing.",
       "category": "marketing"
+    },
+    {
+      "name": "machine-learning-projects",
+      "source": "./skills/machine-learning-projects",
+      "skills": [
+        "."
+      ],
+      "description": "End-to-end ML: framing, leak-free splits, pipelines, metrics, error analysis, shipping.",
+      "category": "data"
+    },
+    {
+      "name": "financial-modeling",
+      "source": "./skills/financial-modeling",
+      "skills": [
+        "."
+      ],
+      "description": "Auditable Excel/Sheets models: three-statement, SaaS metrics, DCF, scenarios, model review.",
+      "category": "finance"
+    },
+    {
+      "name": "cad-3d-modeling",
+      "source": "./skills/cad-3d-modeling",
+      "skills": [
+        "."
+      ],
+      "description": "Parametric OpenSCAD/CadQuery parts with real print tolerances, fits and manufacturability checks.",
+      "category": "design"
+    },
+    {
+      "name": "video-production",
+      "source": "./skills/video-production",
+      "skills": [
+        "."
+      ],
+      "description": "YouTube and short-form: titles, hooks, scripts, shot lists, editing, captions, FFmpeg recipes.",
+      "category": "content"
     }
   ]
 }
