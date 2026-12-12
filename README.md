@@ -97,6 +97,7 @@ Claude loads a skill automatically when your request matches its description. No
 | [modern-cpp](skills/modern-cpp) | Modern C++: ownership, UB pitfalls, sanitizers, modern CMake |
 | [firebase-development](skills/firebase-development) | Firebase: Security Rules, Firestore modelling, cost control |
 | [php-development](skills/php-development) | PHP 8: PDO, escaping, password_hash, legacy upgrades |
+| [elixir-phoenix](skills/elixir-phoenix) | Elixir/Phoenix: OTP, Ecto, LiveView, ExUnit |
 | **Work & career** | |
 | [job-application-tailor](skills/job-application-tailor) | Tailor resume + cover letter to a job posting, honestly, with ATS keyword matching |
 | [email-writer](skills/email-writer) | Short emails that get replies: outreach, follow-ups, saying no, complaints, negotiation |
@@ -184,6 +185,9 @@ Claude loads a skill automatically when your request matches its description. No
 | [photography-basics](skills/photography-basics) | Photography: settings by situation, fix blur and noise, composition |
 | [woodworking-projects](skills/woodworking-projects) | Woodworking: cut lists, joinery choice, finishing, table saw safety |
 | [bread-baking](skills/bread-baking) | Bread/sourdough: baker's %, schedules, fix dense or flat loaves |
+| [hiking-camping-trips](skills/hiking-camping-trips) | Hikes and camping: route timing, packing lists, safety |
+| [used-car-buying](skills/used-car-buying) | Used car buying: checks, inspection, out-the-door price, scams |
+| [running-training](skills/running-training) | Running plans 5K to marathon, pacing, fuelling, injury signs |
 
 New skills are added every week. ⭐ Star the repo to follow along.
 

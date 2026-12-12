@@ -1365,6 +1365,42 @@
       ],
       "description": "Chess training: blunder checks, tactics, opening principles, endgames, game review, study plans.",
       "category": "education"
+    },
+    {
+      "name": "elixir-phoenix",
+      "source": "./skills/elixir-phoenix",
+      "skills": [
+        "."
+      ],
+      "description": "Elixir and Phoenix: pattern matching, OTP supervisors, Ecto changesets, LiveView streams, Oban.",
+      "category": "developer-tools"
+    },
+    {
+      "name": "hiking-camping-trips",
+      "source": "./skills/hiking-camping-trips",
+      "skills": [
+        "."
+      ],
+      "description": "Hike and camping trip plans: time estimates, Ten Essentials, water, Leave No Trace, wildlife, emergencies.",
+      "category": "lifestyle"
+    },
+    {
+      "name": "used-car-buying",
+      "source": "./skills/used-car-buying",
+      "skills": [
+        "."
+      ],
+      "description": "Used cars: total cost, VIN/history checks, inspections, out-the-door negotiation, scams, paperwork.",
+      "category": "finance"
+    },
+    {
+      "name": "running-training",
+      "source": "./skills/running-training",
+      "skills": [
+        "."
+      ],
+      "description": "Running plans from couch-to-5K to marathon: effort zones, progression, fuelling, taper, injury signs.",
+      "category": "health"
     }
   ]
 }
