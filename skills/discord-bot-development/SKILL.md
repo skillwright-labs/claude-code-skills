@@ -7,13 +7,13 @@ description: Build and host Discord bots with discord.js or discord.py, covering
 
 ## 1. Setup
 
-1. Developer Portal → New Application → **Bot**: copy the token (store it in an environment variable or `.env`, never in code or git; reset it immediately if leaked).
-2. Enable **privileged intents** only if needed (Message Content, Server Members, Presence); bots in 100+ servers need verification and approval for them.
+1. Developer Portal → New Application → **Bot** → Reset Token: copy the token (shown once) (store it in an environment variable or `.env`, never in code or git; reset it immediately if leaked).
+2. Enable **privileged intents** only if needed (Message Content, Server Members, Presence); unverified bots are capped at 100 servers; growing past that needs verification, and each privileged intent needs separate approval.
 3. Invite URL: OAuth2 → URL Generator with scopes `bot` and `applications.commands`, and only the permissions the bot needs (avoid Administrator).
 
 ## 2. Slash commands (preferred over message prefixes)
 
-discord.js (v14):
+discord.js (v14), as an ES module (`"type": "module"` in package.json or a `.mjs` file); load the token with `node --env-file=.env index.js` (Node 20.6+) or `import 'dotenv/config'`. In real projects, put command registration in a separate deploy script instead of running it on every start:
 ```javascript
 import { Client, GatewayIntentBits, SlashCommandBuilder, REST, Routes, MessageFlags } from 'discord.js';
 const ping = new SlashCommandBuilder().setName('ping').setDescription('Replies with Pong');
@@ -31,7 +31,7 @@ client.on('interactionCreate', async interaction => {
 });
 client.login(process.env.DISCORD_TOKEN);
 ```
-discord.py (2.x): `app_commands` with a `CommandTree`; sync with `await tree.sync(guild=...)` during development.
+discord.py (2.x): `app_commands` with a `CommandTree`. Commands defined with `@tree.command()` are global; during development, in `setup_hook` call `tree.copy_global_to(guild=GUILD)` then `await tree.sync(guild=GUILD)` for instant updates (global sync alone can take time).
 
 Rules: respond to an interaction within **3 seconds**, or `deferReply()` and follow up later (interaction tokens stay valid for 15 minutes). Use options with types and choices instead of parsing text. Set default member permissions on admin commands.
 
@@ -45,7 +45,7 @@ Only subscribe to intents you need: `Guilds` for slash commands; `GuildMessages`
 
 ## 5. Data and reliability
 
-SQLite/Postgres or a hosted DB for persistent data (not in-memory). Handle errors in every handler so one failure doesn't crash the bot; log errors. Libraries handle rate limits; avoid spamming API calls in loops. Sharding is required at large server counts (libraries provide a ShardingManager / AutoShardedClient).
+SQLite/Postgres or a hosted DB for persistent data (not in-memory). Handle errors in every handler so one failure doesn't crash the bot; log errors. Libraries handle rate limits; avoid spamming API calls in loops. Sharding is required from 2,500 servers (libraries provide a ShardingManager / AutoShardedClient).
 
 ## 6. Hosting
 

@@ -38,9 +38,9 @@ Cut every word that doesn't earn its place; check each spread has something to i
 
 - **Traditional**: most major publishers accept picture books via literary agents. Query letter: hook, brief pitch, comparable titles, short bio; follow each agent's guidelines. Picture book authors usually submit text only; publishers pair the illustrator unless the author is also a professional illustrator.
 - **Small presses** that accept unagented submissions: check guidelines and avoid vanity presses that charge authors.
-- **Self-publishing**: hire an illustrator with a clear contract (rights, fees, timeline, credit), professional layout, print specs from the platform (trim size, bleed, resolution of 300 DPI, colour profile), ISBN, and realistic marketing plans (school visits, libraries, local bookstores).
+- **Self-publishing**: hire an illustrator with a clear contract (rights, fees, timeline, credit), professional layout, print specs from the platform (trim size, bleed (commonly 0.125 in), 300 DPI images, colour profile; IngramSpark requires CMYK; KDP hardcovers need at least 75 pages, so a 32-page hardcover usually means IngramSpark or similar), ISBN, and realistic marketing plans (school visits, libraries, local bookstores).
 - Don't use copyrighted characters, and check AI-generated art policies of the chosen platform and contests.
 
 ## Output
 
-Manuscript drafts or revisions formatted as text with spread breaks and art notes, a spread-by-spread table, rhythm/meter notes for rhyming text, and a query letter or self-publishing checklist when asked.
+Manuscript drafts or revisions (manuscripts sent to agents are usually plain text without marked page breaks; the spread table is for the author's planning or a dummy) with art notes, a spread-by-spread table, rhythm/meter notes for rhyming text, and a query letter or self-publishing checklist when asked.

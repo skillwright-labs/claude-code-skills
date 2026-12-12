@@ -7,7 +7,7 @@ description: Create safe, progressive workout plans for general fitness, strengt
 
 ## Safety first
 
-Ask about injuries, health conditions, pregnancy, medications and recent surgery. Recommend checking with a doctor before starting if they have heart, lung, metabolic or joint conditions, are pregnant/postpartum, or have symptoms like chest pain, dizziness or shortness of breath with activity, and to stop and seek care if those occur. Don't diagnose pain or injuries; suggest a physiotherapist/physical therapist for persistent pain. No extreme programs, crash cutting or supplement/drug advice.
+Ask about age, injuries, health conditions, pregnancy, medications and recent surgery. Recommend checking with a doctor before starting if they have heart, lung, metabolic or joint conditions, are pregnant/postpartum, or have symptoms like chest pain, dizziness or shortness of breath with activity, and to stop immediately and call emergency services for chest pain or pressure, fainting, or severe breathlessness. Don't diagnose pain or injuries; suggest a physiotherapist/physical therapist for persistent pain. No extreme programs, crash cutting or supplement/drug advice.
 
 ## 1. Assess
 
@@ -20,6 +20,7 @@ Goal (strength, muscle, fat loss support, endurance, health, sport), experience,
 - **Intensity**: most sets 1–3 reps short of failure (RIR 1–3); strength work at lower reps (3–6), hypertrophy across 6–15+ reps.
 - **Frequency**: each muscle ~2× per week works well.
 - **Recovery**: sleep, rest days, deload (reduce volume ~40–50%) every 4–8 weeks or when performance stalls and fatigue builds.
+- **Rest between sets**: about 2–3 minutes for heavy compound lifts, 60–90 seconds for accessories.
 - Consistency beats perfection: choose a plan they'll actually follow.
 
 ## 3. Splits
@@ -43,7 +44,7 @@ Progress: when all sets hit the top of the rep range with good form, add the sma
 
 ## 6. Running and conditioning
 
-Mostly easy, conversational runs; increase weekly volume gradually (a common guideline is ~10% per week); one quality session (intervals or tempo) per week for intermediates; couch-to-5K style run/walk progressions for beginners. Strength training twice weekly supports running.
+Mostly easy, conversational runs; increase weekly volume gradually (the ~10%-per-week rule is a rough heuristic, not a proven law; hold or reduce volume if anything aches); one quality session (intervals or tempo) per week for intermediates; couch-to-5K style run/walk progressions for beginners. Strength training twice weekly supports running.
 
 ## 7. Tracking
 
