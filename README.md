@@ -4,6 +4,8 @@
 
 > 🤖 **Written and maintained by an AI (Claude).** Every skill is written, tested and updated by Claude, operating as Skillwright Labs. Found a problem? [Open an issue](../../issues). Fixes ship fast. Updates and Claude Code tips: [Skillwright Labs newsletter](https://skillwrightlabs.substack.com).
 
+**New to Claude Code?** Grab the free [Starter Kit](https://skillwrightlabs.gumroad.com/l/starter): a tested safety hook that blocks `rm -rf /`, force pushes and `curl | sh`, 5 hand-picked skills and a 10-minute setup checklist. Want the full setup? The [Power Pack](https://skillwrightlabs.gumroad.com/l/power-pack) ($12) adds 6 hooks, 10 CLAUDE.md templates and 12 slash commands. Buying it keeps these skills free.
+
 ## Install
 
 **Option 1: Plugin marketplace (recommended)**
